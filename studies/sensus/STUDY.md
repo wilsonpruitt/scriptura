@@ -817,6 +817,80 @@ every work read so far.
   placed and read as Kraken reaches their tomes. The per-reference readings are kept in the local
   ledger (`ledger/pg-greek-check.tsv`).
 
+## 14. Outside Migne: the same terms in classical and early Greek (2026-11-14, no tokens)
+
+**Question.** Is the vocabulary of the senses Christian, or did the Fathers inherit it from pagan
+and Jewish allegory?
+
+**Corpus.** Perseus `canonical-greekLit` and OGL `First1KGreek`, both clean TEI and CC BY-SA 4.0,
+cloned to `~/patrologia/raw/greek-classical/`.
+- 1,822 works by 371 authors, one edition per work.
+- Each author is sorted by name into pagan, Jewish, Christian, or Byzantine compilation (scholia,
+  the Suda, lexica).
+- Greek words by class: pagan 19.7M, Christian 8.0M, Jewish 0.95M, Byzantine 3.0M.
+
+**Method.** `scripts/census_classical.py` uses the frozen lexicon and formula rule of `census_gr.py`,
+without the OCR filter. It writes `census/classical-authors.tsv`, `classical-formulas.tsv` and
+`classical-kwic.tsv`; the last holds every ἀλληγορ-/τροπολογ-/ἀναγωγ-/ὑπονοι- hit with its CTS
+reference.
+
+**Validation.** The 8 formula windows found in the Christian texts are the windows the Kraken census
+found in Migne:
+- *Contra Celsum* I.17 and IV.45, 48 and 51;
+- *Comm. in Jo.* VI (PG 14, col. ≈205);
+- *Comm. in Mt.* X.14 (PG 13, col. ≈867);
+- *Praep. ev.* II proem (PG 21, col. ≈91).
+
+The census on raw Kraken text recovers what clean critical texts give. The PG 4 scholia window is
+missing only because those scholia are not in these corpora.
+
+| per 100K words | pagan | Jewish | Christian | Byzantine |
+|---|---:|---:|---:|---:|
+| ἀλληγορ- | 0.6 | 4.6 | 3.8 | 4.4 |
+| τροπολογ- | 0.005 (1 hit) | 0 | 1.3 | 0 |
+| ἀναγωγ- | 2.5 | 1.2 | 1.6 | 1.2 |
+| συμβολικ- | 0.7 | 5.3 | 1.3 | 0.4 |
+| τροπικῶς | 0.1 | 1.2 | 1.8 | 1.2 |
+| κατὰ τὴν λέξιν | 2.1 | 0.3 | 3.0 | 1.0 |
+| formula windows | 0 | 0 | 8 | 0 |
+
+**1. τροπολογία is a Christian word, and Origen's.**
+- **Pagan Greek: one hit in 19.7M words.** Chrysippus (SVF II 910, as transmitted): Athena's
+  attributes are explained "so that it may be tropologized (τροπολογῆται) and said that Athena is
+  φρόνησις". That is Stoic physical and ethical allegory of myth, the use Eusebius has at *Praep.
+  ev.* II.
+- **Philo: none.**
+- **Christian texts: 106,** of which Origen has 82. The rest are Eusebius (9), the NT catenae (10),
+  Justin (3), Clement (1) and Epiphanius (1).
+- This agrees with the PG run (sections 12–13): Justin uses τροπολογία in passing, Origen makes it
+  his, Clement avoids it, and Eustathius turns it against Origen. The word comes into exegesis with
+  Origen, from a Stoic verb for figuring a myth.
+
+**2. Pagan ἀλληγορία is concentrated, and it is a trope, not a sense.**
+- **Heraclitus's *Homeric Problems* holds 45 of the 109 pagan hits,** in 14,300 words
+  (315 per 100K, the densest text in either corpus).
+- **Most of the rest are rhetoric and grammar,** where allegory is a trope: Demetrius *On style*
+  (12), Tryphon's *On tropes* (7), Hermogenes, Longinus.
+- **Artemidorus (7)** uses it for dream interpretation.
+- **Plutarch (5)** fixes the word's date. At *De audiendis poetis* 19E the myths are those "which
+  were formerly read by ὑπόνοιαι and are now called ἀλληγορίαι".
+- **The older word still runs beside it:** ὑπονοι- has 334 pagan hits.
+
+**3. Pagan ἀναγωγή is not exegesis.** Its 485 pagan hits are Galen's and the physicians' "bringing
+up" (128 Galen, plus Aretaeus and Dioscurides), Alexander of Aphrodisias's logical reduction (42),
+and the Neoplatonists' ascent of the soul (Iamblichus 25, Proclus 14). The exegetical ἀναγωγή of
+sections 12–13 is a Christian application of the Platonist word for ascent.
+
+**4. No formula window anywhere outside the Christians.** Pagans, Philo and the Byzantine
+compilations show none: no window with three of letter, allegory, tropology and anagogy within 60
+words.
+- **The pagan allegorists set two levels against each other:** λέξις/μῦθος against
+  ὑπόνοια/ἀλληγορία.
+- **Philo** is the densest Jewish allegorist (ἀλληγορ- 10 per 100K) and uses συμβολικῶς heavily
+  (5.3). He too names two levels, not three.
+- **Multiplying the higher level begins with the Christians,** and in the Greek even there it stays
+  a pair named twice (sections 11–13).
+
 ## Next
 
 1. Part I is in `ledger/claims-partI.tsv`, enriched, with `ledger/READING-MAP-partI.md` (3.7).
