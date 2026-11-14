@@ -709,6 +709,20 @@ over.** The rates below are per 100K Greek words.
     Theodore, PG 33, 66) and in the Origenist controversy (Epiphanius, PG 41–43).
 
 
+**PG 20–21, Eusebius (2026-11-14).**
+- **PG 20** (*Historia ecclesiastica*, *Vita Constantini*): 0 τροπολογ- and 5 ἀλληγορ-.
+  κατὰ τὴν λέξιν (27×) is the historian's, not the exegete's.
+- **PG 21** (*Praeparatio evangelica*): one window, at the proem of book II (col. ≈91). The ancient
+  theologians, he says, "referred nothing to physical tropologies (εἰς φυσικὰς … τροπολογίας), did not
+  allegorize (ἀλληγορεῖν) the myths about the gods, but kept the stories on the bare letter
+  (ἐπὶ μόνης … τῆς λέξεως)."
+  - τροπολογία is again figurative reading in general, a synonym of ἀλληγορεῖν, set against
+    λέξις/ἱστορία. That is Origen's use in *Contra Celsum* IV (section 13), here applied to pagan
+    physical allegory.
+  - It is still a pair, not a third sense.
+  - The volume's 38 ἀλληγορ- (15.5/100K) sit in the same discussions of myth.
+  - Its ἠθικός (18×) is ethics as a branch of philosophy, not a sense of Scripture.
+
 ## 13. De Lubac's PG citations against the Greek (2026-11-14)
 
 This section tests de Lubac's PG references against what the Greek says. It names him and cites his
