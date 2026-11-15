@@ -1030,6 +1030,46 @@ letter or body against *rāzā* or spirit: the same pair as the Greek (section 1
   Antiochene exegetical θεωρία does not appear as a Syriac loan in this corpus.
 - **Timothy II** has *rāzā* 616 per 100K, in a commentary on the liturgical mysteries.
 
+## 16. Rabbinic Hebrew and Coptic: the vocabulary of the senses (2026-11-15, no tokens)
+
+Counts from `usus/scripts/usus_rabbinic.py` and `usus_coptic.py` (`census/rabbinic-terms.tsv`,
+`census/coptic-terms.tsv`). Corpora and licences: usus sections 5 and 6. Both lists are provisional.
+
+**Rabbinic (3.52M words).**
+1. **Pre-600 rabbinic texts do not name levels of meaning.** The later fourfold PaRDeS (פשט, רמז,
+   דרש, סוד) was the control, and it is absent as a scheme:
+   - **plain sense:** פשוטו "its plain sense" 31 hits (0.9 per 100K); the principle "a verse does not
+     leave its plain sense" 4 (all Bavli); כמשמעו "as it means" 88, mostly in the halakhic midrashim;
+     "the Torah speaks in human language" 32;
+   - **figure:** the parable formulas ("a parable: to what is the matter like?", "a parable of a
+     king") 175; רמז "hint" 70; דוגמא "figure, example" 32; the *doreshe reshumot*, a name for
+     allegorical interpreters, 15;
+   - **esoteric:** סוד "secret" 69; the restricted topics *ma'aseh merkavah* and *ma'aseh bereshit* 84.
+     These name subjects, not a sense of the text.
+2. **What is named is the activity.** The *derash* family (to expound, exposition) is 1,023 hits, 29 per
+   100K, against 13 per 100K for all the core sense terms together. The rabbis talk about reading as
+   something done to a verse, by rules (usus section 5: the reading moves run to 9.9 per 1,000 words
+   in the halakhic midrashim), not as a layer the verse has.
+3. **The parable is where figure lives.** The parable formulas cluster in the midrashim (25 per 100K
+   in the halakhic midrashim, 24 in the aggadic), against 1–3 in the Talmuds, 4–6 in the Tosefta and almost none in the Mishnah.
+4. **Against the Christian corpora.** Greek and Latin name a letter and a higher sense (sections 12,
+   14a); Syriac names the same two in native words (section 15). The rabbinic corpus has a word for
+   the plain sense, used rarely, and no word for a higher sense at all; its counterpart to allegory is
+   the parable and the activity of *derash*.
+
+**Coptic (282K words).**
+1. **The same pattern as Syriac.** ἀλληγορία, ἀναγωγή, τροπολογία and ἱστορία: **0 hits each**, though
+   Coptic borrows Greek words freely. What was borrowed: τύπος 96, πνευματικός 59, θεωρία (noun and verb)
+   50, σύμβολον 6, αἴνιγμα 5.
+2. **But most of it is one Gnostic book.** *Pistis Sophia* has 66 of the 96 τύπος, all 6 σύμβολον, 19 of 24
+   παραβολή, and 1,009 of the 1,077 μυστήριον. Its "mysteries" and "types" are cosmological, about
+   the heavenly realms, as far as a count can show; whether any are exegetical needs reading, which
+   this study does not do.
+3. **θεωρία is again a hagiographic and monastic word,** as in Syriac: the *Life of John of
+   Constantinople* 10, the *Life of Pisentius* 8, Pseudo-Celestinus 5; all of Shenoute 1.
+4. **Dates.** Several Coptic works are 6th–7th century (Pisentius, Theodosius) and the manuscripts
+   later still; the Coptic counts are not a strictly pre-600 sample.
+
 ## Next
 
 1. Part I is in `ledger/claims-partI.tsv`, enriched, with `ledger/READING-MAP-partI.md` (3.7).

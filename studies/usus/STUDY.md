@@ -269,3 +269,71 @@ prose with prose, not with the Greek and Latin rates.
 3. **The verse homilists name the senses most.** Narsai (C1 1.29), Jacob of Serugh (0.97) and Isaac
    of Nineveh (1.43) are high. So is Timothy II's commentary on the mysteries, the liturgy and
    sacraments.
+
+## 5. Rabbinic Hebrew and Aramaic: Sefaria (2026-11-15, no tokens)
+
+**Corpus and method.** `scripts/usus_rabbinic.py`, lists in `scripts/lists_rabbinic.py`.
+- **Texts:** Sefaria, open-licence editions only (licence of every edition checked; 40 texts swapped
+  to an open edition, 7 dropped). Mishnah, Tosefta (each tractate once, Lieberman preferred), both
+  Talmuds, the halakhic midrashim, Bereshit Rabbah, Pesikta de-Rav Kahana, Avot de-Rabbi Natan.
+- **Dropped for licence:** Vayikra, Eikhah, Ruth, Esther and Shir HaShirim Rabbah, the Mekhilta
+  de-R. Yishmael, Sifra. The open Bereshit Rabbah (Wikisource) is partial: 38K words.
+- **Bible:** Tanakh, unpointed, Public Domain. **Size:** 3.52M words; 203 works of 1,000+ words;
+  14,027 citations.
+- **Lists:** frozen 2026-11-15 after one frequency count, before any result was read. **Provisional,
+  pending a reader of rabbinic Hebrew and Aramaic.** One mechanical addition to the window rule:
+  phrases are matched first, so the כתיב inside מאי דכתיב ("what is written") counts as a lemma
+  question (B4), not as authority.
+
+**Check of the matching.** Precision is good on the sample (Job 28:12–14 after שנאמר in Avot de-R.
+Natan; 1 Kgs 20:35–36 after וכתיב; Zech 14:8 after כתיב; Lev 19:17–18 woven into Sifre Devarim).
+Recall is low: rabbinic texts often quote three or four words and then write "etc.", which a
+5-gram cannot catch. **Rates are floors**, as in Syriac.
+
+| | works | words | cites/1k | authority | B0 none | C1/1k | C2/1k |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Talmud (Bavli, Yerushalmi) | 76 | 2.62M | 3.20 | **56%** | 28% | 0.09 | 3.40 |
+| law code (Mishnah, Tosefta) | 120 | 0.49M | 1.84 | 43% | 47% | 0.07 | 1.57 |
+| halakhic midrash (Sifre, Sifre Zuta, Midrash Tannaim) | 4 | 0.27M | 11.25 | 45% | 39% | 0.47 | **9.92** |
+| exegetical midrash (Bereshit Rabbah, partial) | 1 | 0.04M | 13.90 | 34% | 49% | 0.74 | 2.73 |
+| homiletic midrash (Pesikta de-Rav Kahana) | 1 | 0.06M | 13.63 | **18%** | **80%** | 0.29 | 1.30 |
+
+**Findings**
+1. **The order is argument against exposition, not commentary against everything else.** Legal
+   argument (Talmud) introduces Scripture as authority most (56%); the homiletic midrash least
+   (18%), weaving 80% of its verses in with no formula at all. Halakhic midrash is verse-by-verse in
+   form but legal in purpose, and it sits with the Talmud (45%), not with the homily. In the
+   Christian corpora the commentaries are lowest; here the line falls between deriving law from a
+   verse and preaching on it. A genre being "commentary" in form is not what lowers the authority
+   share; what lowers it is not arguing.
+2. **The halakhic midrashim talk most about how to read** (C2 9.9 per 1,000 words: "this teaches",
+   "I would understand", "from here", the inclusion and exclusion terms, *qal va-ḥomer*). That is
+   three times the Talmud and six times the law codes.
+3. **But they almost never name a sense** (C1 0.47). Reading is talked about as a procedure (rules,
+   inferences) rather than as levels. See sensus section 16.
+4. **The Mishnah cites least** (0.5–3.6 per 1,000 by order). It is a law code that mostly does not
+   argue from Scripture at all.
+
+**Do not compare C2 across languages.** The rabbinic C2 list includes the hermeneutical rules
+and the inclusion terms, which have no counterpart in the Greek and Latin lists; the rates are
+comparable within this corpus only.
+
+## 6. Coptic: Coptic Scriptorium (2026-11-15, no tokens)
+
+**Corpus and method.** `scripts/usus_coptic.py`, lists in `scripts/lists_coptic.py`.
+- **Texts:** 367 open-licence documents (CC BY, CC BY-SA, public domain); NC-licensed lives and
+  unlicensed documents skipped. One corpus folder = one work. 282K words; 46 works of 1,000+ words.
+- **Bible:** Sahidic OT plus **Bohairic** NT (both CC BY-SA). The Sahidic NT is "academic use only"
+  and was not used. Matching is on lemma 5-grams of bound groups.
+- **Lists:** frozen 2026-11-15 after one frequency count. **Provisional, pending a Coptologist.**
+- A parser fix during the run: the Bible files list their annotation attributes in a different order
+  from the other corpora, and the first run read nothing from them (12 citations). Fixed to read
+  attributes in any order; no list was changed.
+
+**Result: 229 citations, too few to rank genres.** Precision is good (Ps 52:8 "I am like an olive
+tree"; "everyone who fears God", Psalms; the Old Testament formula "your servant has found favour
+before you", Gen 18:3 and elsewhere), but
+recall is very low because the New Testament can only be found through the Bohairic version. The
+usus measures for Coptic are reported in `census/usus-coptic-*.tsv` and not interpreted here. The
+open Coptic corpus also has no commentary and no polemic, so the genre test cannot be run in Coptic.
+What Coptic does give is its sense vocabulary (sensus section 16).

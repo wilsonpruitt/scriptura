@@ -1,0 +1,6 @@
+key	works	words	cites_per_1k	authority_share	B1_share	B3_share	B4_share	B0_share	C1_per_1k	C2_per_1k
+history-hagiography	16	106286	0.405	0.419	0.116	0.233	0.000	0.349	0.706	0.433
+apocryphal-gnostic	3	61424	0.912	0.375	0.000	0.054	0.000	0.571	1.286	2.686
+monastic	16	59136	1.792	0.340	0.123	0.226	0.000	0.434	0.338	1.201
+homily	10	45906	0.501	0.435	0.130	0.174	0.000	0.391	0.980	1.242
+papyri	1	1243	0.805	0.000	0.000	1.000	0.000	0.000	1.609	0.000

@@ -1,0 +1,204 @@
+work	genre	words	cites	cites_per_1k	scripture_share	B1_share	B2_share	B3_share	B4_share	B0_share	C1_per_1k	C2_per_1k	C3_per_1k	C1	C2	B1	B2	B3	B4	B0
+Midrash/Aggadah/Midrash Rabbah/Bereshit Rabbah	commentary	38121	530	13.903	0.091	0.287	0.055	0.145	0.023	0.491	0.735	2.728	0.525	28	104	152	29	77	12	260
+Midrash/Aggadah/Pesikta DeRav Kahana	homily	64774	883	13.632	0.089	0.010	0.171	0.019	0.000	0.800	0.293	1.297	0.834	19	84	9	151	17	0	706
+Midrash/Halakhah/Midrash Tannaim on Deuteronomy	commentary-halakhic	103445	928	8.971	0.056	0.142	0.109	0.116	0.027	0.606	0.261	8.217	1.150	27	850	132	101	108	25	562
+Midrash/Halakhah/Sifrei Bamidbar	commentary-halakhic	56793	710	12.502	0.082	0.472	0.056	0.173	0.028	0.270	0.669	16.217	0.740	38	921	335	40	123	20	192
+Midrash/Halakhah/Sifrei Devarim	commentary-halakhic	76428	1056	13.817	0.093	0.571	0.040	0.122	0.015	0.252	0.680	8.518	1.295	52	651	603	42	129	16	266
+Midrash/Halakhah/Sifrei Zuta	commentary-halakhic	37044	384	10.366	0.067	0.258	0.078	0.156	0.016	0.492	0.297	7.883	0.270	11	292	99	30	60	6	189
+Mishnah/Seder Kodashim/Mishnah Arakhin	law-code	2580	9	3.488	0.021	1.000	0.000	0.000	0.000	0.000	0.000	0.775	0.000	0	2	9	0	0	0	0
+Mishnah/Seder Kodashim/Mishnah Bekhorot	law-code	3671	2	0.545	0.003	1.000	0.000	0.000	0.000	0.000	0.000	1.907	0.000	0	7	2	0	0	0	0
+Mishnah/Seder Kodashim/Mishnah Chullin	law-code	3705	6	1.619	0.009	0.667	0.167	0.167	0.000	0.000	0.000	0.810	0.000	0	3	4	1	1	0	0
+Mishnah/Seder Kodashim/Mishnah Keritot	law-code	2746	3	1.092	0.006	1.000	0.000	0.000	0.000	0.000	0.000	2.913	0.000	0	8	3	0	0	0	0
+Mishnah/Seder Kodashim/Mishnah Meilah	law-code	1774	0	0.000	0.000	0.000	0.000	0.000	0.000	0.000	0.000	0.000	0.000	0	0	0	0	0	0	0
+Mishnah/Seder Kodashim/Mishnah Menachot	law-code	5259	6	1.141	0.007	0.500	0.000	0.333	0.000	0.167	0.000	2.282	0.000	0	12	3	0	2	0	1
+Mishnah/Seder Kodashim/Mishnah Middot	law-code	2302	8	3.475	0.035	0.875	0.000	0.000	0.000	0.125	0.000	2.172	0.000	0	5	7	0	0	0	1
+Mishnah/Seder Kodashim/Mishnah Tamid	law-code	2129	6	2.818	0.019	0.000	0.167	0.000	0.000	0.833	0.470	1.879	0.000	1	4	0	1	0	0	5
+Mishnah/Seder Kodashim/Mishnah Temurah	law-code	1841	2	1.086	0.008	0.500	0.000	0.500	0.000	0.000	0.000	0.543	0.000	0	1	1	0	1	0	0
+Mishnah/Seder Kodashim/Mishnah Zevachim	law-code	5001	6	1.200	0.009	1.000	0.000	0.000	0.000	0.000	0.000	0.400	0.000	0	2	6	0	0	0	0
+Mishnah/Seder Moed/Mishnah Beitzah	law-code	1493	0	0.000	0.000	0.000	0.000	0.000	0.000	0.000	0.000	2.009	0.000	0	3	0	0	0	0	0
+Mishnah/Seder Moed/Mishnah Eruvin	law-code	3798	0	0.000	0.000	0.000	0.000	0.000	0.000	0.000	0.000	4.476	0.263	0	17	0	0	0	0	0
+Mishnah/Seder Moed/Mishnah Megillah	law-code	1279	1	0.782	0.004	0.000	0.000	0.000	0.000	1.000	0.000	0.782	0.782	0	1	0	0	0	0	1
+Mishnah/Seder Moed/Mishnah Pesachim	law-code	3755	3	0.799	0.005	0.667	0.000	0.000	0.000	0.333	0.000	0.533	0.000	0	2	2	0	0	0	1
+Mishnah/Seder Moed/Mishnah Rosh Hashanah	law-code	1562	5	3.201	0.025	0.600	0.000	0.200	0.000	0.200	0.000	0.000	1.280	0	0	3	0	1	0	1
+Mishnah/Seder Moed/Mishnah Shabbat	law-code	5367	9	1.677	0.012	0.889	0.000	0.111	0.000	0.000	0.000	0.559	0.373	0	3	8	0	1	0	0
+Mishnah/Seder Moed/Mishnah Shekalim	law-code	2382	4	1.679	0.011	0.500	0.000	0.250	0.000	0.250	0.000	0.840	0.840	0	2	2	0	1	0	1
+Mishnah/Seder Moed/Mishnah Sukkah	law-code	2161	0	0.000	0.000	0.000	0.000	0.000	0.000	0.000	0.463	1.388	0.463	1	3	0	0	0	0	0
+Mishnah/Seder Moed/Mishnah Ta'anit	law-code	1783	11	6.169	0.048	0.455	0.000	0.182	0.091	0.273	0.000	1.683	0.000	0	3	5	0	2	1	3
+Mishnah/Seder Moed/Mishnah Yoma	law-code	2949	8	2.713	0.020	0.750	0.000	0.000	0.000	0.250	0.000	1.017	0.000	0	3	6	0	0	0	2
+Mishnah/Seder Nashim/Mishnah Gittin	law-code	3747	4	1.068	0.006	1.000	0.000	0.000	0.000	0.000	0.000	2.669	0.000	0	10	4	0	0	0	0
+Mishnah/Seder Nashim/Mishnah Ketubot	law-code	5065	1	0.197	0.001	1.000	0.000	0.000	0.000	0.000	0.000	1.579	0.000	0	8	1	0	0	0	0
+Mishnah/Seder Nashim/Mishnah Kiddushin	law-code	2206	3	1.360	0.011	1.000	0.000	0.000	0.000	0.000	0.000	2.720	0.907	0	6	3	0	0	0	0
+Mishnah/Seder Nashim/Mishnah Nazir	law-code	3106	3	0.966	0.007	0.333	0.000	0.333	0.000	0.333	0.000	1.610	0.000	0	5	1	0	1	0	1
+Mishnah/Seder Nashim/Mishnah Nedarim	law-code	4348	5	1.150	0.009	0.600	0.000	0.200	0.000	0.200	0.000	0.690	0.460	0	3	3	0	1	0	1
+Mishnah/Seder Nashim/Mishnah Sotah	law-code	3812	44	11.542	0.091	0.477	0.000	0.091	0.000	0.432	0.787	3.410	1.312	3	13	21	0	4	0	19
+Mishnah/Seder Nashim/Mishnah Yevamot	law-code	6621	8	1.208	0.009	0.375	0.000	0.250	0.000	0.375	0.000	0.302	0.000	0	2	3	0	2	0	3
+Mishnah/Seder Nezikin/Mishnah Avodah Zarah	law-code	2302	5	2.172	0.013	1.000	0.000	0.000	0.000	0.000	0.000	0.869	0.000	0	2	5	0	0	0	0
+Mishnah/Seder Nezikin/Mishnah Bava Batra	law-code	4700	1	0.213	0.002	0.000	0.000	0.000	0.000	1.000	0.000	3.191	0.213	0	15	0	0	0	0	1
+Mishnah/Seder Nezikin/Mishnah Bava Kamma	law-code	4219	9	2.133	0.019	0.778	0.000	0.222	0.000	0.000	0.000	0.237	0.000	0	1	7	0	2	0	0
+Mishnah/Seder Nezikin/Mishnah Bava Metzia	law-code	4804	7	1.457	0.009	0.571	0.000	0.000	0.000	0.429	0.000	1.041	0.208	0	5	4	0	0	0	3
+Mishnah/Seder Nezikin/Mishnah Eduyot	law-code	3872	4	1.033	0.007	1.000	0.000	0.000	0.000	0.000	0.000	1.033	0.000	0	4	4	0	0	0	0
+Mishnah/Seder Nezikin/Mishnah Horayot	law-code	1001	1	0.999	0.005	1.000	0.000	0.000	0.000	0.000	0.000	0.000	0.000	0	0	1	0	0	0	0
+Mishnah/Seder Nezikin/Mishnah Makkot	law-code	2081	11	5.286	0.036	0.818	0.000	0.000	0.000	0.182	0.000	4.325	0.961	0	9	9	0	0	0	2
+Mishnah/Seder Nezikin/Mishnah Sanhedrin	law-code	5162	36	6.974	0.048	0.667	0.000	0.083	0.000	0.250	0.000	3.100	0.581	0	16	24	0	3	0	9
+Mishnah/Seder Nezikin/Mishnah Shevuot	law-code	3403	0	0.000	0.000	0.000	0.000	0.000	0.000	0.000	0.000	0.294	0.000	0	1	0	0	0	0	0
+Mishnah/Seder Nezikin/Pirkei Avot	law-code	4564	55	12.051	0.093	0.764	0.000	0.236	0.000	0.000	0.000	1.096	2.410	0	5	42	0	13	0	0
+Mishnah/Seder Tahorot/Mishnah Kelim	law-code	10015	0	0.000	0.000	0.000	0.000	0.000	0.000	0.000	0.000	2.097	0.000	0	21	0	0	0	0	0
+Mishnah/Seder Tahorot/Mishnah Makhshirin	law-code	2168	1	0.461	0.002	1.000	0.000	0.000	0.000	0.000	0.000	0.923	0.000	0	2	1	0	0	0	0
+Mishnah/Seder Tahorot/Mishnah Mikvaot	law-code	3142	1	0.318	0.002	1.000	0.000	0.000	0.000	0.000	0.318	1.273	0.000	1	4	1	0	0	0	0
+Mishnah/Seder Tahorot/Mishnah Negaim	law-code	5451	10	1.835	0.025	0.500	0.000	0.000	0.000	0.500	0.000	0.183	0.000	0	1	5	0	0	0	5
+Mishnah/Seder Tahorot/Mishnah Niddah	law-code	3070	1	0.326	0.003	1.000	0.000	0.000	0.000	0.000	0.000	0.651	0.000	0	2	1	0	0	0	0
+Mishnah/Seder Tahorot/Mishnah Oholot	law-code	6046	0	0.000	0.000	0.000	0.000	0.000	0.000	0.000	0.000	1.158	0.000	0	7	0	0	0	0	0
+Mishnah/Seder Tahorot/Mishnah Oktzin	law-code	1018	1	0.982	0.005	1.000	0.000	0.000	0.000	0.000	0.000	3.929	0.000	0	4	1	0	0	0	0
+Mishnah/Seder Tahorot/Mishnah Parah	law-code	3839	3	0.781	0.005	0.667	0.000	0.333	0.000	0.000	0.000	0.521	0.781	0	2	2	0	1	0	0
+Mishnah/Seder Tahorot/Mishnah Tahorot	law-code	3761	0	0.000	0.000	0.000	0.000	0.000	0.000	0.000	0.000	0.266	0.000	0	1	0	0	0	0	0
+Mishnah/Seder Tahorot/Mishnah Tevul Yom	law-code	1113	0	0.000	0.000	0.000	0.000	0.000	0.000	0.000	0.000	1.797	0.000	0	2	0	0	0	0	0
+Mishnah/Seder Tahorot/Mishnah Yadayim	law-code	1581	6	3.795	0.026	1.000	0.000	0.000	0.000	0.000	0.000	0.000	4.428	0	0	6	0	0	0	0
+Mishnah/Seder Tahorot/Mishnah Zavim	law-code	1573	0	0.000	0.000	0.000	0.000	0.000	0.000	0.000	0.000	0.000	0.000	0	0	0	0	0	0	0
+Mishnah/Seder Zeraim/Mishnah Berakhot	law-code	2157	4	1.854	0.013	0.750	0.000	0.250	0.000	0.000	0.000	0.927	0.464	0	2	3	0	1	0	0
+Mishnah/Seder Zeraim/Mishnah Bikkurim	law-code	1301	3	2.306	0.014	0.667	0.000	0.000	0.000	0.333	0.000	0.769	0.000	0	1	2	0	0	0	1
+Mishnah/Seder Zeraim/Mishnah Challah	law-code	1238	1	0.808	0.006	1.000	0.000	0.000	0.000	0.000	0.000	0.808	0.000	0	1	1	0	0	0	0
+Mishnah/Seder Zeraim/Mishnah Demai	law-code	1878	0	0.000	0.000	0.000	0.000	0.000	0.000	0.000	0.000	0.000	0.000	0	0	0	0	0	0	0
+Mishnah/Seder Zeraim/Mishnah Kilayim	law-code	2932	0	0.000	0.000	0.000	0.000	0.000	0.000	0.000	0.000	3.070	0.000	0	9	0	0	0	0	0
+Mishnah/Seder Zeraim/Mishnah Maaser Sheni	law-code	2253	3	1.332	0.009	0.000	0.000	0.000	0.000	1.000	0.000	0.444	0.000	0	1	0	0	0	0	3
+Mishnah/Seder Zeraim/Mishnah Maasrot	law-code	1509	0	0.000	0.000	0.000	0.000	0.000	0.000	0.000	0.000	0.000	0.000	0	0	0	0	0	0	0
+Mishnah/Seder Zeraim/Mishnah Orlah	law-code	1001	0	0.000	0.000	0.000	0.000	0.000	0.000	0.000	0.000	0.000	0.000	0	0	0	0	0	0	0
+Mishnah/Seder Zeraim/Mishnah Peah	law-code	2470	2	0.810	0.005	0.500	0.000	0.500	0.000	0.000	0.000	0.000	0.000	0	0	1	0	1	0	0
+Mishnah/Seder Zeraim/Mishnah Sheviit	law-code	3203	1	0.312	0.002	1.000	0.000	0.000	0.000	0.000	0.000	1.561	0.000	0	5	1	0	0	0	0
+Mishnah/Seder Zeraim/Mishnah Terumot	law-code	3567	0	0.000	0.000	0.000	0.000	0.000	0.000	0.000	0.000	0.280	0.000	0	1	0	0	0	0	0
+Talmud/Bavli/Minor Tractates/Avot DeRabbi Natan	other	30184	263	8.713	0.067	0.437	0.125	0.125	0.019	0.293	0.431	5.334	1.756	13	161	115	33	33	5	77
+Talmud/Bavli/Seder Kodashim/Arakhin	talmud	24428	97	3.971	0.025	0.660	0.072	0.093	0.031	0.144	0.123	2.947	0.655	3	72	64	7	9	3	14
+Talmud/Bavli/Seder Kodashim/Bekhorot	talmud	40353	73	1.809	0.012	0.534	0.027	0.123	0.055	0.260	0.000	3.940	0.421	0	159	39	2	9	4	19
+Talmud/Bavli/Seder Kodashim/Chullin	talmud	88395	159	1.799	0.012	0.553	0.050	0.119	0.038	0.239	0.147	4.412	0.328	13	390	88	8	19	6	38
+Talmud/Bavli/Seder Kodashim/Keritot	talmud	26033	60	2.305	0.014	0.533	0.017	0.067	0.000	0.383	0.192	5.186	0.615	5	135	32	1	4	0	23
+Talmud/Bavli/Seder Kodashim/Meilah	talmud	8090	8	0.989	0.006	0.625	0.000	0.250	0.000	0.125	0.000	3.585	0.000	0	29	5	0	2	0	1
+Talmud/Bavli/Seder Kodashim/Menachot	talmud	72242	209	2.893	0.019	0.531	0.043	0.129	0.024	0.273	0.055	4.402	0.512	4	318	111	9	27	5	57
+Talmud/Bavli/Seder Kodashim/Tamid	talmud	4931	17	3.448	0.023	0.471	0.059	0.235	0.000	0.235	0.203	3.042	0.203	1	15	8	1	4	0	4
+Talmud/Bavli/Seder Kodashim/Temurah	talmud	22895	54	2.359	0.016	0.574	0.019	0.130	0.000	0.278	0.000	3.538	0.218	0	81	31	1	7	0	15
+Talmud/Bavli/Seder Kodashim/Zevachim	talmud	67852	190	2.800	0.018	0.532	0.042	0.163	0.032	0.232	0.133	5.247	0.427	9	356	101	8	31	6	44
+Talmud/Bavli/Seder Moed/Beitzah	talmud	25036	16	0.639	0.005	0.688	0.000	0.125	0.125	0.062	0.000	2.756	0.040	0	69	11	0	2	2	1
+Talmud/Bavli/Seder Moed/Chagigah	talmud	18160	133	7.324	0.053	0.586	0.053	0.083	0.083	0.195	0.220	5.782	2.093	4	105	78	7	11	11	26
+Talmud/Bavli/Seder Moed/Eruvin	talmud	67097	100	1.490	0.010	0.630	0.040	0.080	0.110	0.140	0.030	5.395	0.432	2	362	63	4	8	11	14
+Talmud/Bavli/Seder Moed/Megillah	talmud	28182	217	7.700	0.054	0.530	0.023	0.138	0.037	0.272	0.071	4.081	2.945	2	115	115	5	30	8	59
+Talmud/Bavli/Seder Moed/Moed Katan	talmud	22252	79	3.550	0.025	0.557	0.101	0.139	0.051	0.152	0.045	4.134	0.629	1	92	44	8	11	4	12
+Talmud/Bavli/Seder Moed/Pesachim	talmud	81000	257	3.173	0.022	0.580	0.023	0.132	0.027	0.237	0.037	4.222	0.247	3	342	149	6	34	7	61
+Talmud/Bavli/Seder Moed/Rosh Hashanah	talmud	22875	148	6.470	0.055	0.541	0.014	0.176	0.041	0.230	0.131	3.672	1.224	3	84	80	2	26	6	34
+Talmud/Bavli/Seder Moed/Shabbat	talmud	112297	311	2.769	0.020	0.601	0.048	0.106	0.042	0.203	0.205	2.983	0.436	23	335	187	15	33	13	63
+Talmud/Bavli/Seder Moed/Sukkah	talmud	32008	71	2.218	0.015	0.620	0.042	0.070	0.070	0.197	0.156	4.530	0.406	5	145	44	3	5	5	14
+Talmud/Bavli/Seder Moed/Taanit	talmud	26134	173	6.620	0.051	0.659	0.046	0.092	0.040	0.162	0.153	2.449	0.957	4	64	114	8	16	7	28
+Talmud/Bavli/Seder Moed/Yoma	talmud	55813	314	5.626	0.040	0.576	0.029	0.105	0.025	0.264	0.179	4.838	0.323	10	270	181	9	33	8	83
+Talmud/Bavli/Seder Nashim/Gittin	talmud	60562	94	1.552	0.011	0.394	0.053	0.191	0.128	0.234	0.083	3.022	0.330	5	183	37	5	18	12	22
+Talmud/Bavli/Seder Nashim/Ketubot	talmud	73053	113	1.547	0.011	0.549	0.018	0.097	0.044	0.292	0.151	3.367	0.301	11	246	62	2	11	5	33
+Talmud/Bavli/Seder Nashim/Kiddushin	talmud	58410	182	3.116	0.021	0.549	0.027	0.181	0.038	0.203	0.120	4.845	1.181	7	283	100	5	33	7	37
+Talmud/Bavli/Seder Nashim/Nazir	talmud	27761	67	2.413	0.015	0.358	0.045	0.104	0.030	0.463	0.000	6.376	0.216	0	177	24	3	7	2	31
+Talmud/Bavli/Seder Nashim/Nedarim	talmud	34597	65	1.879	0.012	0.677	0.000	0.108	0.046	0.169	0.145	4.827	0.549	5	167	44	0	7	3	11
+Talmud/Bavli/Seder Nashim/Sotah	talmud	38065	370	9.720	0.068	0.543	0.038	0.103	0.022	0.295	0.289	5.149	1.025	11	196	201	14	38	8	109
+Talmud/Bavli/Seder Nashim/Yevamot	talmud	83700	237	2.832	0.020	0.561	0.063	0.105	0.021	0.249	0.119	3.835	0.323	10	321	133	15	25	5	59
+Talmud/Bavli/Seder Nezikin/Avodah Zarah	talmud	50276	182	3.620	0.024	0.566	0.055	0.104	0.088	0.187	0.060	3.421	0.358	3	172	103	10	19	16	34
+Talmud/Bavli/Seder Nezikin/Bava Batra	talmud	88036	254	2.885	0.022	0.555	0.024	0.114	0.039	0.268	0.068	4.248	0.318	6	374	141	6	29	10	68
+Talmud/Bavli/Seder Nezikin/Bava Kamma	talmud	83525	168	2.011	0.013	0.565	0.071	0.083	0.048	0.232	0.024	4.286	0.192	2	358	95	12	14	8	39
+Talmud/Bavli/Seder Nezikin/Bava Metzia	talmud	83781	152	1.814	0.012	0.533	0.007	0.092	0.053	0.316	0.048	3.593	0.263	4	301	81	1	14	8	48
+Talmud/Bavli/Seder Nezikin/Horayot	talmud	12417	70	5.637	0.038	0.614	0.086	0.071	0.043	0.186	0.000	3.866	0.483	0	48	43	6	5	3	13
+Talmud/Bavli/Seder Nezikin/Makkot	talmud	17155	102	5.946	0.039	0.539	0.039	0.059	0.069	0.294	0.350	6.179	0.991	6	106	55	4	6	7	30
+Talmud/Bavli/Seder Nezikin/Sanhedrin	talmud	99884	964	9.651	0.071	0.528	0.045	0.115	0.059	0.253	0.210	4.776	0.711	21	477	509	43	111	57	244
+Talmud/Bavli/Seder Nezikin/Shevuot	talmud	32467	88	2.710	0.018	0.523	0.034	0.125	0.023	0.295	0.092	4.743	0.431	3	154	46	3	11	2	26
+Talmud/Bavli/Seder Tahorot/Niddah	talmud	49987	82	1.640	0.010	0.573	0.024	0.061	0.085	0.256	0.100	3.521	0.300	5	176	47	2	5	7	21
+Talmud/Bavli/Seder Zeraim/Berakhot	talmud	68797	388	5.640	0.039	0.616	0.064	0.098	0.052	0.170	0.145	3.547	1.134	10	244	239	25	38	20	66
+Talmud/Yerushalmi/Seder Moed/Jerusalem Talmud Beitzah	talmud	11653	11	0.944	0.007	0.091	0.000	0.636	0.000	0.273	0.000	1.373	0.257	0	16	1	0	7	0	3
+Talmud/Yerushalmi/Seder Moed/Jerusalem Talmud Chagigah	talmud	13494	31	2.297	0.015	0.387	0.000	0.194	0.000	0.419	0.074	3.038	0.889	1	41	12	0	6	0	13
+Talmud/Yerushalmi/Seder Moed/Jerusalem Talmud Eruvin	talmud	26807	14	0.522	0.003	0.286	0.000	0.286	0.000	0.429	0.000	0.821	0.149	0	22	4	0	4	0	6
+Talmud/Yerushalmi/Seder Moed/Jerusalem Talmud Megillah	talmud	19435	62	3.190	0.021	0.274	0.113	0.145	0.000	0.468	0.000	1.852	1.904	0	36	17	7	9	0	29
+Talmud/Yerushalmi/Seder Moed/Jerusalem Talmud Moed Katan	talmud	12424	21	1.690	0.012	0.048	0.190	0.000	0.000	0.762	0.000	0.563	0.080	0	7	1	4	0	0	16
+Talmud/Yerushalmi/Seder Moed/Jerusalem Talmud Pesachim	talmud	34825	103	2.958	0.018	0.388	0.019	0.165	0.010	0.417	0.000	2.642	0.201	0	92	40	2	17	1	43
+Talmud/Yerushalmi/Seder Moed/Jerusalem Talmud Rosh Hashanah	talmud	12266	43	3.506	0.024	0.419	0.070	0.116	0.000	0.395	0.000	2.364	0.489	0	29	18	3	5	0	17
+Talmud/Yerushalmi/Seder Moed/Jerusalem Talmud Shabbat	talmud	49030	87	1.774	0.012	0.356	0.046	0.195	0.000	0.402	0.061	1.489	0.469	3	73	31	4	17	0	35
+Talmud/Yerushalmi/Seder Moed/Jerusalem Talmud Shekalim	talmud	17390	69	3.968	0.027	0.406	0.043	0.072	0.087	0.391	0.000	1.610	0.403	0	28	28	3	5	6	27
+Talmud/Yerushalmi/Seder Moed/Jerusalem Talmud Sukkah	talmud	13209	26	1.968	0.014	0.385	0.077	0.115	0.000	0.423	0.076	1.666	0.151	1	22	10	2	3	0	11
+Talmud/Yerushalmi/Seder Moed/Jerusalem Talmud Taanit	talmud	19824	155	7.819	0.053	0.348	0.026	0.161	0.013	0.452	0.202	1.917	1.009	4	38	54	4	25	2	70
+Talmud/Yerushalmi/Seder Moed/Jerusalem Talmud Yoma	talmud	24175	77	3.185	0.019	0.442	0.065	0.182	0.026	0.286	0.041	2.771	0.165	1	67	34	5	14	2	22
+Talmud/Yerushalmi/Seder Nashim/Jerusalem Talmud Gittin	talmud	25131	17	0.676	0.004	0.412	0.118	0.176	0.000	0.294	0.040	0.756	0.199	1	19	7	2	3	0	5
+Talmud/Yerushalmi/Seder Nashim/Jerusalem Talmud Ketubot	talmud	37299	35	0.938	0.006	0.400	0.000	0.171	0.057	0.371	0.000	1.904	0.429	0	71	14	0	6	2	13
+Talmud/Yerushalmi/Seder Nashim/Jerusalem Talmud Kiddushin	talmud	28034	94	3.353	0.022	0.362	0.064	0.128	0.000	0.447	0.000	2.568	0.428	0	72	34	6	12	0	42
+Talmud/Yerushalmi/Seder Nashim/Jerusalem Talmud Nazir	talmud	23007	43	1.869	0.011	0.535	0.047	0.116	0.047	0.256	0.000	1.782	0.261	0	41	23	2	5	2	11
+Talmud/Yerushalmi/Seder Nashim/Jerusalem Talmud Nedarim	talmud	20635	41	1.987	0.012	0.317	0.073	0.122	0.049	0.439	0.000	0.969	0.291	0	20	13	3	5	2	18
+Talmud/Yerushalmi/Seder Nashim/Jerusalem Talmud Sotah	talmud	26815	166	6.191	0.041	0.488	0.042	0.090	0.018	0.361	0.186	2.834	0.820	5	76	81	7	15	3	60
+Talmud/Yerushalmi/Seder Nashim/Jerusalem Talmud Yevamot	talmud	44933	81	1.803	0.012	0.358	0.062	0.086	0.012	0.481	0.000	1.447	0.312	0	65	29	5	7	1	39
+Talmud/Yerushalmi/Seder Nezikin/Jerusalem Talmud Avodah Zarah	talmud	21029	66	3.139	0.019	0.364	0.091	0.136	0.015	0.394	0.048	1.236	0.476	1	26	24	6	9	1	26
+Talmud/Yerushalmi/Seder Nezikin/Jerusalem Talmud Bava Batra	talmud	15906	7	0.440	0.003	0.143	0.000	0.429	0.143	0.286	0.189	1.195	0.126	3	19	1	0	3	1	2
+Talmud/Yerushalmi/Seder Nezikin/Jerusalem Talmud Bava Kamma	talmud	16801	24	1.428	0.009	0.458	0.042	0.083	0.000	0.417	0.000	1.726	0.119	0	29	11	1	2	0	10
+Talmud/Yerushalmi/Seder Nezikin/Jerusalem Talmud Bava Metzia	talmud	15591	11	0.706	0.004	0.909	0.000	0.000	0.091	0.000	0.064	1.283	0.128	1	20	10	0	0	1	0
+Talmud/Yerushalmi/Seder Nezikin/Jerusalem Talmud Horayot	talmud	10271	35	3.408	0.021	0.286	0.029	0.371	0.000	0.314	0.000	2.921	1.168	0	30	10	1	13	0	11
+Talmud/Yerushalmi/Seder Nezikin/Jerusalem Talmud Makkot	talmud	5129	32	6.239	0.037	0.500	0.000	0.094	0.062	0.344	0.000	2.340	1.755	0	12	16	0	3	2	11
+Talmud/Yerushalmi/Seder Nezikin/Jerusalem Talmud Sanhedrin	talmud	40945	337	8.231	0.056	0.383	0.071	0.134	0.012	0.401	0.098	3.297	0.855	4	135	129	24	45	4	135
+Talmud/Yerushalmi/Seder Nezikin/Jerusalem Talmud Shevuot	talmud	20508	31	1.512	0.009	0.419	0.032	0.032	0.097	0.419	0.000	2.389	0.000	0	49	13	1	1	3	13
+Talmud/Yerushalmi/Seder Tahorot/Jerusalem Talmud Niddah	talmud	7464	8	1.072	0.007	0.500	0.000	0.125	0.000	0.375	0.000	0.938	0.000	0	7	4	0	1	0	3
+Talmud/Yerushalmi/Seder Zeraim/Jerusalem Talmud Berakhot	talmud	40355	139	3.444	0.022	0.309	0.029	0.194	0.000	0.468	0.149	0.966	0.892	6	39	43	4	27	0	65
+Talmud/Yerushalmi/Seder Zeraim/Jerusalem Talmud Bikkurim	talmud	7534	29	3.849	0.025	0.586	0.069	0.103	0.000	0.241	0.000	2.655	0.398	0	20	17	2	3	0	7
+Talmud/Yerushalmi/Seder Zeraim/Jerusalem Talmud Challah	talmud	11005	22	1.999	0.014	0.500	0.000	0.000	0.000	0.500	0.000	0.818	0.000	0	9	11	0	0	0	11
+Talmud/Yerushalmi/Seder Zeraim/Jerusalem Talmud Demai	talmud	16597	7	0.422	0.002	0.429	0.000	0.143	0.000	0.429	0.000	0.121	0.060	0	2	3	0	1	0	3
+Talmud/Yerushalmi/Seder Zeraim/Jerusalem Talmud Kilayim	talmud	19042	26	1.365	0.009	0.423	0.077	0.038	0.038	0.423	0.000	1.418	0.000	0	27	11	2	1	1	11
+Talmud/Yerushalmi/Seder Zeraim/Jerusalem Talmud Maaser Sheni	talmud	14771	22	1.489	0.010	0.227	0.000	0.227	0.000	0.545	0.068	1.016	0.068	1	15	5	0	5	0	12
+Talmud/Yerushalmi/Seder Zeraim/Jerusalem Talmud Maasrot	talmud	11172	8	0.716	0.005	0.625	0.125	0.000	0.000	0.250	0.000	1.074	0.000	0	12	5	1	0	0	2
+Talmud/Yerushalmi/Seder Zeraim/Jerusalem Talmud Orlah	talmud	9316	19	2.040	0.014	0.526	0.000	0.105	0.053	0.316	0.000	1.610	0.215	0	15	10	0	2	1	6
+Talmud/Yerushalmi/Seder Zeraim/Jerusalem Talmud Peah	talmud	20615	60	2.911	0.019	0.450	0.083	0.167	0.000	0.300	0.049	1.746	0.340	1	36	27	5	10	0	18
+Talmud/Yerushalmi/Seder Zeraim/Jerusalem Talmud Sheviit	talmud	21178	34	1.605	0.009	0.441	0.059	0.206	0.000	0.294	0.000	1.700	0.189	0	36	15	2	7	0	10
+Talmud/Yerushalmi/Seder Zeraim/Jerusalem Talmud Terumot	talmud	25877	18	0.696	0.004	0.222	0.000	0.222	0.000	0.556	0.000	0.850	0.116	0	22	4	0	4	0	10
+Tosefta/Lieberman Edition/Seder Moed/Tosefta Beitzah (Lieberman)	law-code	3366	0	0.000	0.000	0.000	0.000	0.000	0.000	0.000	0.000	0.891	0.000	0	3	0	0	0	0	0
+Tosefta/Lieberman Edition/Seder Moed/Tosefta Chagigah (Lieberman)	law-code	2789	5	1.793	0.013	0.200	0.000	0.000	0.000	0.800	0.717	4.661	0.717	2	13	1	0	0	0	4
+Tosefta/Lieberman Edition/Seder Moed/Tosefta Eruvin (Lieberman)	law-code	6896	0	0.000	0.000	0.000	0.000	0.000	0.000	0.000	0.000	2.320	0.290	0	16	0	0	0	0	0
+Tosefta/Lieberman Edition/Seder Moed/Tosefta Megillah (Lieberman)	law-code	2914	9	3.089	0.019	0.000	0.000	0.111	0.000	0.889	0.000	1.030	2.059	0	3	0	0	1	0	8
+Tosefta/Lieberman Edition/Seder Moed/Tosefta Moed Katan (Lieberman)	law-code	1103	0	0.000	0.000	0.000	0.000	0.000	0.000	0.000	0.000	0.000	0.000	0	0	0	0	0	0	0
+Tosefta/Lieberman Edition/Seder Moed/Tosefta Pesachim (Lieberman)	law-code	8112	16	1.972	0.012	0.000	0.000	0.062	0.000	0.938	0.000	1.849	0.247	0	15	0	0	1	0	15
+Tosefta/Lieberman Edition/Seder Moed/Tosefta Rosh Hashanah (Lieberman)	law-code	2215	4	1.806	0.010	0.250	0.250	0.000	0.000	0.500	0.451	1.354	1.806	1	3	1	1	0	0	2
+Tosefta/Lieberman Edition/Seder Moed/Tosefta Shabbat (Lieberman)	law-code	12538	7	0.558	0.003	0.000	0.000	0.000	0.000	1.000	0.080	0.957	0.399	1	12	0	0	0	0	7
+Tosefta/Lieberman Edition/Seder Moed/Tosefta Shekalim (Lieberman)	law-code	2557	9	3.520	0.023	0.000	0.000	0.111	0.000	0.889	0.000	1.955	0.000	0	5	0	0	1	0	8
+Tosefta/Lieberman Edition/Seder Moed/Tosefta Sukkah (Lieberman)	law-code	3145	16	5.087	0.036	0.312	0.000	0.000	0.000	0.688	0.318	2.226	0.000	1	7	5	0	0	0	11
+Tosefta/Lieberman Edition/Seder Moed/Tosefta Taanit (Lieberman)	law-code	2735	17	6.216	0.038	0.000	0.000	0.000	0.000	1.000	0.000	1.463	1.463	0	4	0	0	0	0	17
+Tosefta/Lieberman Edition/Seder Moed/Tosefta Yoma (Lieberman)	law-code	4810	14	2.911	0.019	0.000	0.071	0.143	0.000	0.786	0.000	1.663	0.000	0	8	0	1	2	0	11
+Tosefta/Lieberman Edition/Seder Nashim/Tosefta Gittin (Lieberman)	law-code	4731	1	0.211	0.001	0.000	0.000	0.000	0.000	1.000	0.211	2.536	0.000	1	12	0	0	0	0	1
+Tosefta/Lieberman Edition/Seder Nashim/Tosefta Ketubot (Lieberman)	law-code	6691	2	0.299	0.002	0.000	0.000	0.000	0.000	1.000	0.000	1.345	0.299	0	9	0	0	0	0	2
+Tosefta/Lieberman Edition/Seder Nashim/Tosefta Kiddushin (Lieberman)	law-code	3919	10	2.552	0.015	0.000	0.000	0.000	0.000	1.000	0.000	2.041	0.255	0	8	0	0	0	0	10
+Tosefta/Lieberman Edition/Seder Nashim/Tosefta Nazir (Lieberman)	law-code	4022	2	0.497	0.002	0.000	0.000	0.000	0.000	1.000	0.000	1.989	0.000	0	8	0	0	0	0	2
+Tosefta/Lieberman Edition/Seder Nashim/Tosefta Nedarim (Lieberman)	law-code	3333	7	2.100	0.015	0.000	0.000	0.000	0.000	1.000	0.000	0.600	0.000	0	2	0	0	0	0	7
+Tosefta/Lieberman Edition/Seder Nashim/Tosefta Sotah (Lieberman)	law-code	11962	155	12.958	0.086	0.052	0.077	0.039	0.019	0.813	0.167	4.765	0.585	2	57	8	12	6	3	126
+Tosefta/Lieberman Edition/Seder Nashim/Tosefta Yevamot (Lieberman)	law-code	8842	6	0.679	0.005	0.000	0.000	0.000	0.000	1.000	0.000	0.565	0.452	0	5	0	0	0	0	6
+Tosefta/Lieberman Edition/Seder Nezikin/Tosefta Bava Batra (Lieberman)	law-code	7985	4	0.501	0.003	0.750	0.000	0.000	0.000	0.250	0.000	1.002	0.000	0	8	3	0	0	0	1
+Tosefta/Lieberman Edition/Seder Nezikin/Tosefta Bava Kamma (Lieberman)	law-code	11191	22	1.966	0.012	0.045	0.000	0.000	0.000	0.955	0.268	1.251	0.000	3	14	1	0	0	0	21
+Tosefta/Lieberman Edition/Seder Nezikin/Tosefta Bava Metzia (Lieberman)	law-code	11472	6	0.523	0.003	0.000	0.167	0.000	0.000	0.833	0.000	0.872	0.087	0	10	0	1	0	0	5
+Tosefta/Lieberman Edition/Seder Zeraim/Tosefta Berakhot (Lieberman)	law-code	6558	27	4.117	0.026	0.037	0.037	0.074	0.000	0.852	0.305	1.677	1.067	2	11	1	1	2	0	23
+Tosefta/Lieberman Edition/Seder Zeraim/Tosefta Bikkurim (Lieberman)	law-code	1021	0	0.000	0.000	0.000	0.000	0.000	0.000	0.000	0.000	0.979	0.000	0	1	0	0	0	0	0
+Tosefta/Lieberman Edition/Seder Zeraim/Tosefta Challah (Lieberman)	law-code	1083	1	0.923	0.005	0.000	0.000	0.000	0.000	1.000	0.000	0.000	0.000	0	0	0	0	0	0	1
+Tosefta/Lieberman Edition/Seder Zeraim/Tosefta Demai (Lieberman)	law-code	7018	3	0.427	0.002	0.000	0.000	0.000	0.000	1.000	0.000	0.142	0.285	0	1	0	0	0	0	3
+Tosefta/Lieberman Edition/Seder Zeraim/Tosefta Kilayim (Lieberman)	law-code	3313	2	0.604	0.005	0.000	0.500	0.500	0.000	0.000	0.000	0.302	0.000	0	1	0	1	1	0	0
+Tosefta/Lieberman Edition/Seder Zeraim/Tosefta Maaser Sheni (Lieberman)	law-code	4947	3	0.606	0.004	0.000	0.000	0.000	0.000	1.000	0.000	0.202	0.202	0	1	0	0	0	0	3
+Tosefta/Lieberman Edition/Seder Zeraim/Tosefta Maasrot (Lieberman)	law-code	2193	0	0.000	0.000	0.000	0.000	0.000	0.000	0.000	0.000	0.000	0.000	0	0	0	0	0	0	0
+Tosefta/Lieberman Edition/Seder Zeraim/Tosefta Peah (Lieberman)	law-code	3086	5	1.620	0.010	0.000	0.000	0.000	0.000	1.000	0.000	2.268	0.000	0	7	0	0	0	0	5
+Tosefta/Lieberman Edition/Seder Zeraim/Tosefta Sheviit (Lieberman)	law-code	5238	6	1.145	0.007	0.000	0.000	0.000	0.000	1.000	0.000	0.573	0.000	0	3	0	0	0	0	6
+Tosefta/Lieberman Edition/Seder Zeraim/Tosefta Terumot (Lieberman)	law-code	8752	5	0.571	0.003	0.000	0.000	0.000	0.000	1.000	0.000	0.229	0.000	0	2	0	0	0	0	5
+Tosefta/Vilna Edition/Seder Kodashim/Tosefta Arakhin	law-code	3966	18	4.539	0.027	0.667	0.111	0.000	0.000	0.222	0.000	2.521	0.000	0	10	12	2	0	0	4
+Tosefta/Vilna Edition/Seder Kodashim/Tosefta Bekhorot	law-code	4448	3	0.674	0.006	1.000	0.000	0.000	0.000	0.000	1.124	1.799	0.000	5	8	3	0	0	0	0
+Tosefta/Vilna Edition/Seder Kodashim/Tosefta Chullin	law-code	5809	5	0.861	0.005	0.400	0.200	0.000	0.000	0.400	0.172	1.033	0.172	1	6	2	1	0	0	2
+Tosefta/Vilna Edition/Seder Kodashim/Tosefta Keritot	law-code	3247	2	0.616	0.005	0.500	0.000	0.500	0.000	0.000	0.000	3.388	0.000	0	11	1	0	1	0	0
+Tosefta/Vilna Edition/Seder Kodashim/Tosefta Meilah	law-code	1984	0	0.000	0.000	0.000	0.000	0.000	0.000	0.000	0.000	2.520	0.000	0	5	0	0	0	0	0
+Tosefta/Vilna Edition/Seder Kodashim/Tosefta Menachot	law-code	10555	24	2.274	0.014	0.417	0.000	0.083	0.000	0.500	0.000	1.895	0.000	0	20	10	0	2	0	12
+Tosefta/Vilna Edition/Seder Kodashim/Tosefta Temurah	law-code	2727	2	0.733	0.004	0.500	0.000	0.000	0.000	0.500	0.000	0.733	0.000	0	2	1	0	0	0	1
+Tosefta/Vilna Edition/Seder Kodashim/Tosefta Zevachim	law-code	10275	14	1.363	0.009	0.643	0.000	0.214	0.000	0.143	0.000	1.363	0.000	0	14	9	0	3	0	2
+Tosefta/Vilna Edition/Seder Moed/Tosefta Ta'anit	law-code	2596	15	5.778	0.037	0.400	0.000	0.333	0.000	0.267	0.000	1.156	1.541	0	3	6	0	5	0	4
+Tosefta/Vilna Edition/Seder Nezikin/Tosefta Avodah Zarah	law-code	5895	11	1.866	0.011	0.636	0.091	0.091	0.000	0.182	0.000	1.357	0.170	0	8	7	1	1	0	2
+Tosefta/Vilna Edition/Seder Nezikin/Tosefta Eduyot	law-code	2240	4	1.786	0.010	0.750	0.250	0.000	0.000	0.000	0.000	1.339	0.893	0	3	3	1	0	0	0
+Tosefta/Vilna Edition/Seder Nezikin/Tosefta Horayot	law-code	1292	9	6.966	0.042	0.778	0.000	0.000	0.000	0.222	0.000	2.322	0.774	0	3	7	0	0	0	2
+Tosefta/Vilna Edition/Seder Nezikin/Tosefta Makkot	law-code	2630	4	1.521	0.010	0.250	0.000	0.500	0.000	0.250	0.000	2.281	0.000	0	6	1	0	2	0	1
+Tosefta/Vilna Edition/Seder Nezikin/Tosefta Sanhedrin	law-code	9759	48	4.919	0.033	0.604	0.062	0.146	0.000	0.188	0.205	3.996	0.410	2	39	29	3	7	0	9
+Tosefta/Vilna Edition/Seder Nezikin/Tosefta Shevuot	law-code	3728	11	2.951	0.016	0.636	0.000	0.273	0.000	0.091	0.000	8.047	0.000	0	30	7	0	3	0	1
+Tosefta/Vilna Edition/Seder Tahorot/Tosefta Kelim Batra	law-code	3801	0	0.000	0.000	0.000	0.000	0.000	0.000	0.000	0.526	3.683	0.000	2	14	0	0	0	0	0
+Tosefta/Vilna Edition/Seder Tahorot/Tosefta Kelim Kamma	law-code	4560	2	0.439	0.003	0.500	0.000	0.500	0.000	0.000	0.000	0.658	0.000	0	3	1	0	1	0	0
+Tosefta/Vilna Edition/Seder Tahorot/Tosefta Kelim Metzia	law-code	5761	1	0.174	0.001	0.000	0.000	1.000	0.000	0.000	0.000	1.909	0.000	0	11	0	0	1	0	0
+Tosefta/Vilna Edition/Seder Tahorot/Tosefta Makhshirin	law-code	1455	0	0.000	0.000	0.000	0.000	0.000	0.000	0.000	0.000	0.000	0.687	0	0	0	0	0	0	0
+Tosefta/Vilna Edition/Seder Tahorot/Tosefta Mikvaot	law-code	4150	6	1.446	0.018	0.167	0.000	0.167	0.000	0.667	0.000	1.687	0.241	0	7	1	0	1	0	4
+Tosefta/Vilna Edition/Seder Tahorot/Tosefta Negaim	law-code	6063	7	1.155	0.007	0.429	0.000	0.286	0.000	0.286	0.000	1.319	0.000	0	8	3	0	2	0	2
+Tosefta/Vilna Edition/Seder Tahorot/Tosefta Niddah	law-code	5124	2	0.390	0.002	0.500	0.000	0.000	0.000	0.500	0.390	1.952	0.000	2	10	1	0	0	0	1
+Tosefta/Vilna Edition/Seder Tahorot/Tosefta Oholot	law-code	9968	1	0.100	0.001	1.000	0.000	0.000	0.000	0.000	0.000	2.909	0.000	0	29	1	0	0	0	0
+Tosefta/Vilna Edition/Seder Tahorot/Tosefta Oktsin	law-code	1332	1	0.751	0.005	1.000	0.000	0.000	0.000	0.000	0.000	2.252	0.000	0	3	1	0	0	0	0
+Tosefta/Vilna Edition/Seder Tahorot/Tosefta Parah	law-code	5239	16	3.054	0.019	0.562	0.000	0.062	0.125	0.250	0.000	0.191	0.191	0	1	9	0	1	2	4
+Tosefta/Vilna Edition/Seder Tahorot/Tosefta Tahorot	law-code	5917	0	0.000	0.000	0.000	0.000	0.000	0.000	0.000	0.000	1.859	0.000	0	11	0	0	0	0	0
+Tosefta/Vilna Edition/Seder Tahorot/Tosefta Yadayim	law-code	1422	4	2.813	0.020	0.750	0.000	0.250	0.000	0.000	0.000	0.703	0.703	0	1	3	0	1	0	0
+Tosefta/Vilna Edition/Seder Tahorot/Tosefta Zavim	law-code	1989	1	0.503	0.003	0.000	0.000	1.000	0.000	0.000	0.503	0.000	0.000	1	0	0	0	1	0	0
