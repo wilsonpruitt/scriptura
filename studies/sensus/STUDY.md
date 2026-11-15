@@ -905,8 +905,8 @@ within about 25 words either side of each hit.
 - **No Jewish use.** Philo never uses it, though he is the densest allegorist in either corpus after
   Heraclitus.
 - **Christian use is Origen's.**
-  - 82 of the 106 hits, spread through *Contra Celsum* (36), the Matthew commentary (27), the
-    Jeremiah homilies, the *Philocalia* and the John commentary.
+  - 82 of the 106 hits, spread through *Contra Celsum* (34), the Matthew commentary (26), the
+    Jeremiah homilies (6), the Luke fragments (4), the *Philocalia* and the John commentary.
   - Most are verbs (τροπολογεῖν, τροπολογεῖται, τροπολογητέον, "it must be tropologized").
     Tropology is something one does to a text, not a level of it.
   - In *Contra Celsum* the word moves between Origen's own practice and Celsus's charge that
@@ -955,7 +955,7 @@ within about 25 words either side of each hit.
   - Alexander of Aphrodisias's logical "reduction";
   - Plotinus's "reduction to the One" (*Enn.* I.3, V.5) and the "ascent" to the intelligible
     (*Enn.* I.3);
-  - Iamblichus's theurgic ascent, fifteen hits in *De mysteriis* (ἀναγωγὸς ἡγεμών, the ἱερατικὴ
+  - Iamblichus's theurgic ascent, 18 hits in *De mysteriis* (ἀναγωγὸς ἡγεμών, the ἱερατικὴ
     ἀναγωγή);
   - Julian's "anagogic rays" of the Sun.
 - **The nearest pagan approach to exegesis is Proclus.** In the *Republic* commentary the secret
