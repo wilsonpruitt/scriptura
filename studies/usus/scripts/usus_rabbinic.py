@@ -5,7 +5,8 @@
 
 Corpus: ~/patrologia/raw/rabbinic/sefaria (see README there: open licences only) plus the Hebrew Wikisource
 midrashim in ~/patrologia/raw/rabbinic/wikisource (CC BY-SA: Bereshit (full), Vayikra, Eikhah, Ruth, Esther,
-Shir HaShirim Rabbah). One Sefaria text
+Shir HaShirim Rabbah;
+Sifra, Malbim edition base text; Mekhilta de-R. Yishmael). One Sefaria text
 = one work. Tosefta: each tractate once, Lieberman preferred over Vilna. Bible: Tanakh "Tanach with Text Only"
 (Public Domain, unpointed). Lists: lists_rabbinic.py (FROZEN 2026-11-15, PROVISIONAL).
 Matching as in Greek/Latin/Syriac: word 5-grams of the work against the Bible, >= 2 non-stop words per gram;
@@ -79,8 +80,11 @@ def genre(k):
 
 
 WS = os.path.expanduser('~/patrologia/raw/rabbinic/wikisource')
-CRUMBS = [r'<<[^<>]*>>', r'[^·<>\s]+(?: [^·<>\s]+)* רבה(?: · [^·<>]+)+ · >>', r'\[ עריכה \]',
-          r'פרשה \S+ [^·]{0,30}?פיסקא:(?: [א-ת"]{1,4})+']
+CRUMBS = [r'<<[^<>]*>>', r'[^·<>\s]{1,20}(?: [^·<>\s]{1,20}){0,3} רבה(?: · [^·<>]{1,20}){1,3} · >>', r'\[ עריכה \]',
+          r'פרשה \S+ [^·]{0,30}?פיסקא:(?: [א-ת"]{1,4})+',
+          r'(?<!\S)[^·<>\s]{1,12}(?: [^·<>\s]{1,12}){0,3} · [^·<>\s]{1,6} · >>',                                   # Sifra / Mekhilta crumbs
+          r'פסוק \S+ עריכה • לפירוש "[^"]*" על כל הפרק • לכל הפירושים על הפסוק •',
+          r'מתוך: [^(]{0,60}\( עריכה \)']
 
 
 def load_ws(f):

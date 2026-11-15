@@ -278,10 +278,10 @@ prose with prose, not with the Greek and Latin rates.
   Talmuds, the halakhic midrashim, Bereshit Rabbah, Pesikta de-Rav Kahana, Avot de-Rabbi Natan.
 - **Dropped from Sefaria for licence, then recovered** from Hebrew Wikisource (CC BY-SA, the Vilna
   text, fetched 2026-11-15): Vayikra, Eikhah, Ruth, Esther and Shir HaShirim Rabbah, and a complete
-  Bereshit Rabbah (127K words; Sefaria's open copy was partial). The Mekhilta de-R. Yishmael and
-  Sifra are still missing.
-- **Bible:** Tanakh, unpointed, Public Domain. **Size:** 3.78M words; 208 works of 1,000+ words;
-  17,346 citations.
+  Bereshit Rabbah (141K words; Sefaria's open copy was partial); also Sifra (Malbim edition's base
+  text, 131K) and the Mekhilta de-R. Yishmael (76K). All seven texts dropped for licence are now in.
+- **Bible:** Tanakh, unpointed, Public Domain. **Size:** 4.03M words; 210 works of 1,000+ words;
+  19,860 citations.
 - **Lists:** frozen 2026-11-15 after one frequency count, before any result was read. **Provisional,
   pending a reader of rabbinic Hebrew and Aramaic.** One mechanical addition to the window rule:
   phrases are matched first, so the כתיב inside מאי דכתיב ("what is written") counts as a lemma
@@ -296,22 +296,22 @@ Recall is low: rabbinic texts often quote three or four words and then write "et
 |---|---:|---:|---:|---:|---:|---:|---:|
 | Talmud (Bavli, Yerushalmi) | 76 | 2.62M | 3.20 | **56%** | 28% | 0.09 | 3.40 |
 | law code (Mishnah, Tosefta) | 120 | 0.49M | 1.84 | 43% | 47% | 0.07 | 1.57 |
-| halakhic midrash (Sifre, Sifre Zuta, Midrash Tannaim) | 4 | 0.27M | 11.25 | 45% | 39% | 0.47 | **9.92** |
-| exegetical midrash (Bereshit, Eikhah, Ruth, Esther, Shir HaShirim Rabbah) | 5 | 0.24M | 12.83 | 39% | 43% | 0.39 | 2.16 |
-| homiletic midrash (Vayikra Rabbah, Pesikta de-Rav Kahana) | 2 | 0.12M | 12.82 | **29%** | **63%** | 0.48 | 1.80 |
+| halakhic midrash (Mekhilta, Sifra, Sifre, Sifre Zuta, Midrash Tannaim) | 6 | 0.48M | 10.69 | 46% | 37% | 0.42 | **9.81** |
+| exegetical midrash (Bereshit, Eikhah, Ruth, Esther, Shir HaShirim Rabbah) | 5 | 0.27M | 12.78 | 40% | 42% | 0.39 | 2.75 |
+| homiletic midrash (Vayikra Rabbah, Pesikta de-Rav Kahana) | 2 | 0.13M | 12.78 | **30%** | **61%** | 0.45 | 2.12 |
 
 **Findings**
 1. **The order runs from legal argument to preaching.** The Talmud introduces Scripture as
-   authority most (56%), then the halakhic midrashim and law codes (45%, 43%), the exegetical
-   midrashim (39%), and the homiletic midrashim least (29%), which weave 63% of their verses in with
+   authority most (56%), then the halakhic midrashim and law codes (46%, 43%), the exegetical
+   midrashim (40%), and the homiletic midrashim least (30%), which weave 61% of their verses in with
    no formula. Halakhic midrash is verse-by-verse in form but legal in purpose, and it sits with the
    Talmud, not with the aggadic midrashim. In the Christian corpora the commentaries are lowest;
    here the gradient follows how much the text argues, not whether it is a commentary in form.
    The homiletic end is uneven: the Pesikta is 18%, Vayikra Rabbah 43%.
-2. **The halakhic midrashim talk most about how to read** (C2 9.9 per 1,000 words: "this teaches",
+2. **The halakhic midrashim talk most about how to read** (C2 9.8 per 1,000 words: "this teaches",
    "I would understand", "from here", the inclusion and exclusion terms, *qal va-ḥomer*). That is
    three times the Talmud and six times the law codes.
-3. **But they almost never name a sense** (C1 0.47). Reading is talked about as a procedure (rules,
+3. **But they almost never name a sense** (C1 0.42). Reading is talked about as a procedure (rules,
    inferences) rather than as levels. See sensus section 16.
 4. **The Mishnah cites least** (0.5–3.6 per 1,000 by order). It is a law code that mostly does not
    argue from Scripture at all.
