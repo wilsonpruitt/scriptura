@@ -3,7 +3,9 @@
 
     python3 -I studies/usus/scripts/usus_rabbinic.py
 
-Corpus: ~/patrologia/raw/rabbinic/sefaria (see README there: open licences only, 7 texts dropped). One Sefaria text
+Corpus: ~/patrologia/raw/rabbinic/sefaria (see README there: open licences only) plus the Hebrew Wikisource
+midrashim in ~/patrologia/raw/rabbinic/wikisource (CC BY-SA: Bereshit (full), Vayikra, Eikhah, Ruth, Esther,
+Shir HaShirim Rabbah). One Sefaria text
 = one work. Tosefta: each tractate once, Lieberman preferred over Vilna. Bible: Tanakh "Tanach with Text Only"
 (Public Domain, unpointed). Lists: lists_rabbinic.py (FROZEN 2026-11-15, PROVISIONAL).
 Matching as in Greek/Latin/Syriac: word 5-grams of the work against the Bible, >= 2 non-stop words per gram;
@@ -76,9 +78,24 @@ def genre(k):
     return next((g for p, g in L.GENRE if k.startswith(p)), 'other')
 
 
+WS = os.path.expanduser('~/patrologia/raw/rabbinic/wikisource')
+CRUMBS = [r'<<[^<>]*>>', r'[^·<>\s]+(?: [^·<>\s]+)* רבה(?: · [^·<>]+)+ · >>', r'\[ עריכה \]',
+          r'פרשה \S+ [^·]{0,30}?פיסקא:(?: [א-ת"]{1,4})+']
+
+
+def load_ws(f):
+    t = ' '.join(json.load(open(f, encoding='utf-8'))['chapters'].values())
+    for c in CRUMBS:
+        t = re.sub(c, ' ', t)
+    return norm(t)
+
+
 def works():
+    for f in sorted(glob.glob(WS + '/*.json')):          # Hebrew Wikisource midrashim (CC BY-SA); full Bereshit Rabbah
+        yield 'Wikisource/' + os.path.basename(f)[:-5], load_ws(f)
     files = sorted(f for f in glob.glob(R + '/**/*.json', recursive=True)
-                   if '/Tanakh/' not in f and not f.endswith(('licenses.json', 'licence-audit.json')))
+                   if '/Tanakh/' not in f and not f.endswith(('licenses.json', 'licence-audit.json'))
+                   and 'Bereshit Rabbah' not in f)        # the partial Sefaria/Wikisource copy is replaced by the full one
     lieb = {os.path.basename(f).replace(' (Lieberman)', '') for f in files if 'Lieberman Edition' in f}
     for f in files:
         if 'Vilna Edition' in f and os.path.basename(f) in lieb:

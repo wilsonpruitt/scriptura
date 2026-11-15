@@ -1,5 +1,10 @@
 work	genre	words	cites	cites_per_1k	scripture_share	B1_share	B2_share	B3_share	B4_share	B0_share	C1_per_1k	C2_per_1k	C3_per_1k	C1	C2	B1	B2	B3	B4	B0
-Midrash/Aggadah/Midrash Rabbah/Bereshit Rabbah	commentary	38121	530	13.903	0.091	0.287	0.055	0.145	0.023	0.491	0.735	2.728	0.525	28	104	152	29	77	12	260
+Wikisource/איכה רבה	commentary	38330	496	12.940	0.094	0.387	0.091	0.089	0.117	0.317	0.365	1.226	1.096	14	47	192	45	44	58	157
+Wikisource/אסתר רבה	commentary	16647	254	15.258	0.107	0.268	0.067	0.091	0.094	0.480	0.360	1.742	0.541	6	29	68	17	23	24	122
+Wikisource/בראשית רבה	commentary	126778	1726	13.614	0.087	0.261	0.063	0.142	0.027	0.507	0.410	2.351	0.615	52	298	451	109	245	46	875
+Wikisource/ויקרא רבה	homily	59897	715	11.937	0.078	0.312	0.119	0.119	0.038	0.413	0.685	2.354	0.985	41	141	223	85	85	27	295
+Wikisource/רות רבה	commentary	11635	167	14.353	0.097	0.473	0.054	0.072	0.012	0.389	0.172	3.524	1.633	2	41	79	9	12	2	65
+Wikisource/שיר השירים רבה	commentary	50840	491	9.658	0.063	0.405	0.110	0.118	0.118	0.248	0.433	2.203	1.731	22	112	199	54	58	58	122
 Midrash/Aggadah/Pesikta DeRav Kahana	homily	64774	883	13.632	0.089	0.010	0.171	0.019	0.000	0.800	0.293	1.297	0.834	19	84	9	151	17	0	706
 Midrash/Halakhah/Midrash Tannaim on Deuteronomy	commentary-halakhic	103445	928	8.971	0.056	0.142	0.109	0.116	0.027	0.606	0.261	8.217	1.150	27	850	132	101	108	25	562
 Midrash/Halakhah/Sifrei Bamidbar	commentary-halakhic	56793	710	12.502	0.082	0.472	0.056	0.173	0.028	0.270	0.669	16.217	0.740	38	921	335	40	123	20	192

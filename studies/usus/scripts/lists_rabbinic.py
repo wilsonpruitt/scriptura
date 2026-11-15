@@ -73,7 +73,10 @@ C2 = DERASH + [
 C3 = ['מקרא', 'המקרא', 'פסוק', 'הפסוק', 'פסוקא', 'קראי', 'כתובים', 'דברי תורה', 'כתבי הקדש', 'כתבי הקודש']
 
 # --- Genre: by Sefaria category (frozen) --------------------------------------------------------------------
-GENRE = [('Midrash/Aggadah/Midrash Rabbah/Bereshit Rabbah', 'commentary'),   # exegetical midrash, verse by verse
+# Added 2026-11-15 (mapping only, no list change): the Hebrew Wikisource midrashim (CC BY-SA), filed by the standard
+# classification - exegetical: Bereshit, Eikhah, Ruth, Esther, Shir HaShirim Rabbah; homiletic: Vayikra Rabbah.
+GENRE = [('Wikisource/ויקרא רבה', 'homily'), ('Wikisource/', 'commentary'),
+         ('Midrash/Aggadah/Midrash Rabbah/Bereshit Rabbah', 'commentary'),   # exegetical midrash, verse by verse
          ('Midrash/Aggadah/Pesikta DeRav Kahana', 'homily'),                 # homiletic midrash
          ('Midrash/Halakhah/', 'commentary-halakhic'),                        # verse-by-verse legal midrash
          ('Mishnah/', 'law-code'), ('Tosefta/', 'law-code'),

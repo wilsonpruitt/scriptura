@@ -1035,23 +1035,23 @@ letter or body against *rāzā* or spirit: the same pair as the Greek (section 1
 Counts from `usus/scripts/usus_rabbinic.py` and `usus_coptic.py` (`census/rabbinic-terms.tsv`,
 `census/coptic-terms.tsv`). Corpora and licences: usus sections 5 and 6. Both lists are provisional.
 
-**Rabbinic (3.52M words).**
+**Rabbinic (3.78M words, with the Wikisource midrashim).**
 1. **Pre-600 rabbinic texts do not name levels of meaning.** The later fourfold PaRDeS (פשט, רמז,
    דרש, סוד) was the control, and it is absent as a scheme:
-   - **plain sense:** פשוטו "its plain sense" 31 hits (0.9 per 100K); the principle "a verse does not
-     leave its plain sense" 4 (all Bavli); כמשמעו "as it means" 88, mostly in the halakhic midrashim;
+   - **plain sense:** פשוטו "its plain sense" 31 hits (0.8 per 100K); the principle "a verse does not
+     leave its plain sense" 4 (all Bavli); כמשמעו "as it means" 99, mostly in the halakhic midrashim;
      "the Torah speaks in human language" 32;
    - **figure:** the parable formulas ("a parable: to what is the matter like?", "a parable of a
-     king") 175; רמז "hint" 70; דוגמא "figure, example" 32; the *doreshe reshumot*, a name for
+     king") 242; רמז "hint" 100; דוגמא "figure, example" 33; the *doreshe reshumot*, a name for
      allegorical interpreters, 15;
-   - **esoteric:** סוד "secret" 69; the restricted topics *ma'aseh merkavah* and *ma'aseh bereshit* 84.
+   - **esoteric:** סוד "secret" 73; the restricted topics *ma'aseh merkavah* and *ma'aseh bereshit* 86.
      These name subjects, not a sense of the text.
-2. **What is named is the activity.** The *derash* family (to expound, exposition) is 1,023 hits, 29 per
-   100K, against 13 per 100K for all the core sense terms together. The rabbis talk about reading as
+2. **What is named is the activity.** The *derash* family (to expound, exposition) is 1,144 hits, 30 per
+   100K, against 15 per 100K for all the core sense terms together. The rabbis talk about reading as
    something done to a verse, by rules (usus section 5: the reading moves run to 9.9 per 1,000 words
    in the halakhic midrashim), not as a layer the verse has.
 3. **The parable is where figure lives.** The parable formulas cluster in the midrashim (25 per 100K
-   in the halakhic midrashim, 24 in the aggadic), against 1–3 in the Talmuds, 4–6 in the Tosefta and almost none in the Mishnah.
+   in the halakhic midrashim, 25 in the aggadic), against 1–3 in the Talmuds, 4–6 in the Tosefta and almost none in the Mishnah.
 4. **Against the Christian corpora.** Greek and Latin name a letter and a higher sense (sections 12,
    14a); Syriac names the same two in native words (section 15). The rabbinic corpus has a word for
    the plain sense, used rarely, and no word for a higher sense at all; its counterpart to allegory is
