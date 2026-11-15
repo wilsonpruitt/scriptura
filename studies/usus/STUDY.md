@@ -162,6 +162,10 @@ In Latin the genres separate, as they did not in the pooled Greek pilot:
 4. **The genre effect is real but sits on top of the author effect.** The same writer (Gregory,
    Hilary, Bernard) shifts sharply between genres, and writers differ sharply within a genre.
 
+**Check of the matching.** Of the first 15 sampled spans, 14 are Scripture (Mt 5:13, Ps 69:2, Rom 11:34,
+Jn 10:30, Rom 13:4, Gen 1:26, Jas 1:17, Ps 103:25 and others). One is a stock phrase (*qui cum eo erant
+in*). Rates are close to, and slightly above, true quotation.
+
 **Limits**
 - **Undated works** fall in century "00" in the table.
 - **C2 counts *sensus***, which also means sense perception, and *id est*, which is also a
