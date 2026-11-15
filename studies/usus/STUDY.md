@@ -89,3 +89,82 @@ Pooled by genre, the differences are modest. Genre is not the main axis.
 - The PG volumes as Kraken finishes them, with genre from the running heads.
 - The same-author test on Latin pairs: Augustine *De Trinitate* against *Enarrationes*, Jerome
   *Adv. Iovinianum* against the commentaries.
+
+## 2. Latin: the whole PL (2026-11-15, no tokens)
+
+**Corpus and method.** `scripts/usus_latin.py`, run over the whole PL TEI.
+- 3,954 works of 1,000+ words, 86.5M words, 652,501 citations.
+- Matching: 5-grams against the Clementine Vulgate (443K 5-grams), with the canon spine's spelling
+  normalisation.
+- Formula and reading lists: frozen Latin counterparts of the Greek lists, class for class.
+- Sense terms: the sensus Latin core list.
+- Genre: the same title rule as the Greek.
+- Tables: `census/usus-latin-{works,genre,authors,century,sample}.tsv`.
+
+### By genre
+
+| genre | works | words | cites/1k | Scripture share | authority (B1+B2) | sense terms C1/1k | reading verbs C2/1k |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| commentary | 310 | 19.0M | 13.3 | 13.1% | **20%** | **0.60** | 10.4 |
+| homily | 208 | 7.8M | 10.6 | 9.3% | 27% | 0.48 | 5.6 |
+| polemic-dogmatic | 239 | 5.3M | 8.2 | 8.0% | **29%** | **0.25** | 5.5 |
+| treatise | 743 | 11.3M | 5.9 | 5.5% | 28% | 0.35 | 5.6 |
+| letter | 492 | 11.3M | 3.9 | 3.9% | 24% | 0.12 | 3.1 |
+| history-hagiography | 603 | 9.4M | 1.7 | 1.3% | 22% | 0.05 | 1.5 |
+| other | 1,359 | 22.5M | 6.6 | 7.9% | 22% | 0.28 | 4.0 |
+
+In Latin the genres separate, as they did not in the pooled Greek pilot:
+- **Commentary** names the senses most (0.60) and introduces Scripture as authority least (20%).
+- **Polemic** does the reverse (0.25; 29%).
+
+### Over nine centuries (genre × century, cells over 0.2M words)
+
+- **Authority share** is lowest in commentary in every century: commentary 14–25%, against 25–32%
+  in polemic and dogmatic work. This is the most stable result of the study.
+- **Sense terms in commentary rise and settle:**
+
+  | century | 4th | 5th | 6th | 7th | 8th | 9th | 10th | 11th | 12th | 13th |
+  |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+  | C1 per 1k | 0.24 | 0.45 | 0.26 | 0.58 | 1.36 | 0.80 | 0.52 | 0.51 | 0.56 | 0.47 |
+
+  The peak is Bede (8th century). His titles carry the word: *Allegorica expositio in Samuelem*
+  2.30, *in Cantica* 0.80.
+- **Polemic stays low** (0.12–0.24) except in the 12th century (0.53). There the genre rule files
+  Rupert of Deutz's *De Trinitate et operibus eius* under "De Trinitate", although it is a commentary
+  on the whole Bible (676K words; 0.89). That is a known error of the title rule, left as measured.
+
+### The same author in two genres
+
+| author | dogmatic / polemic | C1 | C2 | exegetical | C1 | C2 |
+|---|---|---:|---:|---|---:|---:|
+| Hilary | *De Trinitate* | **0.02** | **11.5** | *Tract. super Psalmos* / *in Mt.* | 0.25 / 0.38 | 7.4 / 7.1 |
+| Augustine | *De Trinitate* | 0.16 | 9.2 | *Enarr. in Ps.* | 0.15–0.22 | 5.6–6.0 |
+| Ambrose | *De fide* / *De Spiritu Sancto* | 0.24 / 0.10 | 4.6 / 4.3 | *Exp. in Lucam* | 0.41 | 3.1 |
+| Gregory I | *Dialogi* / *Regula past.* | 0.02 / 0.14 | 0.9 / 1.2 | *Hom. in Ezech.* / *Moralia* | 0.90 / 0.39–0.56 | 4.5 / 3.5–3.8 |
+| Jerome | *Epistulae* | 0.25 | 6.3 | the prophet commentaries | 0.52–0.82 | 6.3–12.3 |
+| Bernard | *De consideratione* / letters | 0.00 / 0.03 | 1.6 / 1.0 | *Serm. in Cant.* | 0.26 | 3.0 |
+
+**Findings**
+1. **The Athanasius pattern recurs in Latin, most sharply in Hilary**, who knew the Greek
+   controversy at first hand. His *De Trinitate* names the senses 0.02 times per 1,000 words, the
+   lowest rate of any major work, and has the highest rate of reading verbs (*intellegere*,
+   *significat*, *id est*: 11.5). Dogmatic argument works on what words mean, not on levels of
+   meaning.
+2. **Polemic and dogmatic writing calls Scripture as a witness.** Ambrose's *De Spiritu Sancto*
+   introduces 49% of its citations by authority or a named speaker, the highest rate of any major
+   work. Commentary seldom does so, in every century.
+3. **Augustine is an exception that proves the rule by author.**
+   - He names the senses rarely everywhere, even in the *Enarrationes* (0.15–0.22).
+   - The exceptions are the two books *about* reading: *De Genesi ad litteram* (0.69) and *De
+     doctrina christiana* (0.59).
+   - As in the Greek (Origen against Justin), the vocabulary follows the author's school as much as
+     the genre. Jerome, Gregory and Bede are its Latin carriers.
+4. **The genre effect is real but sits on top of the author effect.** The same writer (Gregory,
+   Hilary, Bernard) shifts sharply between genres, and writers differ sharply within a genre.
+
+**Limits**
+- **Undated works** fall in century "00" in the table.
+- **C2 counts *sensus***, which also means sense perception, and *id est*, which is also a
+  glossator's habit. C2 measures talk about meaning broadly.
+- **The title rule misfiles some works** (Rupert above; Gregory's *Dialogi* as "dialog" → polemic).
+  The full title → genre list is in `usus-latin-works.tsv` for checking.
