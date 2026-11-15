@@ -996,6 +996,40 @@ within about 25 words either side of each hit.
   alike, is a pair. The many-named upper level is Christian, and the four ranked senses are Latin and
   later.
 
+## 15. Syriac: the vocabulary of the senses (2026-11-15, no tokens)
+
+`usus/scripts/usus_syriac.py` (counts in `census/syriac-terms.tsv`). Corpus: the Digital Syriac
+Corpus (Oxford-BYU, CC BY 4.0), 2.06M words, NT books excluded. The lists are provisional (usus
+section 4).
+
+**1. Syriac did not borrow the Greek names of the senses, except θεωρία and τύπος.**
+- ἀλληγορία, ἀναγωγή, τροπολογία and ἱστορία: **0 hits each.** Every spelling of the loan core was
+  searched (ܓܘܪܝ, ܓܘܓ, ܛܪܘܦ, ܣܛܘܪܝ); the only hits are Gregorios, Gog, metropolitans and
+  Nestorians.
+- θεωρία (ܬܐܘܪܝܐ, 222) and τύπος (ܛܘܦܣܐ, 350) were borrowed.
+- The higher reading is named in native words:
+  - ܐܪܙܐ *rāzā*, mystery or symbol: 1,459 hits, 71 per 100K words;
+  - ܐܪܙܢܐܝܬ *rāzānāʾit*, mystically;
+  - ܪܘܚܢܐܝܬ *ruḥānāʾit*, spiritually.
+- The letter is named in native words too:
+  - ܦܓܪܢܐܝܬ *pagrānāʾit*, bodily or literally;
+  - ܦܫܝܛܐܝܬ *pšiṭāʾit*, plainly;
+  - ܬܫܥܝܬܐ *tašʿitā*, narrative or history.
+
+**2. Still two levels.** No tropology or anagogy family exists to freeze. The vocabulary sets the
+letter or body against *rāzā* or spirit: the same pair as the Greek (section 14a), in native words.
+
+**3. Who uses which word** (per 100K words):
+- **Narsai** (the school of Nisibis): *rāzā* 181, *ruḥānāʾit* 48, *rāzānāʾit* 29, *ṭupsā* 27.
+- **Jacob of Serugh:** *rāzā* 171, *ṭupsā* 29.
+- **Ephrem:** *ṭupsā* 45, *rāzā* 69. The corpus's Ephrem is mostly prose (refutations, commentary),
+  not the hymns, so this is not a test of his symbolic theology.
+- **Aphrahat:** *rāzā* 44, everything else near zero.
+- **θεωρία is a monastic and late word in Syriac.** Isaac of Nineveh has it 112 times per 100K,
+  Bar Hebraeus 27 and Timothy II 47. In exegesis it is absent: Narsai 0, Dionysius bar Salibi 1. The
+  Antiochene exegetical θεωρία does not appear as a Syriac loan in this corpus.
+- **Timothy II** has *rāzā* 616 per 100K, in a commentary on the liturgical mysteries.
+
 ## Next
 
 1. Part I is in `ledger/claims-partI.tsv`, enriched, with `ledger/READING-MAP-partI.md` (3.7).

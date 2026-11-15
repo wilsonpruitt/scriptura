@@ -231,3 +231,41 @@ differs more where the OCR loses words in the lead-in (Athanasius 29% against 21
   and *De decretis* goes to other.
 - **Front matter, indices and appendices form their own segments** (the "index graecitatis").
 - **Genre pooling in the PG run** (`usus-pg-genre.tsv`) mixes these in. Read the works table first.
+
+## 4. Syriac: the Digital Syriac Corpus (2026-11-15, no tokens)
+
+**Corpus and method.** `scripts/usus_syriac.py`.
+- **Texts:** Oxford-BYU Digital Syriac Corpus (CC BY 4.0), 632 TEI files. Its 27 NT books are taken
+  out of the corpus and join the Bible index.
+- **Bible:** Peshitta OT (ETCBC, MIT) plus that NT, 536K words.
+- **Size:** 2.06M words; 330 works of 1,000+ words; 3,418 citations.
+- **Normalisation:** vowel points and marks removed. Every list item may carry the proclitics w-, d-,
+  b-, l-.
+- **Lists:** frozen 2026-11-15 after one count of candidate forms, before any result was read.
+  **They are provisional, pending a Syriacist's review.**
+
+**Check of the matching.** Precision is good: the sampled spans include Gen 9:28, Jer 8:23 ("O that
+my head were waters"), Mt 8:22, Mt 21:38–39, Ex 4:11, Ps 42:2 and Hag 2:17. Recall is low,
+especially in the verse homilies, where metre reshapes the wording: Narsai and Jacob of Serugh find
+0.17 citations per 1,000 words. **Syriac citation rates are floors.** Compare them within Syriac,
+prose with prose, not with the Greek and Latin rates.
+
+| | works | words | cites/1k | authority | C1/1k | C2/1k |
+|---|---:|---:|---:|---:|---:|---:|
+| commentary | 26 | 0.23M | 2.29 | **16%** | 0.44 | 2.62 |
+| polemic-dogmatic | 34 | 0.15M | 5.38 | **50%** | 0.31 | 1.63 |
+| homily (mostly verse *memre*) | 89 | 0.30M | 0.21 | 24% | 1.09 | 2.79 |
+| hymn-verse | 65 | 0.18M | 1.08 | 49% | 0.82 | 2.06 |
+| history-hagiography | 22 | 0.34M | 1.64 | 35% | 0.88 | 0.84 |
+
+**Findings**
+1. **The structural result holds in a third language.** Commentary introduces Scripture as authority
+   least (16%, mostly Dionysius bar Salibi) and polemic most (50%). That is the order found in Greek
+   and in every Latin century.
+2. **Aphrahat is the Syriac Athanasius.** He is a contemporary, and the *Demonstrations* are filed as
+   polemic by the title rule. He has the highest citation rate in the corpus (9.95 per 1,000), half
+   of it introduced as authority (51%), and almost no sense vocabulary (0.10). He argues from
+   Scripture without naming its senses.
+3. **The verse homilists name the senses most.** Narsai (C1 1.29), Jacob of Serugh (0.97) and Isaac
+   of Nineveh (1.43) are high. So is Timothy II's commentary on the mysteries, the liturgy and
+   sacraments.
