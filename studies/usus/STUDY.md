@@ -323,17 +323,28 @@ comparable within this corpus only.
 **Corpus and method.** `scripts/usus_coptic.py`, lists in `scripts/lists_coptic.py`.
 - **Texts:** 367 open-licence documents (CC BY, CC BY-SA, public domain); NC-licensed lives and
   unlicensed documents skipped. One corpus folder = one work. 282K words; 46 works of 1,000+ words.
-- **Bible:** Sahidic OT plus **Bohairic** NT (both CC BY-SA). The Sahidic NT is "academic use only"
-  and was not used. Matching is on lemma 5-grams of bound groups.
+- **Bible:** Sahidic OT (CC BY-SA), the Sahidica NT and the Bohairic NT (CC BY-SA). Sahidica
+  ("Sahidica - A New Edition of the New Testament in Sahidic Coptic", (c)2000-2006 J Warren Wells,
+  www.sahidica.org) is not openly licensed; it is used only as a private matching index, credited,
+  and its text is not in this repository (Wilson's ruling, 2026-11-15). Matching is on lemma 5-grams
+  of bound groups.
 - **Lists:** frozen 2026-11-15 after one frequency count. **Provisional, pending a Coptologist.**
 - A parser fix during the run: the Bible files list their annotation attributes in a different order
   from the other corpora, and the first run read nothing from them (12 citations). Fixed to read
   attributes in any order; no list was changed.
 
-**Result: 229 citations, too few to rank genres.** Precision is good (Ps 52:8 "I am like an olive
-tree"; "everyone who fears God", Psalms; the Old Testament formula "your servant has found favour
-before you", Gen 18:3 and elsewhere), but
-recall is very low because the New Testament can only be found through the Bohairic version. The
-usus measures for Coptic are reported in `census/usus-coptic-*.tsv` and not interpreted here. The
-open Coptic corpus also has no commentary and no polemic, so the genre test cannot be run in Coptic.
-What Coptic does give is its sense vocabulary (sensus section 16).
+**Result: 417 citations** (229 before the Sahidic NT was added). Precision is good (Ps 52:8 "I am like
+an olive tree"; "everyone who fears God", Psalms; the Old Testament formula "your servant has found
+favour before you", Gen 18:3 and elsewhere). Recall is still low, so rates are floors.
+
+| | works | words | cites/1k | authority | B0 none | C1/1k |
+|---|---:|---:|---:|---:|---:|---:|
+| history-hagiography | 16 | 106K | 0.84 | 38% | 42% | 0.71 |
+| apocryphal-gnostic | 3 | 61K | 1.48 | 40% | 51% | 1.29 |
+| monastic (Shenoute, Besa, Pachomius, AP) | 16 | 59K | 2.74 | 34% | 46% | 0.34 |
+| homily | 10 | 46K | 1.55 | 42% | 30% | 0.98 |
+
+The authority share is flat across genres (34–42%), and the open Coptic corpus has no commentary and
+no polemic, so the genre test cannot be run in Coptic. The monastic texts cite most and name the
+senses least: Shenoute's pattern is the Athanasian one (use without hermeneutical talk), but on
+counts this small that is an observation, not a finding. What Coptic does give is its sense vocabulary (sensus section 16).

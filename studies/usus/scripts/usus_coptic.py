@@ -6,9 +6,12 @@
 Corpus: ~/patrologia/raw/coptic/corpora (see README there). Documents with an NC, "academic use only" or missing
 licence are skipped; Bible folders and treebanks are not corpus. One corpus folder = one work (Coptic Scriptorium
 documents are mostly manuscript leaves of one work). Word = bound group (norm_group); each unit carries a lemma.
-Bible: Sahidic OT (CC BY-SA) + Bohairic NT (CC BY-SA), on LEMMA 5-grams of bound groups, >= 2 non-stop groups;
+Bible: Sahidic OT (CC BY-SA) + Sahidic NT + Bohairic NT (CC BY-SA), on LEMMA 5-grams of bound groups, >= 2 non-stop groups;
 STOP = the 60 commonest group lemma-keys of that Bible (computed). Lists: lists_coptic.py (FROZEN 2026-11-15,
-PROVISIONAL). 12-group lead-in, priority B1 > B2 > B4 > B3 > B0, phrases first.
+PROVISIONAL). Sahidic NT = "Sahidica - A New Edition of the New Testament in Sahidic Coptic", Copyright (c)2000-2006
+by J Warren Wells (www.sahidica.org), from Coptic Scriptorium's annotated release; used ONLY as a private matching
+index (Wilson's ruling 2026-11-15), never redistributed - this repo publishes counts and verse matches from the corpus
+texts, not Sahidica's text. 12-group lead-in, priority B1 > B2 > B4 > B3 > B0, phrases first.
 
 Writes studies/usus/census/usus-coptic-{works,genre,sample}.tsv
        studies/sensus/census/coptic-terms.tsv
@@ -51,7 +54,7 @@ def key(g):
 
 def bible():
     seq = []
-    for z in ('sahidic.ot/sahidic.ot_TT.zip', 'bohairic.nt/bohairic.nt_TT.zip'):
+    for z in ('sahidic.ot/sahidic.ot_TT.zip', 'sahidica.nt/sahidica.nt_TT.zip', 'bohairic.nt/bohairic.nt_TT.zip'):
         with zipfile.ZipFile(os.path.join(R, z)) as zf:
             for n in sorted(zf.namelist()):
                 if n.endswith('.tt'):

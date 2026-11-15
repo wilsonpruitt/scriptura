@@ -63,5 +63,5 @@ GENRE = [(r'^(pistis-sophia|thomas-gospel|mysteries-john|acts-pilate|lament-mary
 # ⲉⲓⲙⲉ 410 "know, understand": general, not reading-specific. ⲟⲩⲱϩⲙ 114: "interpret" but mostly "answer".
 # ⲙⲉⲧⲁⲛⲟⲉⲓ: repentance (stem collision). ⲥϩⲁⲓ lemma 462: the verb "write" generally (its stative ⲥⲏϩ is B1).
 # ⲗⲟⲅⲟⲥ 57: mostly the Logos. ⲅⲣⲁⲙⲙⲁ, ⲉⲓⲕⲱⲛ, ⲥⲏⲙⲉⲓⲟⲛ, ⲣⲏⲧⲟⲛ, ⲙⲛⲧⲡⲛⲉⲩⲙⲁⲧⲓⲕⲟⲥ: 0.
-# Bible index for matching: Sahidic OT (CC BY-SA) + Bohairic NT (CC BY-SA) on lemma 5-grams; Sahidic NT citations
-# will be under-found where Bohairic lemmas differ. Coptic citation rates are floors.
+# Bible index for matching: Sahidic OT (CC BY-SA) + Bohairic NT (CC BY-SA) on lemma 5-grams; from 2026-11-15 also
+# the Sahidica NT (Wells), as a private matching index only (Wilson's ruling; see usus_coptic.py). Rates are floors.
