@@ -66,6 +66,16 @@ title, or the PG running head):
    titles). Clean text, so the measures are tested without OCR noise.
 2. **Latin:** the PL TEI with the canon spine (the citation stream already exists).
 3. **Greek PG:** Kraken volumes as they finish, with work and genre from the running heads.
+4. **Syriac:** Digital Syriac Corpus against the Peshitta (done; lists in `usus_syriac.py`, provisional).
+5. **Rabbinic Hebrew and Aramaic:** Sefaria, open-licence texts only, 3.7M words. Lists frozen 2026-11-15 in
+   `scripts/lists_rabbinic.py`, **provisional** pending a reader of rabbinic Hebrew. Genre by Sefaria category.
+   The fourfold PaRDeS scheme is 13th-century, so it serves as a control, not a list.
+6. **Coptic:** Coptic Scriptorium, open-licence documents only, 282K words. Lists frozen 2026-11-15 in
+   `scripts/lists_coptic.py`, **provisional** pending a Coptologist. Genre by corpus folder; there is no commentary
+   or polemic genre, so Coptic tests sense vocabulary (monastic, homiletic, Gnostic), not the genre contrast.
+
+Both lists were fixed after one frequency count of candidate forms, before any citation or result was read;
+counted-and-excluded forms are recorded in each file with the reason.
 
 ## Checks (still no judgment)
 - **Formula lists:** before the run, a frozen sample of 200 citations is listed with its 12-word
