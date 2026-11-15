@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The most-cited verses in the Latin Fathers, 200–1225 · Scriptura</title>
+<meta name="description" content="A bar-chart race of the verses most cited across the Patrologia Latina, by the date of the citing author.">
+<meta property="og:title" content="The most-cited verses in the Latin Fathers, 200–1225">
+<meta property="og:description" content="A bar-chart race of the verses most cited across the Patrologia Latina, by the date of the citing author.">
+<meta property="og:url" content="https://scriptura.wrootpress.com/race">
+<meta property="og:image" content="https://scriptura.wrootpress.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Scriptura">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg">
+<style>
+@font-face{font-family:"EB Garamond";src:url(fonts/EBGaramond-VF.ttf) format("truetype");font-weight:400 800}
+@font-face{font-family:"EB Garamond";src:url(fonts/EBGaramond-Italic-VF.ttf) format("truetype");font-style:italic}
+@font-face{font-family:Inter;src:url(fonts/Inter-VF.ttf) format("truetype");font-weight:100 900}
+:root{--fen:#2C3E4A;--fen-mist:#5B6B76;--ink:#1A2128;--reed:#C9A86A;--parchment:#F7F3EC;--ivory:#FBF8F1;--s100:#E7E2D7;--s200:#D6D0C2;--s600:#54595E}
+.viz-root{color-scheme:light;--surface-1:var(--ivory);--text-primary:var(--ink);--text-secondary:var(--s600);--text-muted:var(--fen-mist);
+  --grid:var(--s100);--series-1:#2a78d6;--series-2:#eb6834;--series-3:#1baf7a;--series-4:#eda100;--series-5:#e87ba4;--series-6:#008300}
+*{box-sizing:border-box}
+body{margin:0;background:var(--parchment);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif}
+main{max-width:980px;margin:0 auto;padding:40px 20px 64px}
+a{color:var(--fen)}
+.eyebrow{font:600 11px/1 Inter;letter-spacing:.12em;text-transform:uppercase;color:var(--fen-mist)}
+h1{font:500 34px/1.15 "EB Garamond",serif;margin:8px 0 6px;color:var(--ink)}
+.lede{font:18px/1.5 "EB Garamond",serif;color:var(--s600);margin:0 0 24px;max-width:720px}
+.card{background:var(--surface-1);border:1px solid var(--s100);border-radius:10px;padding:20px 20px 14px}
+.controls{display:flex;align-items:center;gap:14px;margin-bottom:14px;flex-wrap:wrap}
+button{font:500 14px Inter;border:1px solid var(--s200);background:#fff;color:var(--ink);border-radius:6px;padding:7px 14px;cursor:pointer}
+button:hover{border-color:var(--fen-mist)}
+button:focus-visible,input:focus-visible{outline:2px solid var(--fen);outline-offset:2px}
+input[type=range]{flex:1;min-width:180px;accent-color:var(--fen)}
+.year{font:500 44px/1 "EB Garamond",serif;color:var(--fen);min-width:110px;text-align:right;font-variant-numeric:tabular-nums}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--text-secondary);margin:2px 0 12px}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend i{width:12px;height:12px;border-radius:3px;display:inline-block}
+.chart{position:relative;height:calc(var(--n) * 34px + 8px)}
+.bar{position:absolute;left:0;right:0;height:30px;transition:transform .75s cubic-bezier(.4,0,.2,1);will-change:transform}
+.bar .lab{position:absolute;left:0;width:96px;top:0;height:30px;display:flex;align-items:center;justify-content:flex-end;padding-right:10px;
+  font:500 14px Inter;color:var(--text-primary);font-variant-numeric:tabular-nums;white-space:nowrap}
+.bar .track{position:absolute;left:96px;right:70px;top:0;height:30px}
+.bar .fill{height:30px;border-radius:0 4px 4px 0;transition:width .75s cubic-bezier(.4,0,.2,1)}
+.bar .val{position:absolute;top:0;height:30px;display:flex;align-items:center;padding-left:8px;font:500 13px Inter;color:var(--text-secondary);
+  font-variant-numeric:tabular-nums;transition:left .75s cubic-bezier(.4,0,.2,1)}
+.bar.out{opacity:0;transition:transform .75s,opacity .4s}
+.total{font-size:13px;color:var(--text-muted);margin-top:8px}
+.tip{position:fixed;pointer-events:none;background:#fff;border:1px solid var(--s200);border-radius:8px;padding:10px 12px;max-width:340px;
+  font:13px/1.45 Inter;color:var(--ink);box-shadow:0 2px 8px rgba(26,33,40,.08);display:none;z-index:5}
+.tip b{font-weight:600}.tip em{font:italic 15px/1.4 "EB Garamond",serif;color:var(--s600);display:block;margin-top:4px}
+table{border-collapse:collapse;width:100%;font-size:14px;margin-top:12px;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--s100)}th{font-weight:600;color:var(--text-secondary)}
+td.n{text-align:right}
+.notes{font-size:14px;color:var(--s600);margin-top:28px;max-width:760px}
+.notes p{margin:0 0 10px}
+@media (prefers-reduced-motion:reduce){.bar,.bar .fill,.bar .val{transition:none}}
+</style>
+</head>
+<body>
+<main class="viz-root">
+  <div class="eyebrow">Scriptura · canon spine</div>
+  <h1>The most-cited verses in the Latin Fathers, 200–1225</h1>
+  <p class="lede">Each step adds the citations made by authors who died (or flourished) up to that year, across the
+  whole <i>Patrologia Latina</i>. The bars are the twelve verses cited most so far.</p>
+
+  <div class="card">
+    <div class="controls">
+      <button id="play" aria-pressed="false">Play</button>
+      <input id="scrub" type="range" min="0" value="0" aria-label="Year">
+      <div class="year" id="year" aria-live="polite">200</div>
+    </div>
+    <div class="legend" id="legend"></div>
+    <div class="chart" id="chart" role="img" aria-label="Bar chart race of the most-cited verses"></div>
+    <div class="total" id="total"></div>
+    <p><button id="tableBtn" aria-expanded="false">Show as table</button></p>
+    <div id="tableWrap" hidden></div>
+  </div>
+
+  <div class="notes">
+    <p><b>Source.</b> The Scriptura canon spine: citations of the Vulgate found in the PL by exact five-word matching and
+    by Migne's own printed references. Rows found only by the fuzzy matcher are left out. Verses are numbered as in English
+    Bibles (Vulgate numbering in the hover). Dates are the citing author's, from the PL author list; undated works are
+    not shown.</p>
+    <p><b>Read with care.</b> The PL is not an even sample: the twelfth century alone supplies about a third of the
+    citations, so later frames weigh heavily. Formulaic uses count as citations: Matthew 28:19 leads partly because
+    <i>in nomine Patris et Filii et Spiritus Sancti</i> closes blessings and opens charters, and 1 Peter 4:11 is a
+    doxology. They are tagged, not removed.</p>
+    <p><a href="./">← Scriptura: preliminary findings</a></p>
+  </div>
+</main>
+<div class="tip" id="tip"></div>
+<script>
+(async function(){
+  const D = await (await fetch('data/race.json')).json();
+  const N = D.top, frames = D.frames;
+  const chart = document.getElementById('chart'), yearEl = document.getElementById('year'),
+        scrub = document.getElementById('scrub'), playBtn = document.getElementById('play'),
+        totalEl = document.getElementById('total'), tip = document.getElementById('tip');
+  chart.style.setProperty('--n', N);
+  scrub.max = frames.length - 1;
+  const color = g => `var(--series-${g + 1})`;
+  document.getElementById('legend').innerHTML =
+    D.groups.map((g, i) => `<span><i style="background:${color(i)}"></i>${g}</span>`).join('');
+  const bars = {};
+  function bar(k){
+    if (bars[k]) return bars[k];
+    const v = D.verses[k], el = document.createElement('div');
+    el.className = 'bar out'; el.style.transform = `translateY(${N * 34}px)`;
+    el.innerHTML = `<div class="lab">${v.label}</div><div class="track"><div class="fill" style="width:0;background:${color(v.group)}"></div><div class="val"></div></div>`;
+    el.addEventListener('mousemove', e => {
+      tip.innerHTML = `<b>${v.label}</b> · ${D.groups[v.group]}<br>${el.dataset.n} citations by ${yearEl.textContent}` +
+        (v.text ? `<em>${v.text}</em><span style="color:var(--text-muted);font-size:12px">Vulgate ${v.vulg.replace(/\./g,' ').replace(/ (\d+) (\d+)$/,' $1:$2')}</span>` : '');
+      tip.style.display = 'block';
+      tip.style.left = Math.min(e.clientX + 14, innerWidth - 360) + 'px'; tip.style.top = (e.clientY + 14) + 'px';
+    });
+    el.addEventListener('mouseleave', () => tip.style.display = 'none');
+    chart.appendChild(el); bars[k] = el; return el;
+  }
+  let cur = 0;
+  function show(i){
+    cur = i; const f = frames[i], max = f.top.length ? f.top[0][1] : 1, on = new Set();
+    yearEl.textContent = f.year; scrub.value = i;
+    totalEl.textContent = `${f.total.toLocaleString()} dated citations so far`;
+    f.top.forEach(([k, n], r) => {
+      const el = bar(k); on.add(k);
+      el.classList.remove('out'); el.style.transform = `translateY(${r * 34}px)`; el.dataset.n = n.toLocaleString();
+      const pct = Math.max(.5, 100 * n / max);
+      el.querySelector('.fill').style.width = pct + '%';
+      const val = el.querySelector('.val'); val.textContent = n.toLocaleString(); val.style.left = `calc(${pct}% )`;
+    });
+    for (const k in bars) if (!on.has(k)) { bars[k].classList.add('out'); bars[k].style.transform = `translateY(${N * 34}px)`; }
+    if (!document.getElementById('tableWrap').hidden) table();
+  }
+  let timer = null;
+  function play(){
+    if (timer) { clearInterval(timer); timer = null; playBtn.textContent = 'Play'; playBtn.setAttribute('aria-pressed','false'); return; }
+    if (cur >= frames.length - 1) show(0);
+    playBtn.textContent = 'Pause'; playBtn.setAttribute('aria-pressed','true');
+    timer = setInterval(() => { if (cur >= frames.length - 1) { play(); return; } show(cur + 1); }, 900);
+  }
+  playBtn.onclick = play;
+  scrub.oninput = () => { if (timer) play(); show(+scrub.value); };
+  function table(){
+    const f = frames[cur];
+    document.getElementById('tableWrap').innerHTML = `<table><thead><tr><th>Rank</th><th>Verse</th><th>Group</th><th class="n">Citations to ${f.year}</th><th>Vulgate</th></tr></thead><tbody>` +
+      f.top.map(([k, n], r) => { const v = D.verses[k]; return `<tr><td>${r + 1}</td><td>${v.label}</td><td>${D.groups[v.group]}</td><td class="n">${n.toLocaleString()}</td><td><i>${(v.text||'').slice(0,90)}${(v.text||'').length>90?'…':''}</i></td></tr>`; }).join('') + '</tbody></table>';
+  }
+  document.getElementById('tableBtn').onclick = e => {
+    const w = document.getElementById('tableWrap'); w.hidden = !w.hidden;
+    e.target.textContent = w.hidden ? 'Show as table' : 'Hide table'; e.target.setAttribute('aria-expanded', String(!w.hidden));
+    if (!w.hidden) table();
+  };
+  const f0 = Math.min(frames.length - 1, Math.max(0, +(new URLSearchParams(location.search).get('f')) || 0));
+  show(f0);
+})();
+</script>
+</body>
+</html>
