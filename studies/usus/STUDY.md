@@ -172,3 +172,62 @@ in*). Rates are close to, and slightly above, true quotation.
   glossator's habit. C2 measures talk about meaning broadly.
 - **The title rule misfiles some works** (Rupert above; Gregory's *Dialogi* as "dialog" → polemic).
   The full title → genre list is in `usus-latin-works.tsv` for checking.
+
+## 3. Greek PG volumes read by Kraken: PG 1–25 (2026-11-15, no tokens)
+
+**Method.** `scripts/usus_pg.py`.
+- **Works are found mechanically from the running heads.** On each page, the less frequent of the two
+  facing heads names the work, because the author's name repeats across the volume. OCR variants are
+  merged at a similarity ratio of 0.8 or more, and runs under 3 pages are absorbed into the preceding
+  run.
+- **Text:** Kraken, through the census_gr lexicon filter.
+- **Measures and lists:** as section 1.
+- **Size:** 296 work segments, 4.08M Greek words, 38,291 citations.
+- **Tables:** `census/usus-pg-{works,genre}.tsv`.
+
+**Validation: Kraken OCR of Migne against clean critical text.** Where a work is in both, the
+measures agree closely.
+
+| work | source | cites/1k | C1/1k | C2/1k | authority |
+|---|---|---:|---:|---:|---:|
+| Origen, *Contra Celsum* | Perseus | 6.6 | 0.90 | 1.07 | 16% |
+| | PG 11 (Kraken) | 6.5 | 0.90 | 1.07 | 16% |
+| Justin, *Dialogue* | Perseus | 17.4 | 0.17 | 2.98 | 16% |
+| | PG 6 | 14.7 | 0.19 | 2.52 | 16% |
+| Eusebius, *Dem. ev.* | First1K | 18.1 | 0.64 | 2.58 | 19% |
+| | PG 22 | 18.6 | 0.69 | 2.64 | 18% |
+| Athanasius, *De incarn.* | First1K | 5.0 | 0.15 | 2.38 | 29% |
+| | PG 25 | 5.0 | 0.14 | 2.35 | 21% |
+
+The rates of citation, sense terms and reading verbs agree almost exactly. The authority share
+differs more where the OCR loses words in the lead-in (Athanasius 29% against 21%).
+
+**New in the PG (not in the clean corpora)**
+- **Ps.-Dionysius (PG 3)** talks about symbols and barely cites. The *Celestial* and *Ecclesiastical
+  Hierarchy* use the sense vocabulary at **3.5–4.0 per 1,000 words**, the highest of any work in
+  either language. They cite only 1.2–2.8 times per 1,000. Pachymeres's paraphrases run at 2.0–3.8.
+  - This is the opposite pole from Athanasius: talk about symbolic reading without Scripture being
+    argued from.
+  - *De divinis nominibus* is lower (0.66–0.70). It is about names, not symbols.
+- **Athanasius (PG 25) across his apologetic and doctrinal works:**
+  - **Sense terms:** 0.00 in the *Apologia contra Arianos*, *De decretis*, *Apologia ad
+    Constantium* and *Historia Arianorum*; 0.14 in *De incarnatione*; 0.84 in *Contra gentes*,
+    where he discusses pagan myth.
+  - **Reading verbs:** *De decretis* has **5.67 per 1,000**, the highest of any Greek work measured.
+    It is the treatise that argues over the words of the Nicene creed (ὁμοούσιος, ἐκ τῆς οὐσίας).
+    The dogmatic use of Scripture's words peaks exactly where the argument is about words.
+  - **Authority share:** the *Apologia ad Constantium* introduces 47% of its few citations as
+    authority.
+- **Eusebius:** *Commentaria in Psalmos* (PG 23, 293K words) cites 19.4 times per 1,000 with sense
+  terms at 0.42. Against the *Demonstratio* (0.69), the commentary does not name the senses more than
+  the apologetic does.
+- **Eustathius, *De engastrimytho contra Origenem* (PG 18):** sense terms 0.85, high for a polemic.
+  It is a polemic *about* reading, the τροπολογία charge of sensus section 12.
+- **Origen in the PG:** the *Selecta in Threnos* (1.77) and the Matthew commentary (1.14) are the
+  densest sense-naming of his works in this run.
+
+**Limits**
+- **Title-rule misfilings.** "Oratio de incarnatione Verbi" goes to homily (the "oratio in" rule),
+  and *De decretis* goes to other.
+- **Front matter, indices and appendices form their own segments** (the "index graecitatis").
+- **Genre pooling in the PG run** (`usus-pg-genre.tsv`) mixes these in. Read the works table first.
