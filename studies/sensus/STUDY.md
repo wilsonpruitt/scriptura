@@ -891,6 +891,109 @@ words.
 - **Multiplying the higher level begins with the Christians,** and in the Greek even there it stays
   a pair named twice (sections 11–13).
 
+### 14a. The four findings in detail (2026-11-14, no tokens)
+
+Read from `census/classical-kwic.tsv`; passages are cited by CTS reference. Co-occurrence is measured
+within about 25 words either side of each hit.
+
+**1. τροπολογία: from a Stoic verb about myth to Origen's word for figurative reading.**
+- **The one pagan hit** (Chrysippus, SVF II 910, as transmitted): Athena's birth, arms and names are
+  set out so that "it may be tropologized (ἵνα … τροπολογῆται) and said that Athena is φρόνησις."
+  - The verb names the move from a mythic image to a physical or ethical concept.
+  - It is the Stoic reading of myth that Eusebius describes and rejects at *Praep. ev.* II proem
+    (εἰς φυσικὰς … τροπολογίας, section 12).
+- **No Jewish use.** Philo never uses it, though he is the densest allegorist in either corpus after
+  Heraclitus.
+- **Christian use is Origen's.**
+  - 82 of the 106 hits, spread through *Contra Celsum* (36), the Matthew commentary (27), the
+    Jeremiah homilies, the *Philocalia* and the John commentary.
+  - Most are verbs (τροπολογεῖν, τροπολογεῖται, τροπολογητέον, "it must be tropologized").
+    Tropology is something one does to a text, not a level of it.
+  - In *Contra Celsum* the word moves between Origen's own practice and Celsus's charge that
+    Christians "tropologize" from shame (I.17, IV.48–51). The contested word for figurative
+    reading is the one both sides use.
+- **The other Christian hits stay in Origen's orbit:**
+  - Justin 3 (before him);
+  - Eusebius 9 (his heir, including the *Eclogae propheticae* "let it be tropologized");
+  - the NT catenae 10 (mostly the Apocalypse commentary);
+  - Clement 1 (the *Eclogae*, section 12);
+  - Epiphanius 1 (the anti-Origenist).
+- **Not yet the moral sense.** In no corpus does τροπολογ- stand near ἠθικ-. The later Latin equation
+  *tropologia = sensus moralis* is not in this Greek.
+
+**2. Pagan ἀλληγορία: a trope of style, and Homer's defence.**
+- **Heraclitus, *Homeric Problems*** (45 hits; 315 per 100K words).
+  - The defining text (ch. 5): "the trope that says (ἀγορεύων) one thing (ἄλλα) and signifies
+    something other than what it says is called, by its very name, allegory."
+  - His examples are lyric before they are Homeric: Archilochus's war as a sea-storm, Alcaeus's
+    tyranny as a ship in a storm.
+  - The motive is apologetic (ch. 1): without the "allegorical mode", Homer would be "a Salmoneus
+    and a Tantalus" for what he says about the gods.
+  - Allegory here rescues a text from impiety. It does not add a sense.
+- **The rhetoricians** (Demetrius *On style* 12, Tryphon 7, Hermogenes 2, Longinus 2) file it among
+  the tropes.
+  - Tryphon's list of fourteen tropes puts it between catachresis and riddle. His definition: "a
+    statement that properly shows one thing and presents the thought of another, mostly by
+    likeness."
+  - He separates it from the riddle (αἴνιγμα): in allegory either the wording or the thought is
+    obscured, in a riddle both are.
+  - Longinus allows Homer's wounded gods only if "taken by allegory" (κατ' ἀλληγορίαν), otherwise
+    they are godless. He also faults Plato's "allegorical bombast".
+- **Artemidorus** divides dreams into θεωρηματικοί, which come true as seen, and ἀλληγορικοί, "which
+  signify one thing through another."
+- **Plutarch** dates the word (*De aud. poet.* 19E): the myths "which formerly were read by ὑπόνοιαι,
+  and are now called ἀλληγορίαι." The older word persists: ὑπονοι- has 334 pagan hits, though many
+  are its ordinary sense, "suspicion".
+- **Pagan allegory sits beside myth (10% of hits) and physics (7%), rarely beside the letter (7%),
+  and never beside ethics (0%).**
+
+**3. ἀναγωγή: a Platonist word for ascent, put to exegetical use by Christians.**
+- **485 pagan hits, of which 32 stand near words for myth, poetry, symbol or interpretation.** None of
+  the 32 is a way of reading a text. They are:
+  - Galen's and the physicians' "bringing up" of phlegm or blood (the largest group);
+  - Thucydides' "putting out to sea";
+  - Alexander of Aphrodisias's logical "reduction";
+  - Plotinus's "reduction to the One" (*Enn.* I.3, V.5) and the "ascent" to the intelligible
+    (*Enn.* I.3);
+  - Iamblichus's theurgic ascent, fifteen hits in *De mysteriis* (ἀναγωγὸς ἡγεμών, the ἱερατικὴ
+    ἀναγωγή);
+  - Julian's "anagogic rays" of the Sun.
+- **The nearest pagan approach to exegesis is Proclus.** In the *Republic* commentary the secret
+  myths are "a mystagogy and an initiation that leads the hearers up" (μυσταγωγίαν καὶ τελετὴν
+  ἀναγωγὸν τῶν ἀκουόντων). It is what the myth does to the hearer, not a level of meaning.
+- **The Christian sense is a new application.** "The anagogy" is the higher meaning of a text, set
+  against the letter.
+  - Christian ἀναγωγ- stands near λέξις/ῥητόν in 19% of hits and near ἱστορία in 10%. Pagan
+    ἀναγωγ- does so in 4% and 1%.
+  - The Christians took the Platonist word for the soul's ascent and made it the name of the reading
+    that leads the soul up.
+
+**4. Two levels everywhere outside the Christians, and the source of Origen's "laws".**
+- **Every pagan and Jewish scheme in these corpora names two levels:**
+  - Heraclitus: poetic tradition against the allegorical mode;
+  - Porphyry, *Homeric Questions*: two kinds of solution to a scandal in Homer, "from the wording"
+    (ἀπὸ τῆς λέξεως) or by "allegory, all of it said about the nature of the elements";
+  - Artemidorus: the dream as seen against the dream that signifies one thing through another;
+  - Tryphon: the proper sense against the other thought.
+- **Philo sets allegory against the letter** far more than the pagans do (λέξις/ῥητόν near 30% of his
+  ἀλληγορ- hits, against 7% pagan):
+  - "by the letter of Scripture (τῷ ῥητῷ τῆς γραφῆς) … but by the laws of allegory (κατὰ τοὺς ἐν
+    ἀλληγορίᾳ νόμους)" (*De Abrahamo* 68);
+  - "following the laws of allegory (τοῖς ἀλληγορίας νόμοις)" (*De somniis* I.102);
+  - "those who allegorize according to the thought (κατὰ διάνοιαν)" (*De agricultura* 27).
+- **Origen's phrasing reproduces Philo's, with ἀναγωγή for ἀλληγορία:**
+  - "according to the laws of anagogy" (κατὰ τοὺς τῆς ἀναγωγῆς νόμους, *Sel. in Thren.*, PG 13,
+    620 B, section 13);
+  - the paired formula "as to the letter … as to the thought" (πρὸς τὸ ῥητόν … πρὸς διάνοιαν) that
+    runs through the same fragments.
+  - The two-level grammar, the "laws", and even διάνοια are Philo's. The new thing in Origen is the
+    name of the upper level.
+- **Only the Christians name the upper level twice or more in one breath**, which is what the formula
+  windows catch: allegory *and* anagogy *and* tropology beside the letter. Even there, sections
+  11–13 show it is one higher reading under several names. The Greek inheritance, pagan and Philonic
+  alike, is a pair. The many-named upper level is Christian, and the four ranked senses are Latin and
+  later.
+
 ## Next
 
 1. Part I is in `ledger/claims-partI.tsv`, enriched, with `ledger/READING-MAP-partI.md` (3.7).
