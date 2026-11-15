@@ -20,7 +20,7 @@ Dionysius of Halicarnassus	tlg0081	pagan	First1KGreek	413769	0	21	0	0	3	0	0	0	1	
 Scholia in Euripidem	tlg5023	byzantine	First1KGreek	404640	2	3	0	0	24	8	0	0	3	0	0	11	3	0	0	0	6
 Hippocrates	tlg0627	pagan	First1KGreek	333550	0	0	0	0	0	0	0	0	0	0	0	0	14	0	0	0	1
 Strabo	tlg0099	pagan	First1KGreek	322505	0	0	2	0	1	0	2	0	0	0	0	4	3	0	0	0	8
-Aristides, Aelius	tlg0284	christian	canonical-greekLit	321126	0	6	0	0	0	0	0	0	0	0	0	0	3	0	0	0	13
+Aristides, Aelius	tlg0284	pagan	canonical-greekLit	321126	0	6	0	0	0	0	0	0	0	0	0	0	3	0	0	0	13
 Xenophon	tlg0032	pagan	canonical-greekLit	312204	0	0	0	0	0	0	0	0	0	0	0	0	3	0	0	0	2
 Polybius	tlg0543	pagan	canonical-greekLit	312000	0	1	6	0	0	0	0	0	0	0	0	1	11	0	0	0	13
 Cyril of Alexandria	tlg4090	christian	First1KGreek	303610	0	0	1	4	0	0	2	6	0	0	0	5	0	17	0	34	39
@@ -44,7 +44,7 @@ Homer	tlg0012	pagan	canonical-greekLit	199823	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
 Cassius Dio Cocceianus	tlg0385	pagan	canonical-greekLit	191352	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4
 Herodotus	tlg0016	pagan	canonical-greekLit	184943	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
 Diodorus Siculus	tlg0060	pagan	canonical-greekLit	182984	0	1	0	0	0	0	0	0	0	0	0	0	3	0	0	0	0
-Dio Chrysostom	tlg0612	christian	canonical-greekLit	178297	0	0	0	0	0	0	0	0	0	0	0	0	2	0	0	0	2
+Dio Chrysostom	tlg0612	pagan	canonical-greekLit	178297	0	0	0	0	0	0	0	0	0	0	0	0	2	0	0	0	2
 Asclepius	tlg4018	pagan	First1KGreek	175704	0	1	0	1	0	0	0	0	28	0	0	12	2	0	0	1	172
 Euripides	tlg0006	pagan	First1KGreek	171795	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1
 Porphyrius	tlg2034	pagan	First1KGreek	170411	0	6	0	0	3	0	0	0	4	0	0	1	2	0	0	0	15

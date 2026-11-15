@@ -827,7 +827,9 @@ cloned to `~/patrologia/raw/greek-classical/`.
 - 1,822 works by 371 authors, one edition per work.
 - Each author is sorted by name into pagan, Jewish, Christian, or Byzantine compilation (scholia,
   the Suda, lexica).
-- Greek words by class: pagan 19.7M, Christian 8.0M, Jewish 0.95M, Byzantine 3.0M.
+- Greek words by class: pagan 20.2M, Christian 7.5M, Jewish 0.95M, Byzantine 3.0M. (Corrected
+  2026-11-15: the first run counted Aelius Aristides and Dio Chrysostom as Christian. The fix moved
+  about 0.5M words and left every finding standing.)
 
 **Method.** `scripts/census_classical.py` uses the frozen lexicon and formula rule of `census_gr.py`,
 without the OCR filter. It writes `census/classical-authors.tsv`, `classical-formulas.tsv` and
@@ -846,16 +848,16 @@ missing only because those scholia are not in these corpora.
 
 | per 100K words | pagan | Jewish | Christian | Byzantine |
 |---|---:|---:|---:|---:|
-| ἀλληγορ- | 0.6 | 4.6 | 3.8 | 4.4 |
-| τροπολογ- | 0.005 (1 hit) | 0 | 1.3 | 0 |
-| ἀναγωγ- | 2.5 | 1.2 | 1.6 | 1.2 |
-| συμβολικ- | 0.7 | 5.3 | 1.3 | 0.4 |
-| τροπικῶς | 0.1 | 1.2 | 1.8 | 1.2 |
-| κατὰ τὴν λέξιν | 2.1 | 0.3 | 3.0 | 1.0 |
+| ἀλληγορ- | 0.5 | 4.6 | 4.1 | 4.4 |
+| τροπολογ- | 0.005 (1 hit) | 0 | 1.4 | 0 |
+| ἀναγωγ- | 2.4 | 1.2 | 1.6 | 1.2 |
+| συμβολικ- | 0.7 | 5.3 | 1.4 | 0.4 |
+| τροπικῶς | 0.1 | 1.2 | 1.9 | 1.2 |
+| κατὰ τὴν λέξιν | 2.1 | 0.3 | 3.1 | 1.0 |
 | formula windows | 0 | 0 | 8 | 0 |
 
 **1. τροπολογία is a Christian word, and Origen's.**
-- **Pagan Greek: one hit in 19.7M words.** Chrysippus (SVF II 910, as transmitted): Athena's
+- **Pagan Greek: one hit in 20.2M words.** Chrysippus (SVF II 910, as transmitted): Athena's
   attributes are explained "so that it may be tropologized (τροπολογῆται) and said that Athena is
   φρόνησις". That is Stoic physical and ethical allegory of myth, the use Eusebius has at *Praep.
   ev.* II.
@@ -876,7 +878,7 @@ missing only because those scholia are not in these corpora.
   were formerly read by ὑπόνοιαι and are now called ἀλληγορίαι".
 - **The older word still runs beside it:** ὑπονοι- has 334 pagan hits.
 
-**3. Pagan ἀναγωγή is not exegesis.** Its 485 pagan hits are Galen's and the physicians' "bringing
+**3. Pagan ἀναγωγή is not exegesis.** Its 490 pagan hits are Galen's and the physicians' "bringing
 up" (128 Galen, plus Aretaeus and Dioscurides), Alexander of Aphrodisias's logical reduction (42),
 and the Neoplatonists' ascent of the soul (Iamblichus 25, Proclus 14). The exegetical ἀναγωγή of
 sections 12–13 is a Christian application of the Platonist word for ascent.
@@ -948,7 +950,7 @@ within about 25 words either side of each hit.
   and never beside ethics (0%).**
 
 **3. ἀναγωγή: a Platonist word for ascent, put to exegetical use by Christians.**
-- **485 pagan hits, of which 32 stand near words for myth, poetry, symbol or interpretation.** None of
+- **490 pagan hits (485 before the 2026-11-15 correction), of which 32 stand near words for myth, poetry, symbol or interpretation.** None of
   the 32 is a way of reading a text. They are:
   - Galen's and the physicians' "bringing up" of phlegm or blood (the largest group);
   - Thucydides' "putting out to sea";

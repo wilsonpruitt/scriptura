@@ -37,8 +37,8 @@ CHRISTIAN_RX = re.compile(r'Saint|Acta |Martyr|Catenae|Epiphanius|Socrates Schol
     r'Gelasius|Marcus Diaconus|Methodius|Marcellus of Ankara|Theodoret|Cyril of|John of Damascus|Philoponus|David the Invincible|'
     r'Elias Neoplatonicus|Stephanus of Alexandria|Agathias|^Procopius|Hegemonius|Pinytus|Pseudo-Justin|Cataphrygas|Seniores|'
     r'Polycrates|Chronicon Paschale|Hippolytus|Clement|Clemens|Origen|Eusebius of Caesarea|Justin|Irenaeus|Tatian|Athenagoras|'
-    r'Theophilus|Ignatius|Barnabas|Hermas|Athanasius|Basil|Gregory of|Didymus Caecus|Apollinaris|Chrysostom|Martyrium|'
-    r'Hermias|Diognetum|Papias|Aristides|Quadratus|Melito|Dionysius Alexandrinus|Gregorius Thaumaturgus|Peter of Alexandria|'
+    r'Theophilus|Ignatius|Barnabas|Hermas|Athanasius|Basil|Gregory of|Didymus Caecus|Apollinaris|John Chrysostom|Joannes Chrysostomus|Martyrium|'
+    r'Hermias|Diognetum|Papias|Aristides of Athens|Aristides Apologeta|Quadratus|Melito|Dionysius Alexandrinus|Gregorius Thaumaturgus|Peter of Alexandria|'
     r'Alexander of Alexandria|Arius|Novum Testamentum|New Testament|Septuaginta|Septuagint')
 JEWISH_RX = re.compile(r'Philo Judaeus|Josephus|Testamentum Abrahae|Liber Enoch|Aristobulus|Oracula Sibyllina|Vitae Prophetarum|'
     r'Ezechiel|Demetrius Chronographus|Artapanus|Eupolemus|Joseph and Aseneth|Testamenta XII')

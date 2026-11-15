@@ -1,0 +1,167 @@
+author	tlg	work	work_id	genre	words	cites	cited_words	mean_span	B1	B2	B3	B4	B0	C1	C2	C3	cites_per_1k	scripture_share	C1_per_1k	C2_per_1k	C3_per_1k	R_talk_per_cite	B1_share	B2_share	B3_share	B4_share	B0_share
+Acta Barnabae	tlg2949	Acta Barnabae	tlg001	history-hagiography	2152	9	46	5.111	0	0	1	0	8	0	1	0	4.182	0.021	0.000	0.465	0.000	0.111	0.000	0.000	0.111	0.000	0.889
+Acta Joannis	tlg0317	Acta Joannis	tlg001	history-hagiography	12397	17	90	5.294	1	2	3	0	11	2	2	0	1.371	0.007	0.161	0.161	0.000	0.235	0.059	0.118	0.176	0.000	0.647
+Acta Joannis	tlg0317	Acta Joannis (recensio)	tlg002	history-hagiography	2484	17	103	6.059	0	4	3	0	10	0	0	0	6.844	0.041	0.000	0.000	0.000	0.000	0.000	0.235	0.176	0.000	0.588
+Acta Philippi	tlg2948	Acta Philippi	tlg001	history-hagiography	16066	86	572	6.651	2	12	9	1	62	0	2	4	5.353	0.036	0.000	0.124	0.249	0.023	0.023	0.140	0.105	0.012	0.721
+Acta Thomae	tlg2038	Acta Thomae	tlg001	history-hagiography	28857	56	399	7.125	0	7	11	0	38	0	12	1	1.941	0.014	0.000	0.416	0.035	0.214	0.000	0.125	0.196	0.000	0.679
+Agathias Scholasticus	tlg4024	Epigrammata	tlg002	other	6430	0	0	0	0	0	0	0	0	0	1	2	0.000	0.000	0.000	0.156	0.311	1.000	0.000	0.000	0.000	0.000	0.000
+Agathias Scholasticus	tlg4024	Historiae	tlg001	history-hagiography	59403	1	5	5.000	0	0	0	0	1	2	8	11	0.017	0.000	0.034	0.135	0.185	10.000	0.000	0.000	0.000	0.000	1.000
+Anonymus Ad Avircium Marcellum contra Cataphrygas	tlg1131	Ad Avircium Marcellum contra Cataphrygas	tlg001	polemic-dogmatic	1202	0	0	0	0	0	0	0	0	0	2	0	0.000	0.000	0.000	1.664	0.000	2.000	0.000	0.000	0.000	0.000	0.000
+Arius Didymus	tlg0529	Liber de philosophorum sectis (epitome ap. Stobaeum)	tlg002	other	20837	0	0	0	0	0	0	0	0	41	17	3	0.000	0.000	1.968	0.816	0.144	58.000	0.000	0.000	0.000	0.000	0.000
+Athanasius	tlg2035	De Incarnatione Verbi	tlg002	polemic-dogmatic	19782	99	1185	11.970	11	18	13	3	54	3	47	23	5.005	0.060	0.152	2.376	1.163	0.505	0.111	0.182	0.131	0.030	0.545
+Athanasius	tlg2035	De decretis Nicaenae synodi	tlg003	treatise	1238	1	5	5.000	0	0	0	0	1	0	2	0	0.808	0.004	0.000	1.616	0.000	2.000	0.000	0.000	0.000	0.000	1.000
+Athanasius	tlg2035	Oratio I contra Arianos	tlg130	polemic-dogmatic	23066	188	1794	9.543	14	44	10	3	117	1	83	56	8.151	0.078	0.043	3.598	2.428	0.447	0.074	0.234	0.053	0.016	0.622
+Athanasius	tlg2035	Oratio II contra Arianos	tlg131	polemic-dogmatic	29654	313	3050	9.744	22	92	41	10	148	3	104	83	10.555	0.103	0.101	3.507	2.799	0.342	0.070	0.294	0.131	0.032	0.473
+Athanasius	tlg2035	Oratio III contra Arianos	tlg132	polemic-dogmatic	24012	242	1912	7.901	12	49	41	4	136	2	53	46	10.078	0.080	0.083	2.207	1.916	0.227	0.050	0.202	0.169	0.017	0.562
+Athanasius	tlg2035	Oratio quarta contra Arianos [Sp.]	tlg117	polemic-dogmatic	10900	119	1250	10.504	1	27	28	4	59	0	23	13	10.917	0.115	0.000	2.110	1.193	0.193	0.008	0.227	0.235	0.034	0.496
+Athenagoras	tlg1205	De Resurrectione	tlg002	treatise	8915	4	23	5.750	0	1	0	0	3	2	1	0	0.449	0.003	0.224	0.112	0.000	0.750	0.000	0.250	0.000	0.000	0.750
+Athenagoras	tlg1205	Legatio sive Supplicatio pro Christianis	tlg001	polemic-dogmatic	11308	15	125	8.333	0	2	1	0	12	4	9	1	1.326	0.011	0.354	0.796	0.088	0.867	0.000	0.133	0.067	0.000	0.800
+Barnabae Epistula	tlg1216	The Epistle of Barnabas	tlg001	letter	6715	82	798	9.732	3	29	15	1	34	0	7	6	12.211	0.119	0.000	1.042	0.894	0.085	0.037	0.354	0.183	0.012	0.415
+Basil, Saint, Bishop of Caesarea	tlg2040	De legendis gentilium libris	tlg002	treatise	4685	0	0	0	0	0	0	0	0	1	10	0	0.000	0.000	0.213	2.134	0.000	11.000	0.000	0.000	0.000	0.000	0.000
+Basil, Saint, Bishop of Caesarea	tlg2040	Epistulae	tlg004	letter	133877	398	3001	7.540	8	53	40	9	288	26	179	173	2.973	0.022	0.194	1.337	1.292	0.515	0.020	0.133	0.101	0.023	0.724
+Catenae (Novum Testamentum)	tlg4102	Catena In Acta (Catena Andreae) (e cod. Oxon. coll. nov. 58)	tlg008	commentary	118262	1874	18914	10.093	26	248	185	33	1382	8	271	129	15.846	0.160	0.068	2.292	1.091	0.149	0.014	0.132	0.099	0.018	0.737
+Catenae (Novum Testamentum)	tlg4102	Catena In Epistulam Ad Colossenses (Typus Parisinus) (E Cod. Coislin. 204)	tlg022	commentary	13686	207	1760	8.502	2	13	63	8	121	5	51	8	15.125	0.129	0.365	3.726	0.585	0.271	0.010	0.063	0.304	0.039	0.585
+Catenae (Novum Testamentum)	tlg4102	Catena In Epistulam Ad Ephesios (Typus Parisinus) (E Cod. Coislin. 204)	tlg020	commentary	38527	654	5909	9.035	6	68	95	28	457	15	144	43	16.975	0.153	0.389	3.738	1.116	0.243	0.009	0.104	0.145	0.043	0.699
+Catenae (Novum Testamentum)	tlg4102	Catena In Epistulam Ad Galatas (Typus Parisinus) (E Cod. Coislin. 204)	tlg019	commentary	27093	306	2520	8.235	5	47	63	21	170	12	54	27	11.294	0.093	0.443	1.993	0.997	0.216	0.016	0.154	0.206	0.069	0.556
+Catenae (Novum Testamentum)	tlg4102	Catena In Epistulam Ad Hebraeos (E Cod. Paris. Coislin. 204)	tlg038	commentary	152853	1595	14323	8.980	40	244	360	79	872	38	556	192	10.435	0.094	0.249	3.637	1.256	0.372	0.025	0.153	0.226	0.050	0.547
+Catenae (Novum Testamentum)	tlg4102	Catena In Epistulam Ad Philemonem (E Cod. Paris. Coislin. 204)	tlg037	commentary	2157	28	235	8.393	1	1	8	2	16	0	10	1	12.981	0.109	0.000	4.636	0.464	0.357	0.036	0.036	0.286	0.071	0.571
+Catenae (Novum Testamentum)	tlg4102	Catena In Epistulam Ad Philippenses (Typus Parisinus) (e cod. Coislin. 204)	tlg021	commentary	18519	239	2046	8.561	4	9	76	4	146	4	63	22	12.906	0.110	0.216	3.402	1.188	0.280	0.017	0.038	0.318	0.017	0.611
+Catenae (Novum Testamentum)	tlg4102	Catena In Epistulam Ad Romanos (Typus Monacensis) (E Cod. Monac. gr. 412)	tlg011	commentary	114232	1186	10393	8.763	18	152	238	76	702	32	332	84	10.382	0.091	0.280	2.906	0.735	0.307	0.015	0.128	0.201	0.064	0.592
+Catenae (Novum Testamentum)	tlg4102	Catena In Epistulam Ad Romanos (Typus Vaticanus) (E Cod. Oxon. Bodl. Auct. E.2.20 [= Misc. 48])	tlg010	commentary	48730	623	4831	7.754	13	104	120	36	350	14	128	52	12.785	0.099	0.287	2.627	1.067	0.228	0.021	0.167	0.193	0.058	0.562
+Catenae (Novum Testamentum)	tlg4102	Catena In Epistulam Ad Titum (E Cod. Paris. Coislin. 204)	tlg036	commentary	4495	62	627	10.113	0	5	8	1	48	0	13	2	13.793	0.139	0.000	2.892	0.445	0.210	0.000	0.081	0.129	0.016	0.774
+Catenae (Novum Testamentum)	tlg4102	Catena In Epistulam I Ad Corinthios (Typus Vaticanus) (e Cod. Paris. gr. 227)	tlg012	commentary	104899	1447	14305	9.886	26	186	228	68	939	24	157	105	13.794	0.136	0.229	1.497	1.001	0.125	0.018	0.129	0.158	0.047	0.649
+Catenae (Novum Testamentum)	tlg4102	Catena In Epistulam I Ad Thessalonicenses (Typus Parisinus)	tlg023	commentary	9607	162	1692	10.444	2	14	39	5	102	0	26	6	16.863	0.176	0.000	2.706	0.625	0.160	0.012	0.086	0.241	0.031	0.630
+Catenae (Novum Testamentum)	tlg4102	Catena In Epistulam I Ad Timotheum (E Cod. Paris. Coislin. 204)	tlg034	commentary	13854	166	1515	9.127	1	16	31	6	112	0	50	6	11.982	0.109	0.000	3.609	0.433	0.301	0.006	0.096	0.187	0.036	0.675
+Catenae (Novum Testamentum)	tlg4102	Catena In Epistulam II Ad Corinthios (Catena Pseudo-Oecumenii)	tlg013	commentary	33413	318	2058	6.472	0	20	99	15	184	6	231	17	9.517	0.062	0.180	6.913	0.509	0.745	0.000	0.063	0.311	0.047	0.579
+Catenae (Novum Testamentum)	tlg4102	Catena In Epistulam II Ad Thessalonicenses (Typus Parisinus)	tlg024	commentary	8935	120	1238	10.317	3	13	20	3	81	3	39	6	13.430	0.139	0.336	4.365	0.672	0.350	0.025	0.108	0.167	0.025	0.675
+Catenae (Novum Testamentum)	tlg4102	Catena In Epistulam II Ad Timotheum (E Cod. Paris. Coislin. 204)	tlg035	commentary	7844	135	1185	8.778	4	8	27	3	93	0	30	14	17.211	0.151	0.000	3.825	1.785	0.222	0.030	0.059	0.200	0.022	0.689
+Catenae (Novum Testamentum)	tlg4102	Catena In Epistulam Jacobi (Catena Andreae)	tlg040	commentary	10732	181	1934	10.685	4	23	14	4	136	1	17	21	16.865	0.180	0.093	1.584	1.957	0.099	0.022	0.127	0.077	0.022	0.751
+Catenae (Novum Testamentum)	tlg4102	Catena In Joannem (Catena Integra) (e codd. Paris. Coislin. 23 + Oxon. Bodl. Auct. T.1.4)	tlg005	commentary	74204	758	5332	7.034	10	92	251	79	326	21	285	50	10.215	0.072	0.283	3.841	0.674	0.404	0.013	0.121	0.331	0.104	0.430
+Catenae (Novum Testamentum)	tlg4102	Catena In Lucam (Typus B) (e codd. Paris. Coislin. 23 + Oxon. Bodl. Misc. 182)	tlg004	commentary	50045	553	4227	7.644	9	107	96	16	325	19	155	39	11.050	0.084	0.380	3.097	0.779	0.315	0.016	0.193	0.174	0.029	0.588
+Catenae (Novum Testamentum)	tlg4102	Catena In Marcum (Recensio ii) (E Codd. Oxon. Bodl. Laud. 33 + Paris. Coislin. 23 + Paris. gr. 178)	tlg002	commentary	51747	697	6412	9.199	11	99	78	32	477	16	118	40	13.469	0.124	0.309	2.280	0.773	0.192	0.016	0.142	0.112	0.046	0.684
+Catenae (Novum Testamentum)	tlg4102	Catena In Matthaeum (Catena Integra) (E Cod. Paris. Coislin. Gr. 23)	tlg001	commentary	77062	636	4753	7.473	2	72	146	28	388	14	249	42	8.253	0.062	0.182	3.231	0.545	0.414	0.003	0.113	0.230	0.044	0.610
+Catenae (Novum Testamentum)	tlg4102	Catena in epistulam Joannis i (catena Andreae) (e cod. Oxon. coll. nov. 58)	tlg043	commentary	11545	233	2523	10.828	0	23	22	2	186	2	26	11	20.182	0.219	0.173	2.252	0.953	0.120	0.000	0.099	0.094	0.009	0.798
+Catenae (Novum Testamentum)	tlg4102	Catena in epistulam Juda (catena Andreae) (e cod. Oxon. coll. nov. 58)	tlg046	commentary	4417	57	605	10.614	0	9	7	0	41	2	20	2	12.905	0.137	0.453	4.528	0.453	0.386	0.000	0.158	0.123	0.000	0.719
+Catenae (Novum Testamentum)	tlg4102	Catena in epistulam Petri i (catena Andreae) (e cod. Oxon. coll. nov. 58)	tlg041	commentary	11420	191	1915	10.026	8	24	12	2	145	11	34	11	16.725	0.168	0.963	2.977	0.963	0.236	0.042	0.126	0.063	0.010	0.759
+Catenae (Novum Testamentum)	tlg4102	Catena in epistulam Petri ii (catena Andreae) (e cod. Oxon. coll. nov. 58)	tlg042	commentary	5194	107	1270	11.869	1	20	5	0	81	0	15	8	20.601	0.245	0.000	2.888	1.540	0.140	0.009	0.187	0.047	0.000	0.757
+Catenae (Novum Testamentum)	tlg4102	Commentarius In Apocalypsin	tlgX02	commentary	86246	1063	12201	11.478	13	126	91	15	818	78	303	90	12.325	0.141	0.904	3.513	1.044	0.358	0.012	0.119	0.086	0.014	0.770
+Catenae (Novum Testamentum)	tlg4102	Commentarius In Apocalypsin (Pseudo-Oecumenii) (E Cod. Coislin.)	tlgX03	commentary	23543	130	739	5.685	1	9	11	4	105	25	189	8	5.522	0.031	1.062	8.028	0.340	1.646	0.008	0.069	0.085	0.031	0.808
+Catenae (Novum Testamentum)	tlg4102	Supplementum Et Varietas Lectionis Ad Catenam In Evangelium Sancti Joannis (e cod. Bodl. B.)	tlg007	commentary	3536	13	84	6.462	0	0	8	1	4	0	12	1	3.676	0.024	0.000	3.394	0.283	0.923	0.000	0.000	0.615	0.077	0.308
+Catenae (Novum Testamentum)	tlg4102	Supplementum et varietas lectionis ad catenam in evangelium sancti Lucae (e cod. Oxon. Bodl. Laud. 33)	tlg006	commentary	3333	22	144	6.545	0	3	3	0	16	3	16	3	6.601	0.043	0.900	4.800	0.900	0.864	0.000	0.136	0.136	0.000	0.727
+Catenae (Novum Testamentum)	tlg4102	Supplementum et varietas lectionis ad commentarium Chrysostomi in evangelium sancti Matthaei (e cod. Oxon. Bodl. Auct. T.1.4)	tlg003	commentary	12723	49	330	6.735	0	8	14	3	24	1	31	3	3.851	0.026	0.079	2.437	0.236	0.653	0.000	0.163	0.286	0.061	0.490
+Chronicon Paschale	tlg2371	Chronicon Paschale	tlg001	history-hagiography	120493	1332	14853	11.151	22	203	137	10	960	21	142	93	11.055	0.123	0.174	1.178	0.772	0.122	0.017	0.152	0.103	0.008	0.721
+Clemens Romanus (Clement of Rome)	tlg1271	Epistula Clementis ad Jacobum [Sp.]	tlg005	letter	2474	0	0	0	0	0	0	0	0	0	2	0	0.000	0.000	0.000	0.808	0.000	2.000	0.000	0.000	0.000	0.000	0.000
+Clemens Romanus (Clement of Rome)	tlg1271	Epistula I ad Corinthios	tlg001	letter	9830	159	2277	14.321	11	15	30	0	103	1	14	7	16.175	0.232	0.102	1.424	0.712	0.094	0.069	0.094	0.189	0.000	0.648
+Clemens Romanus (Clement of Rome)	tlg1271	Epistula II ad Corinthios	tlg002	letter	3013	23	193	8.391	2	5	6	0	10	0	4	4	7.634	0.064	0.000	1.328	1.328	0.174	0.087	0.217	0.261	0.000	0.435
+Clemens Romanus (Clement of Rome)	tlg1271	Epistulae de virginitate [Sp.]	tlg010	letter	2050	34	226	6.647	1	1	5	0	27	0	1	0	16.585	0.110	0.000	0.488	0.000	0.029	0.029	0.029	0.147	0.000	0.794
+Clemens Romanus (Clement of Rome)	tlg1271	Homiliae [Sp.]	tlg006	homily	64045	111	849	7.649	14	17	20	3	57	17	69	90	1.733	0.013	0.265	1.077	1.405	0.775	0.126	0.153	0.180	0.027	0.514
+Clemens Romanus (Clement of Rome)	tlg1271	Pseudo‑Clementina (epitome altera auctore Symeone Metaphrasta) [Sp.]	tlg011	other	25239	38	307	8.079	0	4	7	2	25	3	18	10	1.506	0.012	0.119	0.713	0.396	0.553	0.000	0.105	0.184	0.053	0.658
+Clemens Romanus (Clement of Rome)	tlg1271	Pseudo‑Clementina (epitome de gestis Petri praemetaphrastica) [Sp.]	tlg012	other	25968	42	351	8.357	0	9	7	1	25	2	16	12	1.617	0.014	0.077	0.616	0.462	0.429	0.000	0.214	0.167	0.024	0.595
+Clement of Alexandria	tlg0555	Eclogae propheticae	tlg005	other	5002	41	334	8.146	1	9	4	2	25	4	11	8	8.197	0.067	0.800	2.199	1.599	0.366	0.024	0.220	0.098	0.049	0.610
+Clement of Alexandria	tlg0555	Excerpta ex Theodoto	tlg007	other	7553	53	357	6.736	0	10	11	1	31	7	19	2	7.017	0.047	0.927	2.516	0.265	0.491	0.000	0.189	0.208	0.019	0.585
+Clement of Alexandria	tlg0555	Paedagogus	tlg002	other	56995	499	5113	10.246	23	91	113	15	257	50	98	76	8.755	0.090	0.877	1.719	1.333	0.297	0.046	0.182	0.226	0.030	0.515
+Clement of Alexandria	tlg0555	Protrepticus	tlg001	polemic-dogmatic	23329	101	1032	10.218	6	34	14	1	46	5	32	23	4.329	0.044	0.214	1.372	0.986	0.366	0.059	0.337	0.139	0.010	0.455
+Clement of Alexandria	tlg0555	Quis Dis Salvetur	tlg006	treatise	9193	54	493	9.130	0	7	9	1	37	1	13	1	5.874	0.054	0.109	1.414	0.109	0.259	0.000	0.130	0.167	0.019	0.685
+Clement of Alexandria	tlg0555	Stromata	tlg004	other	162348	1097	11525	10.506	52	249	145	43	608	173	364	323	6.757	0.071	1.066	2.242	1.990	0.490	0.047	0.227	0.132	0.039	0.554
+Cyril of Alexandria	tlg4090	In XII Prophetas	tlg001	commentary	303610	4618	44431	9.621	75	755	631	100	3057	108	1077	166	15.210	0.146	0.356	3.547	0.547	0.257	0.016	0.163	0.137	0.022	0.662
+David the Invincible	tlg4021	In Porphyrii Isagogen Commentarium	tlg002	commentary	45367	2	11	5.500	0	0	0	0	2	22	184	17	0.044	0.000	0.485	4.056	0.375	103.000	0.000	0.000	0.000	0.000	1.000
+David the Invincible	tlg4021	Prolegomena philosophiae	tlg001	other	29541	0	0	0	0	0	0	0	0	25	76	5	0.000	0.000	0.846	2.573	0.169	101.000	0.000	0.000	0.000	0.000	0.000
+Elias Neoplatonicus	tlg4020	Eliae (Olim Davidis) In Aristotelis Categorias Commentarium	tlg002	commentary	56178	4	20	5.000	0	0	1	0	3	39	163	22	0.071	0.000	0.694	2.901	0.392	50.500	0.000	0.000	0.250	0.000	0.750
+Elias Neoplatonicus	tlg4020	In Porphyrii Isagogen	tlg001	other	34162	5	25	5.000	0	0	1	0	4	29	106	14	0.146	0.001	0.849	3.103	0.410	27.000	0.000	0.000	0.200	0.000	0.800
+Epiphanius	tlg2021	Anacephalaeosis [Sp.]	tlg003	other	3333	3	17	5.667	0	0	0	0	3	2	6	3	0.900	0.005	0.600	1.800	0.900	2.667	0.000	0.000	0.000	0.000	1.000
+Epiphanius	tlg2021	Ancoratus	tlg001	polemic-dogmatic	39151	385	2828	7.345	11	90	65	3	216	28	99	86	9.834	0.072	0.715	2.529	2.197	0.330	0.029	0.234	0.169	0.008	0.561
+Epiphanius	tlg2021	Panarion (Adversus Haereses)	tlg002	polemic-dogmatic	190186	1403	11432	8.148	30	270	208	43	852	60	416	289	7.377	0.060	0.315	2.187	1.520	0.339	0.021	0.192	0.148	0.031	0.607
+Eusebius of Caesarea	tlg2018	Constantini imperatoris oratio ad coetum sanctorum	tlg021	other	11615	0	0	0	0	0	0	0	0	3	24	0	0.000	0.000	0.258	2.066	0.000	27.000	0.000	0.000	0.000	0.000	0.000
+Eusebius of Caesarea	tlg2018	Contra Marcellum	tlg007	polemic-dogmatic	17884	207	1876	9.063	14	48	35	9	101	14	37	103	11.575	0.105	0.783	2.069	5.759	0.246	0.068	0.232	0.169	0.043	0.488
+Eusebius of Caesarea	tlg2018	De Ecclesiastica Theologia	tlg009	treatise	41348	647	6406	9.901	21	123	127	15	361	22	119	132	15.648	0.155	0.532	2.878	3.192	0.218	0.032	0.190	0.196	0.023	0.558
+Eusebius of Caesarea	tlg2018	De Laudibus Constantini	tlg022	treatise	19518	24	214	8.917	0	2	2	0	20	3	24	7	1.230	0.011	0.154	1.230	0.359	1.125	0.000	0.083	0.083	0.000	0.833
+Eusebius of Caesarea	tlg2018	De Martyribus Palaestinae (Recensio Brevior)	tlg003	treatise	7855	3	25	8.333	0	0	1	0	2	1	4	10	0.382	0.003	0.127	0.509	1.273	1.667	0.000	0.000	0.333	0.000	0.667
+Eusebius of Caesarea	tlg2018	De Theophania (Fragmenta)	tlg010	treatise	8168	60	542	9.033	1	4	19	0	36	1	17	3	7.346	0.066	0.122	2.081	0.367	0.300	0.017	0.067	0.317	0.000	0.600
+Eusebius of Caesarea	tlg2018	Demonstratio Evangelica	tlg005	polemic-dogmatic	155910	2827	32088	11.351	47	487	346	57	1890	99	402	191	18.132	0.206	0.635	2.578	1.225	0.177	0.017	0.172	0.122	0.020	0.669
+Eusebius of Caesarea	tlg2018	Ecclesiastical History	tlg002	history-hagiography	100320	263	2810	10.684	15	31	38	3	176	45	141	279	2.622	0.028	0.449	1.406	2.781	0.707	0.057	0.118	0.144	0.011	0.669
+Eusebius of Caesarea	tlg2018	Generalis elementaria introductio (= Eclogae propheticae)	tlg023	other	51292	1106	13134	11.875	26	187	123	39	731	56	127	132	21.563	0.256	1.092	2.476	2.574	0.165	0.024	0.169	0.111	0.035	0.661
+Eusebius of Caesarea	tlg2018	Onomasticon	tlg011	other	14389	36	207	5.750	2	6	0	0	28	0	17	25	2.502	0.014	0.000	1.181	1.737	0.472	0.056	0.167	0.000	0.000	0.778
+Eusebius of Caesarea	tlg2018	Praeparatio Evangelica	tlg001	polemic-dogmatic	229226	489	4713	9.638	22	65	67	9	326	128	336	202	2.133	0.021	0.558	1.466	0.881	0.949	0.045	0.133	0.137	0.018	0.667
+Eusebius of Caesarea	tlg2018	Vita Constantini	tlg020	history-hagiography	38706	15	142	9.467	0	1	0	0	14	5	50	66	0.388	0.004	0.129	1.292	1.705	3.667	0.000	0.067	0.000	0.000	0.933
+Evagrius, Scholasticus	tlg2733	Historia Ecclesiastica	tlg001	history-hagiography	54356	33	195	5.909	1	2	2	0	28	6	27	46	0.607	0.004	0.110	0.497	0.846	1.000	0.030	0.061	0.061	0.000	0.848
+Gelasius	tlg2768	Historia Ecclesiastica	tlg001	history-hagiography	50904	237	2097	8.848	10	44	37	9	137	7	65	69	4.656	0.041	0.138	1.277	1.355	0.304	0.042	0.186	0.156	0.038	0.578
+Gregory of Nazianzus	tlg2022	Adversus Eunomianos (Orat. 27)	tlg007	polemic-dogmatic	2060	6	39	6.500	0	0	1	0	5	3	3	2	2.913	0.019	1.456	1.456	0.971	1.000	0.000	0.000	0.167	0.000	0.833
+Gregory of Nazianzus	tlg2022	Christus Patiens [Dub.] (Fort. Auctore Constantino Manasse)	tlg003	other	15922	0	0	0	0	0	0	0	0	0	1	5	0.000	0.000	0.000	0.063	0.314	1.000	0.000	0.000	0.000	0.000	0.000
+Gregory of Nazianzus	tlg2022	De Filio (Orat. 29)	tlg009	treatise	4823	16	119	7.438	0	3	0	0	13	1	7	3	3.317	0.025	0.207	1.451	0.622	0.500	0.000	0.188	0.000	0.000	0.812
+Gregory of Nazianzus	tlg2022	De Filio (Orat. 30)	tlg010	treatise	4872	38	249	6.553	0	5	4	3	26	7	6	4	7.800	0.051	1.437	1.232	0.821	0.342	0.000	0.132	0.105	0.079	0.684
+Gregory of Nazianzus	tlg2022	De Spiritu Sancto (Orat. 31)	tlg011	polemic-dogmatic	6147	14	114	8.143	0	4	1	0	9	2	4	14	2.278	0.019	0.325	0.651	2.278	0.429	0.000	0.286	0.071	0.000	0.643
+Gregory of Nazianzus	tlg2022	De Theologia (Orat. 28)	tlg008	treatise	7336	10	75	7.500	1	2	0	3	4	5	16	3	1.363	0.010	0.682	2.181	0.409	2.100	0.100	0.200	0.000	0.300	0.400
+Hegemonius	stoa0146d	Acta Archelai	stoa001	history-hagiography	2347	4	28	7.000	0	1	1	0	2	0	1	1	1.704	0.012	0.000	0.426	0.426	0.250	0.000	0.250	0.250	0.000	0.500
+Hermas	tlg1419	The Shepherd of Hermas	tlg001	other	28627	61	325	5.328	0	3	12	0	46	0	18	2	2.131	0.011	0.000	0.629	0.070	0.295	0.000	0.049	0.197	0.000	0.754
+Hippolytus	tlg2115	Refutatio Omnium Haeresium (= Philosophumena)	tlg060	polemic-dogmatic	69958	153	1177	7.693	13	22	38	21	59	26	130	46	2.187	0.017	0.372	1.858	0.658	1.020	0.085	0.144	0.248	0.137	0.386
+Ignatius of Antioch	tlg1443	Epistulae interpolatae et epistulae suppositiciae (recensio longior) [Sp.]	tlg002	letter	19278	223	1831	8.211	3	35	27	1	157	2	9	4	11.568	0.095	0.104	0.467	0.207	0.049	0.013	0.157	0.121	0.004	0.704
+Ignatius of Antioch	tlg1443	Epistulae vii genuinae	tlg001	letter	7748	13	73	5.615	0	2	1	0	10	3	6	0	1.678	0.009	0.387	0.774	0.000	0.692	0.000	0.154	0.077	0.000	0.769
+Irenaeus, Saint, Bishop of Lyon	tlg1447	Libros quinque adversus haereses	tlg001	polemic-dogmatic	21470	70	519	7.414	1	7	5	4	53	4	56	31	3.260	0.024	0.186	2.608	1.444	0.857	0.014	0.100	0.071	0.057	0.757
+John Philoponus	tlg4015	In Aristotelis Analytica Posteriora Commentaria	tlg004	commentary	137280	6	30	5.000	0	0	2	0	4	14	421	41	0.044	0.000	0.102	3.067	0.299	72.500	0.000	0.000	0.333	0.000	0.667
+John Philoponus	tlg4015	In Aristotelis Analytica Priora Commentaria	tlg002	commentary	160428	4	20	5.000	0	0	0	0	4	14	444	53	0.025	0.000	0.087	2.768	0.330	114.500	0.000	0.000	0.000	0.000	1.000
+John Philoponus	tlg4015	In Aristotelis Categorias Commentarium	tlg001	commentary	65820	12	61	5.083	0	0	1	0	11	18	207	8	0.182	0.001	0.273	3.145	0.122	18.750	0.000	0.000	0.083	0.000	0.917
+John Philoponus	tlg4015	In Aristotelis Libros De Anima Commentaria	tlg008	commentary	235644	12	60	5.000	0	0	0	1	11	112	754	124	0.051	0.000	0.475	3.200	0.526	72.167	0.000	0.000	0.000	0.083	0.917
+John Philoponus	tlg4015	In Aristotelis Libros De Generatione Et Corruptione Commentaria	tlg006	commentary	105590	1	5	5.000	0	0	0	0	1	7	278	47	0.009	0.000	0.066	2.633	0.445	285.000	0.000	0.000	0.000	0.000	1.000
+John Philoponus	tlg4015	In Aristotelis Meteorologicorum Librum Primum Commentarium	tlg005	commentary	57652	5	26	5.200	0	0	2	0	3	22	120	32	0.087	0.000	0.382	2.081	0.555	28.400	0.000	0.000	0.400	0.000	0.600
+John Philoponus	tlg4015	In Aristotelis Physicorum Libros Commentaria	tlg009	commentary	299635	20	105	5.250	0	0	2	0	18	62	635	69	0.067	0.000	0.207	2.119	0.230	34.850	0.000	0.000	0.100	0.000	0.900
+John Philoponus	tlg4015	In Libros De Generatione Animalium Commentaria	tlg007	commentary	94734	10	50	5.000	0	0	1	0	9	6	216	118	0.106	0.001	0.063	2.280	1.246	22.200	0.000	0.000	0.100	0.000	0.900
+John of Damascus, Saint	tlg2934	Vita Barlaam et Joasaph	tlg066	history-hagiography	64531	459	4674	10.183	4	61	43	3	348	16	40	19	7.113	0.072	0.248	0.620	0.294	0.122	0.009	0.133	0.094	0.007	0.758
+Justin Martyr	tlg0645	Apologia I	tlg001	polemic-dogmatic	14437	131	1526	11.649	0	24	11	1	95	3	25	1	9.074	0.106	0.208	1.732	0.069	0.214	0.000	0.183	0.084	0.008	0.725
+Justin Martyr	tlg0645	Apologia secunda	tlg002	polemic-dogmatic	3293	0	0	0	0	0	0	0	0	3	1	1	0.000	0.000	0.911	0.304	0.304	4.000	0.000	0.000	0.000	0.000	0.000
+Justin Martyr	tlg0645	Dialogue with Trypho	tlg003	polemic-dogmatic	52032	906	10798	11.918	18	130	84	8	666	9	155	106	17.412	0.208	0.173	2.979	2.037	0.181	0.020	0.143	0.093	0.009	0.735
+Marcellus of Ankara	tlg2041	Fragmenta	tlg001	other	11051	135	1153	8.541	4	31	34	4	62	10	26	50	12.216	0.104	0.905	2.353	4.524	0.267	0.030	0.230	0.252	0.030	0.459
+Marcus Diaconus	tlg2806	Vita Porphyrii episcopi Gazensis	tlg001	history-hagiography	25720	12	67	5.583	0	0	2	0	10	0	2	20	0.467	0.003	0.000	0.078	0.778	0.167	0.000	0.000	0.167	0.000	0.833
+Martyrium Perpetuae et Felcitatis	tlg2016	Passio Perpetuae et Felicitatis	tlg001	other	3966	4	48	12.000	0	1	0	0	3	3	2	2	1.009	0.012	0.756	0.504	0.504	1.250	0.000	0.250	0.000	0.000	0.750
+Martyrium Polycarpi	tlg1484	Martyrium Polycarpi	tlg001	history-hagiography	2641	9	48	5.333	0	0	1	0	8	0	0	0	3.408	0.018	0.000	0.000	0.000	0.000	0.000	0.000	0.111	0.000	0.889
+Methodius	tlg2959	Adversus Porphyrium (Fragmenta)	tlg006	polemic-dogmatic	1218	0	0	0	0	0	0	0	0	1	1	0	0.000	0.000	0.821	0.821	0.000	2.000	0.000	0.000	0.000	0.000	0.000
+Methodius	tlg2959	De Creatis (Fragmenta Ap. Photium, Bibl. Cod. 235)	tlg005	treatise	1858	10	87	8.700	0	1	2	0	7	2	5	0	5.382	0.047	1.076	2.691	0.000	0.700	0.000	0.100	0.200	0.000	0.700
+Methodius	tlg2959	De Libero Arbitrio	tlg002	treatise	7261	0	0	0	0	0	0	0	0	2	12	4	0.000	0.000	0.275	1.653	0.551	14.000	0.000	0.000	0.000	0.000	0.000
+Methodius	tlg2959	Fragmenta In Job (In Catenis)	tlg007	commentary	1505	14	91	6.500	0	4	5	0	5	0	5	2	9.302	0.060	0.000	3.322	1.329	0.357	0.000	0.286	0.357	0.000	0.357
+Methodius	tlg2959	Symposium Sive Convivium Decem Virginum	tlg001	other	28440	193	1672	8.663	2	28	31	3	129	13	46	42	6.786	0.059	0.457	1.617	1.477	0.306	0.010	0.145	0.161	0.016	0.668
+Origen	tlg2042	Adnotationes in Deuteronomium (fragmenta e catenis)	tlg070	commentary	1847	26	189	7.269	0	6	3	2	15	3	8	3	14.077	0.102	1.624	4.331	1.624	0.423	0.000	0.231	0.115	0.077	0.577
+Origen	tlg2042	Commentarii In Evangelium Joannis	tlg005	commentary	153920	2760	25529	9.250	89	371	277	82	1941	115	289	348	17.931	0.166	0.747	1.878	2.261	0.146	0.032	0.134	0.100	0.030	0.703
+Origen	tlg2042	Commentarii in evangelium Joannis (lib. 19, 20, 28, 32)	tlg079	commentary	58808	1188	11095	9.339	43	125	129	49	842	49	88	98	20.201	0.189	0.833	1.496	1.666	0.115	0.036	0.105	0.109	0.041	0.709
+Origen	tlg2042	Commentarium In Evangelium Matthaei (Lib. 10-11)	tlg029	commentary	22002	334	2634	7.886	12	34	22	8	258	20	30	66	15.180	0.120	0.909	1.364	3.000	0.150	0.036	0.102	0.066	0.024	0.772
+Origen	tlg2042	Commentarium In Evangelium Matthaei (Lib. 12-17)	tlg030	commentary	90106	1296	10115	7.805	52	156	115	30	943	97	129	212	14.383	0.112	1.077	1.432	2.353	0.174	0.040	0.120	0.089	0.023	0.728
+Origen	tlg2042	Contra Celsum	tlg001	polemic-dogmatic	164917	1090	11333	10.397	31	143	100	20	796	149	177	294	6.609	0.069	0.903	1.073	1.783	0.299	0.028	0.131	0.092	0.018	0.730
+Origen	tlg2042	De Engastrimytho (Homilia In I Reg. [I Sam.] 28.3-25)	tlg013	homily	3574	60	505	8.417	1	14	7	2	36	4	3	10	16.788	0.141	1.119	0.839	2.798	0.117	0.017	0.233	0.117	0.033	0.600
+Origen	tlg2042	De oratione	tlg008	treatise	27963	430	4396	10.223	7	76	37	14	296	13	51	38	15.377	0.157	0.465	1.824	1.359	0.149	0.016	0.177	0.086	0.033	0.688
+Origen	tlg2042	Epistula ad Africanum	tlg045	letter	4610	97	1171	12.072	1	6	10	1	79	0	4	26	21.041	0.254	0.000	0.868	5.640	0.041	0.010	0.062	0.103	0.010	0.814
+Origen	tlg2042	Excerpta in Psalmos [Dub.]	tlg074	commentary	8654	125	946	7.568	4	10	12	4	95	9	27	13	14.444	0.109	1.040	3.120	1.502	0.288	0.032	0.080	0.096	0.032	0.760
+Origen	tlg2042	Exhortatio ad martyrium	tlg007	letter	12334	266	2963	11.139	5	22	22	3	214	0	0	11	21.566	0.240	0.000	0.000	0.892	0.000	0.019	0.083	0.083	0.011	0.805
+Origen	tlg2042	Expositio in Proverbia (fragmenta e catenis)	tlg075	commentary	17480	130	800	6.154	1	30	15	4	80	37	60	18	7.437	0.046	2.117	3.432	1.030	0.746	0.008	0.231	0.115	0.031	0.615
+Origen	tlg2042	Fragmenta In Evangelium Joannis (In Catenis)	tlg006	commentary	21987	239	1711	7.159	10	49	43	1	136	26	92	51	10.870	0.078	1.183	4.184	2.320	0.494	0.042	0.205	0.180	0.004	0.569
+Origen	tlg2042	Fragmenta In Jeremiam (In Catenis)	tlg010	commentary	8243	118	832	7.051	1	28	19	2	68	4	14	5	14.315	0.101	0.485	1.698	0.607	0.153	0.008	0.237	0.161	0.017	0.576
+Origen	tlg2042	Fragmenta In Lamentationes (In Catenis de Prophetis)	tlg011	commentary	10251	89	681	7.652	0	27	9	1	52	18	45	20	8.682	0.066	1.756	4.390	1.951	0.708	0.000	0.303	0.101	0.011	0.584
+Origen	tlg2042	Fragmenta In Lucam (In Catenis)	tlg017	commentary	13918	130	1003	7.715	3	28	15	7	77	34	29	22	9.340	0.072	2.443	2.084	1.581	0.485	0.023	0.215	0.115	0.054	0.592
+Origen	tlg2042	Fragmenta in Librum Primum Regnorum (In Catenis de Samuelis et Regnorum)	tlg014	commentary	1906	8	56	7.000	0	1	2	0	5	1	8	2	4.197	0.029	0.525	4.197	1.049	1.125	0.000	0.125	0.250	0.000	0.625
+Origen	tlg2042	Fragmenta in Psalmos 1-150 [Dub.]	tlg044	commentary	7826	188	1748	9.298	3	27	23	3	132	9	18	9	24.022	0.223	1.150	2.300	1.150	0.144	0.016	0.144	0.122	0.016	0.702
+Origen	tlg2042	Homiliae In Lucam	tlg016	commentary	17231	156	1050	6.731	10	33	23	3	87	17	24	29	9.053	0.061	0.987	1.393	1.683	0.263	0.064	0.212	0.147	0.019	0.558
+Origen	tlg2042	Homiliae in Job (fragmenta in catenis, typus I+II) (e codd. Vat.)	tlg086	commentary	6231	105	1018	9.695	3	4	11	3	84	1	27	6	16.851	0.163	0.160	4.333	0.963	0.267	0.029	0.038	0.105	0.029	0.800
+Origen	tlg2042	Homiliae in Job (fragmenta in catenis, typus II)	tlg073	commentary	8467	122	810	6.639	2	7	7	2	104	5	18	12	14.409	0.096	0.591	2.126	1.417	0.189	0.016	0.057	0.057	0.016	0.852
+Origen	tlg2042	In Jeremiam (Homiliae 1-11)	tlg009	homily	24079	467	4191	8.974	15	70	57	12	313	23	24	41	19.394	0.174	0.955	0.997	1.703	0.101	0.032	0.150	0.122	0.026	0.670
+Origen	tlg2042	In Jeremiam (Homiliae 12-20)	tlg021	homily	30602	524	4595	8.769	12	67	77	12	356	14	48	54	17.123	0.150	0.457	1.569	1.765	0.118	0.023	0.128	0.147	0.023	0.679
+Origen	tlg2042	Philocalia	tlg019	other	63382	523	5387	10.300	15	81	52	17	358	63	131	272	8.252	0.085	0.994	2.067	4.291	0.371	0.029	0.155	0.099	0.033	0.685
+Origen	tlg2042	Scholia in Canticum canticorum	tlg076	commentary	6960	123	1053	8.561	2	7	5	2	107	3	21	6	17.672	0.151	0.431	3.017	0.862	0.195	0.016	0.057	0.041	0.016	0.870
+Origen	tlg2042	Scholia in Lucam (fragmenta e cod. Venet. 28)	tlg078	commentary	10758	133	937	7.045	5	4	9	3	112	15	26	10	12.363	0.087	1.394	2.417	0.930	0.308	0.038	0.030	0.068	0.023	0.842
+Origen	tlg2042	Scholia in Matthaeum	tlg077	commentary	4213	42	338	8.048	0	4	4	3	31	0	13	11	9.969	0.080	0.000	3.086	2.611	0.310	0.000	0.095	0.095	0.071	0.738
+Origen	tlg2042	Selecta in Deuteronomium	tlg053	commentary	2396	38	289	7.605	0	10	5	0	23	1	8	4	15.860	0.121	0.417	3.339	1.669	0.237	0.000	0.263	0.132	0.000	0.605
+Origen	tlg2042	Selecta in Exodum	tlg050	commentary	3152	63	503	7.984	0	8	2	2	51	6	8	8	19.987	0.160	1.904	2.538	2.538	0.222	0.000	0.127	0.032	0.032	0.810
+Origen	tlg2042	Selecta in Genesim	tlg048	commentary	9701	196	1560	7.959	4	13	20	7	152	16	41	30	20.204	0.161	1.649	4.226	3.092	0.291	0.020	0.066	0.102	0.036	0.776
+Origen	tlg2042	Selecta in Job	tlg057	commentary	3028	32	191	5.969	1	4	1	0	26	1	12	2	10.568	0.063	0.330	3.963	0.661	0.406	0.031	0.125	0.031	0.000	0.812
+Origen	tlg2042	Selecta in Leviticum	tlg051	commentary	1470	22	166	7.545	0	3	2	1	16	0	3	3	14.966	0.113	0.000	2.041	2.041	0.136	0.000	0.136	0.091	0.045	0.727
+Origen	tlg2042	Selecta in Numeros	tlg052	commentary	1689	23	161	7.000	0	3	1	0	19	3	11	0	13.618	0.095	1.776	6.513	0.000	0.609	0.000	0.130	0.043	0.000	0.826
+Origen	tlg2042	Selecta in Psalmos [Dub.]	tlg058	commentary	98324	1929	15236	7.898	35	293	183	44	1374	118	263	141	19.619	0.155	1.200	2.675	1.434	0.198	0.018	0.152	0.095	0.023	0.712
+Philostorgius	tlg2058	Historia ecclesiastica (fragmenta ap. Photium)	tlg001	history-hagiography	32270	12	85	7.083	0	1	0	0	11	3	10	21	0.372	0.003	0.093	0.310	0.651	1.083	0.000	0.083	0.000	0.000	0.917
+Polycarp	tlg1622	Epistula ad Philippenses	tlg001	letter	1606	11	73	6.636	0	2	0	0	9	0	0	0	6.849	0.045	0.000	0.000	0.000	0.000	0.000	0.182	0.000	0.000	0.818
+Procopius	tlg4029	De Bellis	tlg001	treatise	224517	4	20	5.000	0	0	0	0	4	0	108	43	0.018	0.000	0.000	0.481	0.192	27.000	0.000	0.000	0.000	0.000	1.000
+Procopius	tlg4029	Historia Arcana	tlg002	history-hagiography	32262	0	0	0	0	0	0	0	0	1	7	5	0.000	0.000	0.031	0.217	0.155	8.000	0.000	0.000	0.000	0.000	0.000
+Pseudo-Justinus Martyr	tlg0646	Epistula ad Diognetum	tlg004	letter	2612	7	45	6.429	0	1	0	0	6	0	2	0	2.680	0.017	0.000	0.766	0.000	0.286	0.000	0.143	0.000	0.000	0.857
+Seniores Alexandrini	tlg1664	Fragmenta	tlg001	other	1593	24	155	6.458	0	2	1	0	21	0	2	1	15.066	0.097	0.000	1.255	0.628	0.083	0.000	0.083	0.042	0.000	0.875
+Socrates Scholasticus	tlg2057	Ecclesiastical history	tlg002	history-hagiography	101952	162	1310	8.086	4	28	11	2	117	31	92	121	1.589	0.013	0.304	0.902	1.187	0.759	0.025	0.173	0.068	0.012	0.722
+Sozomenus	tlg2048	Historia Ecclesiastica	tlg001	history-hagiography	112968	22	141	6.409	0	4	2	0	16	4	66	182	0.195	0.001	0.035	0.584	1.611	3.182	0.000	0.182	0.091	0.000	0.727
+Stephanus of Alexandria	tlg9019	In Aristotelis Librum De Interpretatione Commentarium	tlg001	commentary	26508	0	0	0	0	0	0	0	0	29	133	29	0.000	0.000	1.094	5.017	1.094	162.000	0.000	0.000	0.000	0.000	0.000
+Tatianus	tlg1766	Oratio ad Graecos	tlg001	polemic-dogmatic	10227	2	10	5.000	0	0	0	0	2	3	7	8	0.196	0.001	0.293	0.684	0.782	5.000	0.000	0.000	0.000	0.000	1.000
+Theodoretus	tlg4089	Historia Ecclesiastica	tlg003	history-hagiography	68517	128	885	6.914	1	18	7	2	100	2	63	51	1.868	0.013	0.029	0.919	0.744	0.508	0.008	0.141	0.055	0.016	0.781
+Theodoretus	tlg4089	Historia Religiosa	tlg004	history-hagiography	44585	74	766	10.351	1	14	7	1	51	24	25	11	1.660	0.017	0.538	0.561	0.247	0.662	0.014	0.189	0.095	0.014	0.689
+Theophilus	tlg1725	Ad Autolycum	tlg001	polemic-dogmatic	21593	183	2518	13.760	6	26	22	3	126	1	23	20	8.475	0.117	0.046	1.065	0.926	0.131	0.033	0.142	0.120	0.016	0.689
