@@ -147,9 +147,12 @@ In Latin the genres separate, as they did not in the pooled Greek pilot:
 
 **Findings**
 1. **The Athanasius pattern recurs in Latin, most sharply in Hilary**, who knew the Greek
-   controversy at first hand. His *De Trinitate* names the senses 0.02 times per 1,000 words, the
-   lowest rate of any major work, and has the highest rate of reading verbs (*intellegere*,
-   *significat*, *id est*: 11.5). Dogmatic argument works on what words mean, not on levels of
+   controversy at first hand. His *De Trinitate* names the senses 0.02 times per 1,000 words, and has
+   more reading verbs (*intellegere*, *significat*, *id est*: 11.5) than his own exegesis (7.1–7.4).
+   (2026-11-16 check of works over 100K words: only Boethius on Aristotle, 0.000, the Eutychian
+   dossier under Leo's name, 0.009, and Augustine's *Opus imperfectum contra Iulianum*, 0.013, are
+   lower; the first write-up called Hilary's "the lowest of any major work", which was wrong. Two of
+   the three are controversy too.) Dogmatic argument works on what words mean, not on levels of
    meaning.
 2. **Polemic and dogmatic writing calls Scripture as a witness.** Ambrose's *De Spiritu Sancto*
    introduces 49% of its citations by authority or a named speaker, the highest rate of any major
@@ -214,7 +217,7 @@ differs more where the OCR loses words in the lead-in (Athanasius 29% against 22
   - **Sense terms:** 0.00 in the *Apologia contra Arianos*, *De decretis*, *Apologia ad
     Constantium* and *Historia Arianorum*; 0.14 in *De incarnatione*; 0.84 in *Contra gentes*,
     where he discusses pagan myth.
-  - **Reading verbs:** *De decretis* has **5.75 per 1,000**, the highest of any Greek work measured.
+  - **Reading verbs:** *De decretis* has **5.75 per 1,000**, the highest of any Greek work that is not exegesis (2026-11-16 check: only commentaries, catenae and scholia run higher, led by Maximus's scholia on Ps.-Dionysius at 9.5–11.2; the first write-up said "of any Greek work", which was wrong).
     It is the treatise that argues over the words of the Nicene creed (ὁμοούσιος, ἐκ τῆς οὐσίας).
     The dogmatic use of Scripture's words peaks exactly where the argument is about words.
   - **Authority share:** the *Apologia ad Constantium* introduces 44% of its few citations as
