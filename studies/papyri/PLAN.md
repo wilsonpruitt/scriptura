@@ -123,3 +123,23 @@ matched against the Septuagint and Greek New Testament, word 5-grams, with verse
 No tokens. Parsing 83K XML files and one Greek Bible index; minutes.
 
 *Frozen 2026-11-16, before any run.*
+
+## v3 rule for B-match (Wilson's ruling 2026-11-16, decided after v1 was read; frozen before v3 runs)
+
+v1 and v2 found mostly shared formulaic language (STUDY section 1). Dates do not separate it: the
+documents mostly postdate the books they match. What separates use from shared language is who
+wrote the document and how far the match runs. Every v1 match is kept and tagged; none is dropped.
+
+- **use** if the item has a Christian or Jewish mark, or the span is 8 or more words long;
+- otherwise **shared language** (tagged, kept in the tables, not counted as use).
+
+**Christian or Jewish marks** (only marks that cannot be pagan):
+- in the edition: a `<g>` of type `stauros`, `rho-cross` or `chirho`;
+- in the text, before vowel normalisation (accents off): a word beginning χριστ (Christ; the merged
+  spelling would also catch χρηστός, so the unmerged text is used), θεοτοκ, τριαδ, μοναχ, μοναστηρ;
+- HGV title or keywords: christlich, Kirche, Bischof, Kloster, Diakon, Mönch, Apa, jüdisch, Jude,
+  Synagoge (not Priester, Presbyter or Episkopos, which are also pagan offices);
+- DCLP: religion term christian or jewish.
+
+Not used: supralines (they also mark numerals); the name Jesus (a common Jewish name);
+ἐκκλησία (also a civic assembly).

@@ -295,6 +295,20 @@ def edition_of(root):
     return None
 
 
+# ------------------------------------------------------------------ v3 marks (PLAN: v3 rule)
+MARK_G = {'stauros', 'rho-cross', 'chirho'}
+MARK_WORD = re.compile(r'(?<![α-ω])(χριστ|θεοτοκ|τριαδ|μοναχ|μοναστηρ)')
+MARK_META = re.compile(r'christlich|kirche|bischof|kloster|diakon|mönch|\bapa\b|jüdisch|\bjude|synagoge', re.I)
+
+
+def text_marked(ed):
+    if any(g.get('type') in MARK_G for g in ed.iter(TEI + 'g')):
+        return True
+    out = []
+    flatten_inner(ed, True, out)
+    return MARK_WORD.search(C._n(''.join(out))) is not None
+
+
 # ------------------------------------------------------------------ matching
 def spans(w, g2v):
     hits = [g2v.get(tuple(w[i:i + N])) for i in range(len(w) - N + 1)]
@@ -348,7 +362,7 @@ def label(k):
     return V.label(k)
 
 
-def run_b(g2v, suffix, rule, toks, cstr, tag):
+def run_b(g2v, suffix, rule, toks, cstr, tag, v3=False):
     matches, denom = [], collections.Counter()
     random.seed(20261116)
     for rec, w, we in toks:
@@ -360,7 +374,10 @@ def run_b(g2v, suffix, rule, toks, cstr, tag):
         found = set()
         for i, j, vs in spans(w, g2v):
             found |= vs
-            matches.append((rec, 'strict', sorted(vs), ' '.join(w[i:j]), ' '.join(w[max(0, i - 8):i]), ' '.join(w[j:j + 8])))
+            st = 'strict'
+            if v3:
+                st = 'strict' if (rec['marked'] or j - i >= 8) else 'shared-language'
+            matches.append((rec, st, sorted(vs), ' '.join(w[i:j]), ' '.join(w[max(0, i - 8):i]), ' '.join(w[j:j + 8])))
         for i, j, vs in spans(we, g2v):
             if not vs & found:
                 matches.append((rec, 'edited-only', sorted(vs), ' '.join(we[i:j]), ' '.join(we[max(0, i - 8):i]), ' '.join(we[j:j + 8])))
@@ -394,6 +411,8 @@ def run_b(g2v, suffix, rule, toks, cstr, tag):
         o.write('id\ttype\tverses\tbefore\tmatched\tafter\n')
         for rec, st, vs, mt, bf, af in random.sample(strict, min(100, len(strict))):
             o.write(f"{rec['id']}\t{rec['type']}\t{' '.join(label(k) for k in vs)}\t{bf}\t{mt}\t{af}\n")
+    if v3:
+        print(f'  v3 tagged shared-language: {sum(m[1] == "shared-language" for m in matches)} spans')
     print(f'B-match {rule}: {len(toks)} transcribed uses; {len(strict)} strict spans in {len(seen)} items; '
           f'{sum(m[1] == "edited-only" for m in matches)} spans only with restorations')
     print('  most-used verses:', ', '.join(f'{label(k)} ({len(s)})' for k, s in sorted(ui.items(), key=lambda x: -len(x[1]))[:20]))
@@ -443,6 +462,7 @@ def main():
         rec = dict(id='dclp:' + tid, title=title, nb=nb, na=na, lang=lang, verses=vers, chaps=chs, books=bks, overview=ov)
         if is_use:
             rec['type'] = first_type(allterms, DCLP_TYPES)
+            rec['marked'] = re.search(r'christian|jewish', rel) is not None
             if vers or chs or bks: Bmeta.append(rec)
             ed = edition_of(root)
             if ed is not None: items.append((rec, ed))
@@ -475,6 +495,7 @@ def main():
         rec = dict(id='ddb:' + ((t.text or '').strip() if t is not None else os.path.basename(f)), title=meta[0],
                    nb=meta[2], na=meta[3], lang='grc', type=first_type(meta[0], HGV_TYPES) if first_type(meta[0], HGV_TYPES) != 'other'
                    else first_type(meta[1], HGV_TYPES))
+        rec['marked'] = MARK_META.search(meta[0] + ' ' + meta[1]) is not None
         items.append((rec, ed)); nd += 1
     print(f'DDbDP: {nd} documents with an edition', flush=True)
 
@@ -537,14 +558,18 @@ def main():
     print(f'B-meta: {len(Bmeta)} items;', ', '.join(f'{label(k)} ({n})' for (l, k), n in mtot.most_common(12)))
     # ---- B-match, two rules: v1 as frozen; v2 (2026-11-16, after v1 was seen: see STUDY.md) adds to the stop
     # list the 100 commonest normalised word forms of the documentary corpus, computed, as for the rabbinic STOP
+    for rec, ed in items:
+        rec['marked'] = rec.get('marked') or text_marked(ed)
+    print(f"marked Christian/Jewish: {sum(r['marked'] for r, _ in items)} of {len(items)}", flush=True)
     toks = [(rec, tokens(ed, False), tokens(ed, True)) for rec, ed in items]
     freq = collections.Counter(x for rec, w, _ in toks if rec['id'].startswith('ddb:') for x in w if x != BRK)
     doc_stop = {x for x, _ in freq.most_common(100)}
     with open(os.path.join(OUT, 'documentary-stop-v2.tsv'), 'w', encoding='utf-8') as o:
         o.write('form\tcount\n')
         for x, n in freq.most_common(100): o.write(f'{x}\t{n}\n')
-    for g, suffix, rule in ((g2v, '', 'v1 (frozen)'), (V.index(seqs, STOP | doc_stop), '-v2', 'v2 (documentary stop list)')):
-        run_b(g, suffix, rule, toks, cstr, tag)
+    for g, suffix, rule in ((g2v, '', 'v1 (frozen)'), (V.index(seqs, STOP | doc_stop), '-v2', 'v2 (documentary stop list)'),
+                            (g2v, '-v3', 'v3 (marked document or 8+ words)')):
+        run_b(g, suffix, rule, toks, cstr, tag, v3=suffix == '-v3')
 
 
 if __name__ == '__main__':

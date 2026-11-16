@@ -120,9 +120,61 @@ Nothing is concluded from B-match until one of these is chosen.
 amulet/prayer 34 of 253 items (13%); letters 52 of 7,957 (0.7%); legal 93 of 24,785 (0.4%); lists 2
 of 7,534. The amulet figure is real use. The legal and letter figures are mostly the shared formulas.
 
+## 2. B-match v3: use versus shared language (Wilson's ruling, 2026-11-16)
+
+**The question that decided it** (Wilson): do the stock phrases predate the Scripture they match?
+**Mostly not, in this corpus.** The 54 documents matching 1 Macc 11:36 run from AD 1 to 439; only 2
+are before AD 50, a century and more after 1 Maccabees was written. Only Jer 36:2 (Ptolemaic
+documents of 156–143 BC) and Wis 17:7 (19 BC–AD 57) sit at or before their books. A date rule would
+miss the largest case. What separates use from shared language is **who wrote the document** (a
+pagan lease cannot be quoting 1 Maccabees) and **how far the match runs** (stock phrases stop at
+five or six words; quotations run on: the Matt 28:19 invocation 8–17 words, a Psalm 91 amulet 16).
+
+**Rule (frozen in PLAN.md before the run):** a match is *use* if the document carries a Christian or
+Jewish mark (cross, rho-cross or chi-rho; a word in χριστ-, θεοτοκ-, τριαδ-, μοναχ-, μοναστηρ- in the
+unmerged text; Christian or Jewish HGV or DCLP keywords) or runs 8 words or more. Otherwise it is
+tagged *shared language* and kept in `used-matches-v3.tsv`, not dropped.
+
+**Result.** 12,948 of 72,446 transcribed items carry a mark. Of v1's 305 spans, 119 are tagged
+shared language; **186 spans in 97 items count as use.**
+
+| verse | items (v3) | v1 | |
+|---|---:|---:|---|
+| Matt 28:19 | 26 | 26 | trinitarian invocation heading Byzantine documents, 4th–8th c. (*formula*) |
+| Rev 19:15 | 6 | 6 | "God the Almighty": invocation shared with Revelation (see below) |
+| Ps 91:1 and 91:2–14 | 4, 1–2 each | 4 | amulets |
+| Job 21:17 | 4 | 4 | "not only… but also": a connective (see below) |
+| Eph 1:21 | 3 | 3 | "every rule and authority" in Byzantine contracts (see below) |
+| Mark 3:29 | 3 | 3 | |
+| Ps 110:1 | 2 | 2 | school exercises |
+| John 1:1 | 2 | 2 | |
+| 1 Macc 11:36 | 2 | 49 | chancery phrase, now only in two marked documents |
+| Jer 36:2, Wis 17:7, Gen 37:10, Josh 2:18 | 0 | 3–4 | gone: pagan documents, short matches |
+
+**By type** (items using Scripture / items): amulet and prayer 29 / 253 (11.5%); liturgy and hymn
+4 / 470; Christian literature 3 / 58; letters 20 / 7,957 (0.25%); legal 30 / 24,785 (0.12%); school
+2 / 645; lists 1 / 7,534.
+
+**What v3 tags that a reader might call use.** The five amulet-and-prayer spans tagged shared
+language are pagan magical spells using formulas the Bible shares: "I adjure you by God" (Matt
+26:63), "I am the God" (Gen 31:13), "the anger and the wrath" (Deut 9:19, in a spell to restrain
+anger), and "into the holy of holies" (1 Kgs 8:6) on a magical gem. Only the last is arguably
+Jewish-derived language.
+
+**What v3 still counts that is not quotation.** Stock phrases inside Christian documents pass the
+mark test: Job 21:17 (a connective), Eph 1:21 (a legal clause), Rev 19:15 (an invocation), 1 Macc
+11:36 and 4:52 (dating and chancery phrases), Josh 2:13 (family greetings). **About 20 of the 186
+spans.** They are named here and left as measured; the 97 items are few enough to read.
+
+**What the count shows, with that caveat.** Outside the biblical manuscripts themselves, the
+documents almost never quote Scripture. Where they do, it is in three places: the trinitarian
+formula that opens Byzantine contracts, the Psalm 91 and Lord's Prayer texts of amulets, and a
+handful of school exercises and letters. One amulet or prayer in nine uses Scripture; one letter in
+four hundred; one contract in eight hundred.
+
 ## Next
 
-1. Wilson: choose (a), (b) or (c) for B-match.
+1. ~~Choose a rule for B-match~~: v3 adopted (section 2). Optional: read the 97 items.
 2. Fill the verse contents of the major codices (P45, P46, P47, P66, P75, the Bodmer and Chester
    Beatty papyri) from their editions or the INTF *Liste*, if open data exists, before quoting any
    verse-level coverage.
