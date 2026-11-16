@@ -43,7 +43,9 @@ def segments(vol, work):
         return max(canon, key=lambda c: difflib.SequenceMatcher(None, k, c).ratio())
     cache = {k: norm(k) for k in set(rows.values())}
     cfreq = collections.Counter(cache[k] for k in rows.values() if k)
-    pages = sorted(int(os.path.basename(p)[2:6]) for p in glob.glob(os.path.join(K, work, 'text', 'p-*.txt')))
+    rep = C.repeats(work)                       # re-shot scan pages are dropped before segmentation
+    pages = sorted(int(os.path.basename(p)[2:6]) for p in glob.glob(os.path.join(K, work, 'text', 'p-*.txt'))
+                   if os.path.basename(p)[:-4] not in rep)
     label = {}
     for p in pages:
         a, b = cache.get(rows.get(p, ''), ''), cache.get(rows.get(p + 1 if p % 2 == 0 else p - 1, ''), '')

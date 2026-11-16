@@ -174,7 +174,7 @@ in*). Rates are close to, and slightly above, true quotation.
 - **The title rule misfiles some works** (Rupert above; Gregory's *Dialogi* as "dialog" → polemic).
   The full title → genre list is in `usus-latin-works.tsv` for checking.
 
-## 3. Greek PG volumes read by Kraken: PG 1–25 (2026-11-15, no tokens)
+## 3. Greek PG volumes read by Kraken: PG 1–30 (2026-11-15, PG 26–30 added 2026-11-16, no tokens)
 
 **Method.** `scripts/usus_pg.py`.
 - **Works are found mechanically from the running heads.** On each page, the less frequent of the two
@@ -183,7 +183,7 @@ in*). Rates are close to, and slightly above, true quotation.
   run.
 - **Text:** Kraken, through the census_gr lexicon filter.
 - **Measures and lists:** as section 1.
-- **Size:** 296 work segments, 4.08M Greek words, 38,291 citations.
+- **Size:** PG 1–25: 296 work segments, 4.08M Greek words, 38,291 citations. PG 1–30, repeated scan pages dropped: 385, 5.05M, 51,198.
 - **Tables:** `census/usus-pg-{works,genre}.tsv`.
 
 **Validation: Kraken OCR of Migne against clean critical text.** Where a work is in both, the
@@ -198,10 +198,10 @@ measures agree closely.
 | Eusebius, *Dem. ev.* | First1K | 18.1 | 0.64 | 2.58 | 19% |
 | | PG 22 | 18.6 | 0.69 | 2.64 | 18% |
 | Athanasius, *De incarn.* | First1K | 5.0 | 0.15 | 2.38 | 29% |
-| | PG 25 | 5.0 | 0.14 | 2.35 | 21% |
+| | PG 25 | 4.9 | 0.15 | 2.39 | 22% |
 
 The rates of citation, sense terms and reading verbs agree almost exactly. The authority share
-differs more where the OCR loses words in the lead-in (Athanasius 29% against 21%).
+differs more where the OCR loses words in the lead-in (Athanasius 29% against 22%).
 
 **New in the PG (not in the clean corpora)**
 - **Ps.-Dionysius (PG 3)** talks about symbols and barely cites. The *Celestial* and *Ecclesiastical
@@ -214,10 +214,10 @@ differs more where the OCR loses words in the lead-in (Athanasius 29% against 21
   - **Sense terms:** 0.00 in the *Apologia contra Arianos*, *De decretis*, *Apologia ad
     Constantium* and *Historia Arianorum*; 0.14 in *De incarnatione*; 0.84 in *Contra gentes*,
     where he discusses pagan myth.
-  - **Reading verbs:** *De decretis* has **5.67 per 1,000**, the highest of any Greek work measured.
+  - **Reading verbs:** *De decretis* has **5.75 per 1,000**, the highest of any Greek work measured.
     It is the treatise that argues over the words of the Nicene creed (ὁμοούσιος, ἐκ τῆς οὐσίας).
     The dogmatic use of Scripture's words peaks exactly where the argument is about words.
-  - **Authority share:** the *Apologia ad Constantium* introduces 47% of its few citations as
+  - **Authority share:** the *Apologia ad Constantium* introduces 44% of its few citations as
     authority.
 - **Eusebius:** *Commentaria in Psalmos* (PG 23, 293K words) cites 19.4 times per 1,000 with sense
   terms at 0.42. Against the *Demonstratio* (0.69), the commentary does not name the senses more than
@@ -226,6 +226,62 @@ differs more where the OCR loses words in the lead-in (Athanasius 29% against 21
   It is a polemic *about* reading, the τροπολογία charge of sensus section 12.
 - **Origen in the PG:** the *Selecta in Threnos* (1.77) and the Matthew commentary (1.14) are the
   densest sense-naming of his works in this run.
+
+### PG 26–30 added (2026-11-16, no tokens)
+
+Rerun of `usus_pg.py` over everything Kraken has read: **385 work segments, 5.05M Greek words,
+51,198 citations** (repeated scan pages dropped). Pooled authority share: commentary 15%, polemic-dogmatic 22% (was 16% and 18%
+over PG 1–25). Repeated scan pages are now dropped (see below). The volumes are Athanasius (PG 26–27), the Athanasian spuria (PG 28) and Basil
+(PG 29–30, with the doubtful works).
+
+**One author, two genres: the clearest case yet.** Athanasius wrote both a polemic and a commentary
+on the Psalms, and the run reads both from the same Kraken model.
+
+| Athanasius | genre | cites/1k | C1/1k | C2/1k | authority |
+|---|---|---:|---:|---:|---:|
+| *Orationes contra Arianos* (PG 26) | polemic | 9.4 | 0.07 | 2.84 | 27% |
+| *Contra Apollinarium* I (PG 26) | polemic | 7.6 | 0.09 | 1.68 | 39% |
+| *Ep. ad Serapionem* (PG 26) | letter | 17.6 | 0.24 | 2.19 | 44% |
+| *Expositiones in Psalmos* (PG 27) | commentary | 22.4 | 0.20 | 4.32 | 11% |
+
+- The same writer introduces Scripture as authority less than half as often when he comments on
+  it as when he argues from it. The genre effect of sections 1–2 is not an effect of who writes
+  commentary.
+- His sense-term rate stays low in both (0.07, 0.20). He does not become an allegorist when he
+  comments; what changes is how the verse is brought in, not whether a sense is named.
+
+**Basil (PG 29–30)**
+- *Adversus Eunomium* (polemic): authority 30%, sense terms 0.30. His *Homilies on the Psalms*:
+  authority 10–12%. The same split as Athanasius.
+- **Eunomius's own *Apologeticus*** (printed in PG 30): authority **47%**, sense terms **0.00**.
+  The heretic argues exactly as the orthodox polemicists do.
+- The *Commentary on Isaiah* (PG 30, doubtful, often given to Basil): authority 14%, sense terms
+  0.61, the highest of the Basil volumes.
+
+**PG 28 (spuria under Athanasius's name).** The anti-Arian dialogues (*De sancta Trinitate*,
+*Contra Macedonianos*, *Disputatio contra Arium*) run at 34–40% authority and 0.00–0.16 sense
+terms, the Athanasian pattern. Whoever wrote them, it is the pattern of the genre.
+
+**Sense terms in PG 26–30 (census_gr, `sensus/census/gr-terms.tsv`).** No formula window. τροπολογ-
+appears only in Basil (PG 29: 5, PG 30: 3); none in the 830K words of Athanasius and the spuria.
+ἀλληγορ- 2–4 per volume. PG 26 has the most σωματικῶς of these volumes, a letter-family term used
+there mostly of the Incarnation ("he came down bodily"; Col 2:9 "dwelt bodily"), once of reading
+John 4:24 "not bodily but spiritually". The census counts it as the frozen list says; this note marks
+that most uses are doctrinal, not a sense of Scripture.
+
+**Repeated scan pages (found 2026-11-16, fixed).** The Google scans re-shoot blocks of pages: in
+PG 26, 261 of 1,015 pages carry a Migne column already scanned. Both `census_gr.py` and `usus_pg.py`
+counted them twice. `census_gr.repeats()` now drops a page when 60% or more of its word 5-grams
+occur on one earlier page of the same volume; the running-head columns confirm the repeats. Over
+everything read, 489 pages (3.3% of Greek words) went: PG 26 26%, PG 28 8%, PG 25 7%, PG 5 7%,
+PG 16-3 6%, the rest under 5%. No formula window changed (still 9); no pooled genre rate moved by
+more than a point; the PG 25 figures above are the corrected ones. The one finding that changed:
+the *Letters to Serapion* had looked sense-heavy (0.72) only because a block of them was counted
+twice; corrected, 0.24.
+
+**Attributions (both kept, per house rule).** *De titulis psalmorum* (PG 27, 102K words, reading
+verbs 7.3/1k) is printed as Athanasius and often given to Hesychius of Jerusalem. The Isaiah
+commentary in PG 30 is printed as Basil's and disputed.
 
 **Limits**
 - **Title-rule misfilings.** "Oratio de incarnatione Verbi" goes to homily (the "oratio in" rule),

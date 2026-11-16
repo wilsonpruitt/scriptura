@@ -516,6 +516,8 @@ Per 100K words:
   τροπολογ- 17.1, ἀλληγορ- 5.1, θεωρ- 41.1, ἱστορ- 31.8, πνευματικ- 54.9, μυστικ- 10.2. PG 14
   (156.7K, mainly John): ἀναγωγ- 10.2, τροπολογ- 1.9, ἀλληγορ- 8.9, θεωρ- 88.1, ἱστορ- 34.5,
   πνευματικ- 74.7. Tropology is a Matthew word; in John Origen says θεωρία and πνευματικός.
+  (2026-11-16: with repeated scan pages dropped, PG 13 is 211.4K words; ἀναγωγ- 25 = 11.8,
+  τροπολογ- 36 = 17.0. PG 14 loses no page. See usus STUDY section 3 on the repeated pages.)
 - **The Matthew parallel: the decisive test** (`scripts/matthew_parallel.py`). PG 13 pp. 521–830
   (293 pages, tomes 10–17) print three layers on one page: Origen's Greek, the humanist Latin facing
   it, and below both, under "VETUS INTERPRETATIO", the ancient Latin of the same passage. Greek
@@ -599,7 +601,7 @@ gives the work title and, after a fitted map, the Migne column (OCR evidence, ci
 *Paedagogus*.**
 - **Rate.** PG 8 has 42 ἀλληγορ- in 171K words (24.5; 41 once a duplicated page is removed),
   against Origen's 5.1 (Matthew), 9.0 (John) and 18.6 (*Contra Celsum* proper, pp. 301–850, 172K
-  words). And **Clement has no τροπολογ- at all**; Origen has 33–37 in PG 11 and PG 13.
+  words). And **Clement has no τροπολογ- at all**; Origen has 33–36 in PG 11 and PG 13 (repeated scan pages dropped).
 - **Form.** Clement's are almost all verbs, and 4 of 42 are nouns (ἀλληγορία/-αν). Origen's
   *Contra Celsum* has 17 nouns of 32. In Clement the subject of the verb, or the thing allegorized,
   is Scripture, the Word or a biblical author: "the Word allegorizes us as lambs" (p. 142); "Paul,

@@ -132,11 +132,36 @@ def locate(work, page):
     return col, ' / '.join(x for x in (title(n), title(n + 1 if n % 2 == 0 else n - 1)) if x)
 
 
+_REP = {}
+
+
+def repeats(work):
+    """Scan pages that repeat an earlier page of the same work (Google re-shot blocks: PG 26 has 261 pages whose
+    Migne column was already scanned). A page repeats if >= 60% of its distinct word 5-grams (normalised Greek)
+    occur on ONE earlier kept page; pages with < 50 grams are never called repeats. Returns basenames ('p-0421')."""
+    if work not in _REP:
+        idx, rep = collections.defaultdict(set), set()
+        for p in sorted(glob.glob(os.path.join(K, work, 'text', 'p-*.txt'))):
+            w = norm(open(p, encoding='utf-8', errors='replace').read()).split()
+            g = {tuple(w[j:j + 5]) for j in range(len(w) - 4)}
+            if len(g) >= 50:
+                c = collections.Counter(k for x in g for k in idx[x])
+                if c and c.most_common(1)[0][1] / len(g) >= 0.6:
+                    rep.add(os.path.basename(p)[:-4]); continue
+            for x in g: idx[x].add(p)
+        _REP[work] = rep
+    return _REP[work]
+
+
 def scan(work):
-    """One work: (words, term counts, formulas). Page-level offsets so a formula carries its page."""
+    """One work: (words, term counts, formulas). Page-level offsets so a formula carries its page.
+    Repeated scan pages (repeats()) are skipped."""
     text, pstart = [], []
     off = 0
+    rep = repeats(work)
     for p in sorted(glob.glob(os.path.join(K, work, 'text', 'p-*.txt'))):
+        if os.path.basename(p)[:-4] in rep:
+            continue
         t = norm(open(p, encoding='utf-8', errors='replace').read()) + ' '
         pstart.append((off, os.path.basename(p)[:-4])); text.append(t); off += len(t)
     text = ''.join(text)

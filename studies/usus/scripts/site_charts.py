@@ -7,7 +7,7 @@ Rewrites the blocks between <!-- chart:NAME --> and <!-- /chart:NAME --> in site
   authority  - share of citations introduced as authority (B1+B2), commentary against polemic,
                Greek (clean), Greek (PG, Kraken), Latin (PL), Syriac   [usus census *-genre.tsv]
   rabbinic   - the same share across the rabbinic genres                [usus-rabbinic-genre.tsv]
-  loans      - the Greek names of the senses, per 100K words, in Greek (PG 1-25 as read), Latin (works
+  loans      - the Greek names of the senses, per 100K words, in Greek (the PG volumes as read), Latin (works
                dated to 600), Syriac and Coptic                         [sensus census]
 Palette (validated with the dataviz validator on parchment #F7F3EC, all checks pass):
   commentary #2A6CA3, polemic #B5792A.
@@ -19,6 +19,15 @@ S = os.path.join(ROOT, 'studies', 'sensus', 'census')
 SITE = os.path.join(ROOT, 'site', 'index.html')
 BLUE, OCHRE, INK, MUTED, GRID, SURF = '#2A6CA3', '#B5792A', '#1A2128', '#54595E', '#E7E2D7', '#F7F3EC'
 FONT = 'font-family="Inter, system-ui, sans-serif"'
+
+
+def _pg_last():
+    """highest PG volume in the usus PG table, so chart labels follow the Kraken run."""
+    with open(os.path.join(U, 'usus-pg-works.tsv'), encoding='utf-8') as f:
+        return max(int(r['vol'][:3]) for r in csv.DictReader(f, delimiter='\t'))
+
+
+PG = f'PG 1–{_pg_last()}'
 
 
 def tsv(path):
@@ -42,7 +51,7 @@ def esc(s):
 # ---------------------------------------------------------------- authority: commentary vs polemic
 def authority():
     rows = [('Greek', 'Perseus, First1KGreek', 'usus-genre.tsv'),
-            ('Greek, Migne', 'PG 1–25, read by Kraken', 'usus-pg-genre.tsv'),
+            ('Greek, Migne', f'{PG}, read by Kraken', 'usus-pg-genre.tsv'),
             ('Latin', 'Patrologia Latina', 'usus-latin-genre.tsv'),
             ('Syriac', 'Digital Syriac Corpus', 'usus-syriac-genre.tsv')]
     data = [(a, b, genre_share(f, 'commentary'), genre_share(f, 'polemic-dogmatic')) for a, b, f in rows]
@@ -140,7 +149,7 @@ def loans():
         ('typos', 'type', gn['τυποσ'] + gn['τυπικωσ/τυπικοσ'], sum(ln.get(t, 0) for t in ('typus', 'typice', 'typicus')),
          sy('ܛܘܦܣܐ type (loan) [A core]'), co('ⲧⲩⲡⲟⲥ type [A core]')),
     ]
-    langs = [('Greek', 'PG 1–25', gw), ('Latin', 'works to 600', lw), ('Syriac', 'to the 13th c.', syw), ('Coptic', 'Sahidic, open texts', cow)]
+    langs = [('Greek', PG, gw), ('Latin', 'works to 600', lw), ('Syriac', 'to the 13th c.', syw), ('Coptic', 'Sahidic, open texts', cow)]
     cells = [[(g, gw), (l, lw), s, c] for _, _, g, l, s, c in terms]
     rate = lambda n, w: n / w * 1e5
     mx = max(rate(*c) for row in cells for c in row)
