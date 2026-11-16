@@ -1,31 +1,19 @@
 fragment	count
-Petrus	76
+Petrus	49
 Kings	10
 Thessal.	8
-Timotheus	8
 Corinthians	7
+Timotheus	7
+Maccabaei	7
 Peter	6
-Maccabaei	6
 Petri	5
-Mark 20	4
-Mark 21	4
-Mark 22	4
-Matt 33	3
-2Cor 15	3
-Mark 28	3
 Matt 35	3
 Matt 34	3
 Mark 40	3
 Samuel	3
 2Cor 21	3
-Matt 37	3
-Mark 18	3
-Mark 19	3
-John 29	3
-John 30	3
-John 31	3
-John 24	3
-Matt 32	3
+Mark 20	3
+Mark 21	3
 Chronicles	3
 kings	2
 Wis 15	2
@@ -38,11 +26,11 @@ Eccl 7	2
 Eccl 8	2
 Prov 30	2
 Luke 32	2
-John 22	2
 Petr.	2
 Matt 0	2
 Cor.	2
 2Cor 14	2
+2Cor 15	2
 2Cor 16	2
 2Cor 17	2
 2Cor 18	2
@@ -60,34 +48,29 @@ Cor.	2
 Thess.	2
 03 Maccabaei	2
 Rom 17	2
+Matt 33	2
 Matt 36	2
-Matt 38	2
-Mark 17	2
-John 32	2
-John 33	2
-John 34	2
-John 35	2
-John 28	2
+Matt 37	2
+Mark 18	2
+Mark 19	2
+Mark 22	2
+John 29	2
+John 30	2
+John 31	2
 Mark 37	2
 Mark 38	2
 Mark 39	2
 Mark 41	2
-Matt 30	2
-Mark 42	2
 Eccl 2	2
 Eccl 3	2
 Eccl 4	2
 Prov 31.26-31	1
-Prov 28,3-11.11	1
 Prov 31,10-12	1
-2Cor 10,1-8.8	1
 Eccl 6.12	1
 Eccl 7.1-2	1
 1Pet 9.11-17	1
 Jas 14	1
 Jas 15	1
-1Pet 23	1
-Jas 20.25-2,6	1
 1Sam 22.39-44	1
 Eccl 7.19-22.26	1
 Eccl 28	1
@@ -227,10 +210,6 @@ Dan 20	1
 Kor	1
 Phlm 6.15-16	1
 Ps 05.10-6	1
-Lam 6	1
-Lam 7	1
-Lam 8	1
-Lam 23	1
 Matt 38.6a	1
 Ps 0118.19	1
 Ps 022.17-25	1
@@ -264,6 +243,7 @@ Col 1112	1
 Isa 69.11-16	1
 Isa 76	1
 04 Maccabaei	1
+John 22	1
 2Sam 25.27-30	1
 Eccl 1.14-17	1
 John 0	1
@@ -335,13 +315,16 @@ Rom 31	1
 Rom 32	1
 Mark 13,21-14	1
 Rom 15.21-01	1
+Matt 38	1
 Matt 39	1
 Matt 40	1
 Matt 41	1
 Matt 50	1
 Matt 51	1
+Mark 17	1
 Mark 23	1
 Mark 24	1
+Mark 28	1
 Mark 29	1
 Mark 30	1
 Jer 32.25	1
@@ -440,8 +423,12 @@ Luke 76	1
 Luke 77	1
 Luke 78	1
 Luke 79	1
-Jas 21	1
+John 32	1
+John 33	1
+John 34	1
+John 35	1
 John 25.26	1
+John 24	1
 1John 17,1-4	1
 Jas 6	1
 Jas 7	1
@@ -451,14 +438,7 @@ Jas 10	1
 Jas 11	1
 Jas 12	1
 Jas 13	1
-John 23	1
-John 25	1
-John 26	1
-John 27	1
-John 49	1
-2Cor 7,3-4.9	1
-1John 6	1
-Luke 39	1
+John 28	1
 Acts 40	1
 Luke 25	1
 Luke 26	1
@@ -473,30 +453,11 @@ Phil 8	1
 Mark 6,567	1
 Mark 17.19-23.28	1
 Mark 29.34-35	1
-Mark 8,3-4.8	1
-Mark 41.43-10,1	1
-Mark 45	1
 Luke 4,34 - 23	1
-Matt 46	1
-Matt 15,13-14.17	1
-Matt 48	1
 Luke 61.63-64	1
 Titus 3,16-4,3	1
-Titus 8	1
-Titus 9	1
-Titus 10	1
-Titus 11	1
-Heb 25	1
-1Cor 25	1
-1Cor 12,2-3.6	1
-Heb 6,2-4.6	1
-Rom 25.27-30	1
 2Cor 5.1-2,8	1
-1Cor 9,5-7.10	1
 1Cor 24	1
-2Pet 16	1
-Luke 50	1
-Luke 51	1
 Luke 54	1
 Gen 14.5-8,12	1
 1Sam 8. 58-64	1
@@ -525,7 +486,6 @@ Col 128	1
 Jas 45	1
 Jas 46	1
 Rom 35	1
-1Cor 19	1
 Job 023.47-49	1
 Job 033.47-49	1
 Job 035.21-26	1
@@ -535,8 +495,7 @@ Luke 53	1
 Mark 16.19-16,8	1
 Jer 51.44	1
 Job 02.82	1
-Luke 48.56-63	1
-John 27. 38-48	1
+John 48	1
 Col 13	1
 Col 14	1
 Col 15	1
@@ -547,10 +506,8 @@ Matt 53	1
 Mark 34	1
 Mark 35	1
 Mark 36	1
+Mark 42	1
 2Sam 9.16-23	1
-2Macc 18. 21-23. 28	1
-2Macc 35	1
-2Macc 16	1
 Titus 37	1
 Job 26.41-42	1
 Gen 235	1
@@ -560,10 +517,12 @@ Gen 244	1
 Gen 245	1
 Job 57.68	1
 Job 61.72 - 016.1	1
+Matt 30	1
 Matt 31	1
-Luke 22,2-3.15	1
-Matt 27,9-11.13	1
-Matt 28,15-18.20	1
+Matt 32	1
 Ps 016.17	1
 Ps 064.65	1
 Ps 079.80	1
+(list) John 21:11-14.22	1
+(list) John 24	1
+(list) Heb 20	1

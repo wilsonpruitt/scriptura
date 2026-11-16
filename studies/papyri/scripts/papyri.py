@@ -15,7 +15,9 @@ HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 STUDIES = os.path.dirname(HERE)
 sys.path.insert(0, os.path.join(STUDIES, 'usus', 'scripts'))
 sys.path.insert(0, os.path.join(STUDIES, 'sensus', 'scripts'))
-import verses_xlang as V                                    # noqa: E402
+import verses_xlang as V
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import fill_nt as F                                         # noqa: E402
 import census_gr as C                                       # noqa: E402
 import usus as U                                            # noqa: E402
 
@@ -163,11 +165,33 @@ def resolve(book, ordinal):
     return book
 
 
+COMMA_RUN = re.compile(r'\d{1,3},\d{1,3}[a-c]?(?:[-–.]\d{1,3}(?:,\d{1,3})?[a-c]?)*')
+
+
+def comma_dots(o):
+    """German comma notation (fix of 2026-11-16, STUDY §3): in 'Joh 6,8-12.17-22' the dot separates verse
+    ranges of the same chapter. Inside a run that begins 'c,v', a dot is a separator, except after a range
+    whose end is lower than its start ('Mt 8,25-9.2' = 8:25-9:2), where it is chapter.verse."""
+    def fix(m):
+        t, out, i = m.group(0), '', 0
+        for d in re.finditer(r'(\d+)[a-c]?[-–](\d+)\.(\d+)|\.', t):
+            if d.group(0) == '.':
+                out += t[i:d.start()] + ', '
+            elif int(d.group(2)) < int(d.group(1)):
+                out += t[i:d.start()] + d.group(0).replace('.', ',')
+            else:
+                out += t[i:d.start()] + d.group(0).replace('.', ', ')
+            i = d.end()
+        return out + t[i:]
+    return COMMA_RUN.sub(fix, o)
+
+
 def parse_overview(o, bible):
     """-> (verse keys, chapter keys, books, unparsed fragments). Rules: PLAN Layer A, detail of 2026-11-16."""
     o = re.sub(r'\b(\d{2,3})\s*\((\d{2,3})\)', lambda m: str(min(int(m.group(1)), int(m.group(2))))
                if abs(int(m.group(1)) - int(m.group(2))) == 1 else m.group(0), o)
     o = re.sub(r'\b(passim|partim|fragm\.?|\?)', ' ', o)
+    o = comma_dots(o)
     verses, chaps, books, unparsed = set(), set(), set(), []
     book, mode, chap, padded = None, 'chap', None, False
     pending_sep, depth, ode_open = None, 0, False
@@ -219,8 +243,10 @@ def parse_overview(o, bible):
             verses |= set(vs)
             if not vs: unparsed.append(f'{bb} {m.group("ref")}')
             mode, chap, padded = 'verse', a[0], False
-        elif mode == 'verse' and pending_sep == ',':          # 42.18, 19
-            vs = bible.span(bb, conv(chap), a[0], conv(chap), b[0])
+        elif mode == 'verse' and pending_sep == ',':          # 42.18, 19 (and 1,24, 25-2,2: into the next chapter)
+            vs = (bible.span(bb, conv(chap), a[0], conv(b[0]), b[1]) if b[1] is not None
+                  else bible.span(bb, conv(chap), a[0], conv(chap), b[0]))
+            if b[1] is not None: chap = b[0]
             verses |= set(vs)
         elif padded and pending_sep == ',':                   # Psalm 047, 12-13
             vs = bible.span(bb, conv(chap), a[0], conv(chap), b[0])
@@ -445,10 +471,17 @@ def main():
         title = (root.find(f'.//{TEI}title').text or '').strip() if root.find(f'.//{TEI}title') is not None else ''
         biblical = re.match(r'\s*(Old|New) Testament', ov) is not None
         religious = re.search(r'christian|jewish|gnostic|manich', rel) is not None
-        is_use = USE_RX.search(allterms) is not None
+        # fix of 2026-11-16 (STUDY §3): on a biblical record "letter" names the genre of the book (an epistle),
+        # not a use; such a record is a use only if another use keyword applies
+        is_use = USE_RX.search(re.sub(r'(?i)letters?', ' ', allterms) if biblical else allterms) is not None
         vers, chs, bks, un = (set(), set(), set(), [])
         if ov and (biblical or religious):
-            vers, chs, bks, un = parse_overview(ov, bible)
+            # fix of 2026-11-16 (STUDY §3): the header before the first ';' names authors ("Lucas" for Acts,
+            # "Johannes evang." for 1-3 John); it counts as books only if the rest names no book
+            head, _, rest = ov.partition(';')
+            vers, chs, bks, un = parse_overview(rest, bible) if rest.strip() else (set(), set(), set(), [])
+            if not bks:
+                vers, chs, bks, un = parse_overview(ov, bible)
             for u in un: unparsed[u] += 1
         lang = 'grc'
         lo = ov.lower()
@@ -461,12 +494,13 @@ def main():
                 lang = next((x for x in ('cop', 'la', 'lat', 'syc', 'arc', 'he') if x in langs), 'unknown')
         rec = dict(id='dclp:' + tid, title=title, nb=nb, na=na, lang=lang, verses=vers, chaps=chs, books=bks, overview=ov)
         if is_use:
-            rec['type'] = first_type(allterms, DCLP_TYPES)
+            rec['type'] = first_type(re.sub(r'(?i)letters?', ' ', allterms) if biblical else allterms, DCLP_TYPES)
             rec['marked'] = re.search(r'christian|jewish', rel) is not None
             if vers or chs or bks: Bmeta.append(rec)
             ed = edition_of(root)
             if ed is not None: items.append((rec, ed))
         elif biblical and (vers or chs or bks):
+            rec['ga'] = F.ga_of(open(f, encoding='utf-8').read())
             A.append(rec)
     print(f'DCLP: {len(A)} copies, {len(Bmeta)} catalogued uses, {len(items)} uses with an edition', flush=True)
 
@@ -530,21 +564,45 @@ def main():
     mtot, mearly = per_verse(Bmeta, 'used-catalogue-verses.tsv')
 
     # coverage per book and century (Greek copies, verse level)
-    cov = collections.defaultdict(set)
-    for r in A:
-        if r['lang'] != 'grc': continue
-        for c, _ in centuries(r['nb'], r['na']):
-            for k in r['verses']: cov[(k[0], c)].add(k)
-        for k in r['verses']: cov[(k[0], 'all')].add(k)
     nverses = collections.Counter(r for (r, c) in bible.verses for _ in bible.verses[(r, c)])
-    cs = sorted({c for (_, c) in cov if c != 'all'})
-    with open(os.path.join(OUT, 'copied-books-century.tsv'), 'w', encoding='utf-8') as o:
-        o.write('book\tverses_in_book\tattested_all\tshare_all\t' + '\t'.join(f'c{c}' for c in cs) + '\n')
-        for i, b in enumerate(V.ORDER):
-            n = nverses[i]
-            if not n: continue
-            a = len(cov[(i, 'all')])
-            o.write(f'{b}\t{n}\t{a}\t{a / n:.3f}\t' + '\t'.join(f'{len(cov[(i, c)]) / n:.3f}' for c in cs) + '\n')
+
+    def coverage(recs, name):
+        cov = collections.defaultdict(set)
+        for r in recs:
+            if r['lang'] != 'grc': continue
+            for c, _ in centuries(r['nb'], r['na']):
+                for k in r['verses']: cov[(k[0], c)].add(k)
+            for k in r['verses']: cov[(k[0], 'all')].add(k)
+        cs = sorted({c for (_, c) in cov if c != 'all'})
+        with open(os.path.join(OUT, name), 'w', encoding='utf-8') as o:
+            o.write('book\tverses_in_book\tattested_all\tshare_all\t' + '\t'.join(f'c{c}' for c in cs) + '\n')
+            for i, b in enumerate(V.ORDER):
+                n = nverses[i]
+                if not n: continue
+                a = len(cov[(i, 'all')])
+                o.write(f'{b}\t{n}\t{a}\t{a / n:.3f}\t' + '\t'.join(f'{len(cov[(i, c)]) / n:.3f}' for c in cs) + '\n')
+
+    coverage(A, 'copied-books-century.tsv')
+
+    # Layer A fill (PLAN, 2026-11-16): Greek NT copies take the contents of Wikipedia's lists, by GA number
+    contents = F.ga_contents(lambda x: bool(parse_overview(x, bible)[2]))
+    Af, nfill = [], 0
+    with open(os.path.join(OUT, 'filled-items.tsv'), 'w', encoding='utf-8') as o:
+        o.write('id\ttitle\tga\tcenturies\tcatalogue_verses\tfilled_verses\tlist_contents\tunparsed\n')
+        for r in A:
+            g = r.get('ga')
+            if r['lang'] == 'grc' and g and g in contents:
+                v, c, b, u = parse_overview(contents[g], bible)
+                for x in u: unparsed['(list) ' + x] += 1
+                f2 = dict(r, verses=r['verses'] | v, chaps=r['chaps'] | c, books=r['books'] | b)
+                o.write(f"{r['id']}\t{r['title']}\t{g}\t{cstr(r)}\t{len(r['verses'])}\t{len(f2['verses'])}\t{contents[g]}\t{' | '.join(u)}\n")
+                Af.append(f2); nfill += 1
+            else:
+                Af.append(r)
+    per_verse(Af, 'copied-verses-filled.tsv')
+    coverage(Af, 'copied-books-century-filled.tsv')
+    print(f'A fill: {len(contents)} list rows; {nfill} Greek copies matched by GA number '
+          f'({sum(1 for r in A if r.get("ga"))} carry one)', flush=True)
 
     with open(os.path.join(OUT, 'unparsed.tsv'), 'w', encoding='utf-8') as o:
         o.write('fragment\tcount\n')

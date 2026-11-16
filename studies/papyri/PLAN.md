@@ -143,3 +143,32 @@ wrote the document and how far the match runs. Every v1 match is kept and tagged
 
 Not used: supralines (they also mark numerals); the name Jesus (a common Jewish name);
 ἐκκλησία (also a civic assembly).
+
+## Layer A fill: New Testament contents from open lists (2026-11-16; frozen before the run)
+
+STUDY §1 found that LDAB catalogues major codices by book alone (P75 = "Lc Joh"), so verse coverage
+from the catalogue is a floor. The INTF *Liste* (NTVMR API) has the contents but states no licence,
+so it is not used. Wikipedia's *List of New Testament papyri* (revision 1366826565) and *List of New
+Testament uncials* (revision 1354573610), CC BY-SA 4.0, give a contents column for every Greek NT
+manuscript; saved in `~/patrologia/raw/papyri/wikipedia/`.
+
+- **Match** a DCLP Layer A record to a list row by its Gregory–Aland number, read from the record:
+  "Aland, Repertorium I. Neues Testament N" gives PN; otherwise a CSNTM link `GA_X` gives X (a
+  trailing "p" dropped). No match by title or date.
+- **Contents:** the list's contents cell, wiki markup removed (links to their text, `<br>` and
+  line breaks to ";", references and templates dropped), parsed by the same `parse_overview`.
+- **Filled verses = the catalogue's verses together with the list's.** Chapters and books likewise.
+  Only Greek New Testament copies (Layer A) are filled; B-meta and B-match are untouched.
+- **Both kept:** the catalogue-only tables stay as they are; the filled ones are written beside them
+  (`copied-verses-filled.tsv`, `copied-books-century-filled.tsv`, `filled-items.tsv`).
+- **Not filled:** the Old Testament. No open contents list for the Septuagint manuscripts was found;
+  OT verse coverage remains a floor.
+
+## Parser faults fixed after the first run (2026-11-16; post hoc, logged in STUDY §3)
+
+1. Comma notation: inside a run beginning `c,v`, a dot separates verses of the same chapter, except
+   after a range whose end is lower than its start (then chapter.verse).
+2. On a record whose overview is biblical, the keyword *letter* (the genre of an epistle) does not
+   make it a use.
+3. The overview header (before the first `;`) names authors; it counts as books only when the rest
+   names no book.
