@@ -157,8 +157,9 @@ def tally(works, g2v, bible_tokens, stop):
 
 
 # ---------------------------------------------------------------- Greek
-def greek():
-    import census_classical as CC, census_gr as C, usus as UG
+def greek_bible(tf=None):
+    """LXX + Greek NT as [(tokens, verse keys)], tokens normalised by census_gr._n (and tf, if given, per word)."""
+    import census_classical as CC, census_gr as C
     seqs = []
     for f in sorted(glob.glob(os.path.join(CC.ROOT, 'First1KGreek/data/tlg0527/*/*grc*.xml')) +
                     glob.glob(os.path.join(CC.ROOT, 'canonical-greekLit/data/tlg0031/*/*grc*.xml'))):
@@ -176,8 +177,15 @@ def greek():
             if b == 'Ps': c = lxx_psalm(c)
             if b == 'Ezra' and c > 10: bb, c = 'Neh', c - 10          # LXX Esdras B = Ezra 1-10 + Nehemiah 1-13
             ws = re.findall(r'[α-ω]+', C._n(t))
+            if tf: ws = [tf(x) for x in ws]
             toks += ws; vs += [key(bb, c, v)] * len(ws)
         seqs.append((toks, vs))
+    return seqs
+
+
+def greek():
+    import census_classical as CC, usus as UG
+    seqs = greek_bible()
     g2v = index(seqs, UG.STOP)
     works = []
     for (a, wk), (corpus, f) in sorted(CC.editions().items()):

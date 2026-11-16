@@ -120,8 +120,12 @@ In Latin the genres separate, as they did not in the pooled Greek pilot:
 
 ### Over nine centuries (genre × century, cells over 0.2M words)
 
-- **Authority share** is lowest in commentary in every century: commentary 14–25%, against 25–32%
-  in polemic and dogmatic work. This is the most stable result of the study.
+- **Authority share** is lower in commentary than in polemic in every century where both have over
+  0.2M words (4th, 5th, 9th, 11th, 12th): commentary 13–22%, polemic 25–32%. It also holds in the
+  6th, 7th and 13th, where polemic is thin (38–40%). The 8th has almost no polemic (1K words); in the
+  10th (27K words of polemic) it reverses, 15.7% against commentary 17.5%. (Corrected 2026-11-16:
+  the first write-up said "lowest in commentary in every century", which overstated it.) Still the
+  steadiest result of the study.
 - **Sense terms in commentary rise and settle:**
 
   | century | 4th | 5th | 6th | 7th | 8th | 9th | 10th | 11th | 12th | 13th |
@@ -151,12 +155,14 @@ In Latin the genres separate, as they did not in the pooled Greek pilot:
    more reading verbs (*intellegere*, *significat*, *id est*: 11.5) than his own exegesis (7.1–7.4).
    (2026-11-16 check of works over 100K words: only Boethius on Aristotle, 0.000, the Eutychian
    dossier under Leo's name, 0.009, and Augustine's *Opus imperfectum contra Iulianum*, 0.013, are
-   lower; the first write-up called Hilary's "the lowest of any major work", which was wrong. Two of
+   lower among treatises, commentaries, sermons and polemic (letter collections and chronicles run
+   lower still); the first write-up called Hilary's "the lowest of any major work", which was wrong. Two of
    the three are controversy too.) Dogmatic argument works on what words mean, not on levels of
    meaning.
 2. **Polemic and dogmatic writing calls Scripture as a witness.** Ambrose's *De Spiritu Sancto*
-   introduces 49% of its citations by authority or a named speaker, the highest rate of any major
-   work. Commentary seldom does so, in every century.
+   introduces 49% of its citations by authority or a named speaker, among the highest of any major
+   work (2026-11-16 check, works over 50K words: Alan of Lille's *Distinctiones* 58%, Smaragdus on
+   the Rule 52% and Maximus of Turin's sermons 48–51% run as high or higher; "the highest" was wrong). Commentary seldom does so, in every century.
 3. **Augustine is an exception that proves the rule by author.**
    - He names the senses rarely everywhere, even in the *Enarrationes* (0.15–0.22).
    - The exceptions are the two books *about* reading: *De Genesi ad litteram* (0.69) and *De
@@ -217,7 +223,7 @@ differs more where the OCR loses words in the lead-in (Athanasius 29% against 22
   - **Sense terms:** 0.00 in the *Apologia contra Arianos*, *De decretis*, *Apologia ad
     Constantium* and *Historia Arianorum*; 0.14 in *De incarnatione*; 0.84 in *Contra gentes*,
     where he discusses pagan myth.
-  - **Reading verbs:** *De decretis* has **5.75 per 1,000**, the highest of any Greek work that is not exegesis (2026-11-16 check: only commentaries, catenae and scholia run higher, led by Maximus's scholia on Ps.-Dionysius at 9.5–11.2; the first write-up said "of any Greek work", which was wrong).
+  - **Reading verbs:** *De decretis* has **5.75 per 1,000**, the highest of any Greek work of 5,000+ words that is not exegesis (2026-11-16 check: only commentaries, catenae and scholia run higher, led by Maximus's scholia on Ps.-Dionysius at 9.5–11.2; the first write-up said "of any Greek work", which was wrong).
     It is the treatise that argues over the words of the Nicene creed (ὁμοούσιος, ἐκ τῆς οὐσίας).
     The dogmatic use of Scripture's words peaks exactly where the argument is about words.
   - **Authority share:** the *Apologia ad Constantium* introduces 44% of its few citations as
@@ -321,9 +327,9 @@ prose with prose, not with the Greek and Latin rates.
 **Findings**
 1. **The structural result holds in a third language.** Commentary introduces Scripture as authority
    least (16%, mostly Dionysius bar Salibi) and polemic most (50%). That is the order found in Greek
-   and in every Latin century.
+   and in every Latin century with enough text to compare (section 2).
 2. **Aphrahat is the Syriac Athanasius.** He is a contemporary, and the *Demonstrations* are filed as
-   polemic by the title rule. He has the highest citation rate in the corpus (9.95 per 1,000), half
+   polemic by the title rule. He has the highest citation rate of any author with over 10K words (9.95 per 1,000; Barlaha, 9.5K words, has 16.4), half
    of it introduced as authority (51%), and almost no sense vocabulary (0.10). He argues from
    Scripture without naming its senses.
 3. **The verse homilists name the senses most.** Narsai (C1 1.29), Jacob of Serugh (0.97) and Isaac

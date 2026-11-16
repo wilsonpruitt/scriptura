@@ -13,8 +13,8 @@ readers of those languages have reviewed them.
 Athanasius quotes Scripture constantly and almost never says how it should be read. In the
 *Orations against the Arians* he cites a verse every hundred words or so, but the vocabulary of the
 senses of Scripture (the letter, allegory, tropology, anagogy, the spiritual sense, *theōria*)
-appears at most once in ten thousand words. Origen, writing a century earlier in the same city,
-uses that vocabulary ten times as often, and not only in his commentaries: he uses it just as much
+appears at most once in ten thousand words. Origen, the great teacher of Athanasius's own city a
+century earlier, uses that vocabulary ten times as often, and not only in his commentaries: he uses it just as much
 when he is arguing against the pagan Celsus.[^1]
 
 That contrast, noticed while counting the senses for another study, raises a plain question. There
@@ -28,9 +28,10 @@ writes in? And can it be shown by counting, rather than asserted from a few famo
 The answer this essay gives is yes, it can be counted, and three things come out of the count.
 
 1. **How a writer brings Scripture in depends on what he is doing.** Writers arguing a case
-   introduce their verses as authority ("it is written", "the Apostle says") far more often than
-   commentators do. This holds in Greek, in Latin in every century from the fourth to the
-   thirteenth, in Syriac, and within the work of a single author. Among the rabbis it follows the
+   introduce their verses as authority ("it is written", "the Apostle says") more often than
+   commentators do. This holds in every corpus measured: modestly in Greek, more strongly in Latin
+   (in every century with enough of both genres to compare) and in Syriac, and most clearly within
+   the work of a single author. Among the rabbis it follows the
    same logic: the more a text argues, the more it introduces Scripture as authority.
 2. **Dogmatic argument works on what words mean, not on levels of meaning.** The great anti-Arian
    writers talk about meaning constantly: what "begotten", "made" or "image" signifies. But they
@@ -47,7 +48,9 @@ Each work is measured in the same three ways, in every language.[^2]
 **How much Scripture it uses.** The work is matched against the Bible of its own language, five
 words at a time: the Septuagint and Greek New Testament for Greek, the Clementine Vulgate for Latin,
 the Peshitta for Syriac, the Hebrew Bible for the rabbis, the Sahidic and Bohairic versions for
-Coptic. Every run of five or more words that also occurs in the Bible counts as one citation. This
+Coptic. Every run of five or more words that also occurs in the Bible counts as one citation, provided at
+least two of each five words are not function words (so that "and he said to him" is not
+Scripture). This
 catches quotation and close paraphrase, not allusion, so every rate of use in this essay is a floor.
 
 **How it brings Scripture in.** For each citation, the twelve words before it are searched for a
@@ -87,7 +90,7 @@ longer a rule.[^3]
 | Greek, clean | Christian authors in Perseus and First1KGreek | 165 | 6.7M |
 | Greek, Migne | *Patrologia Graeca* 1–30, read by handwriting recognition | 385 | 5.0M |
 | Latin | the whole *Patrologia Latina*, to 1216 | 3,954 | 86.5M |
-| Syriac | Digital Syriac Corpus | 330 | 2.1M |
+| Syriac | Digital Syriac Corpus | 330 | 1.95M |
 | Rabbinic | open-licence Sefaria and Hebrew Wikisource texts | 210 | 4.0M |
 | Coptic | Coptic Scriptorium, open-licence documents | 46 | 0.3M |
 
@@ -100,8 +103,8 @@ language, not with Greek and Latin.
 
 ## 3. Commentary does not need to authorize its text
 
-The most stable result of the study is the simplest. Writers arguing a case introduce Scripture as
-authority; commentators do not.
+The steadiest result of the study is the simplest. Writers arguing a case introduce Scripture as
+authority more often than commentators do.
 
 | authority share | commentary | polemic and dogmatic |
 |---|---:|---:|
@@ -110,9 +113,17 @@ authority; commentators do not.
 | Latin, the whole *Patrologia Latina* | 20% | 29% |
 | Syriac | 16% | 50% |
 
-In Latin, where there is enough text to divide by century, the order holds in every century from
-the fourth to the thirteenth: commentary between 14% and 25%, polemic and dogmatic work between 25%
-and 32%.[^5] No other measure in the study is as steady.
+In every corpus, commentary is below polemic. It is the lowest of all the genres in Latin and in
+Syriac, tied for lowest in the clean Greek texts, and second-lowest in Migne's Greek, where the
+histories and lives of saints cite as authority still less (13%). The gap is modest in Greek and
+wide in Latin and Syriac.
+
+In Latin there is enough text to divide by century. In the five centuries where both genres have
+more than 200,000 words (the fourth, fifth, ninth, eleventh and twelfth), commentary runs at 13% to
+22% and polemic at 25% to 32%, and the order never reverses. It also holds in the sixth, seventh and
+thirteenth centuries, where the polemic is thinner. The eighth century has almost no polemic to
+compare, and in the tenth, with only 27,000 words of it, the order reverses (polemic 16%,
+commentary 18%).[^5]
 
 The reason is not hard to see once the numbers are in front of us. A commentator works through a
 text he has already accepted. The verse in front of him needs no introduction, so he picks it up
@@ -130,14 +141,13 @@ here by the same recognition model.[^6]
 | | genre | citations per 1,000 words | authority share |
 |---|---|---:|---:|
 | Athanasius, *Orations against the Arians* | polemic | 9.4 | 27% |
-| Athanasius, *Against Apollinarius* I | polemic | 7.6 | 39% |
 | Athanasius, *Expositions of the Psalms* | commentary | 22.4 | 11% |
 | Athanasius, *Letter to Marcellinus*, on the Psalms | letter | 5.2 | 12% |
 | Basil, *Against Eunomius* | polemic | 7.9 | 30% |
 | Basil, *Homilies on the Psalms* | homily | 12.6–18.8 | 10–12% |
 
-The same writer, on the same Scripture, introduces it as authority two and a half to three and a half
-times as often when he argues from it as when he expounds it. The *Letter to Marcellinus*, a guide to
+The same writer, on the same Scripture, introduces it as authority about two and a half times as
+often when he argues from it as when he expounds it. The *Letter to Marcellinus*, a guide to
 praying the Psalms, sits with the commentary, not with the polemic.
 
 **And it is the genre, not the side.** Eunomius, the opponent Basil was answering, wrote an *Apology*
@@ -150,8 +160,8 @@ side of it a writer was on.
 **Among the rabbis, the line runs through argument, not form.** The rabbinic corpus has no genre
 called commentary in the Christian sense, but it has texts that go through the Torah verse by verse
 (the midrashim) and texts that argue law (the Talmud, the codes). If the Christian pattern were a
-matter of form, the verse-by-verse midrashim should introduce Scripture as authority least. They do
-not. The order runs from legal argument to preaching:
+matter of form, the verse-by-verse midrashim should all sit at the bottom. They do not. The order
+runs from legal argument to preaching:
 
 | rabbinic texts | authority share | no formula at all |
 |---|---:|---:|
@@ -162,7 +172,7 @@ not. The order runs from legal argument to preaching:
 | homiletic midrash (Leviticus Rabbah, Pesikta) | 30% | 61% |
 
 The halakhic midrashim are verse-by-verse in form and legal in purpose, and they sit with the
-Talmud. The homiletic midrashim weave three verses in five into their own sentences with no formula
+legal texts, between the Talmud and the codes, not with the other midrashim. The homiletic midrashim weave three verses in five into their own sentences with no formula
 at all. What predicts the formula, in both traditions, is whether the text is making a case.[^8]
 
 ## 4. Arguing about words, not about senses
@@ -174,9 +184,10 @@ otherwise. The anti-Arian writers talk about meaning constantly. What they do no
 
 In the *Orations against the Arians*, Athanasius's reading verbs ("signifies", "shows", "is
 understood", "that is") run at 2.2 to 3.6 per thousand words. That is as high as Origen's 1.1 to
-2.7, or higher, while Athanasius's sense terms run at a tenth of Origen's.[^9] The peak in Greek outside
-exegesis is the short treatise *On the Decrees of Nicaea*, at 5.75 reading verbs per thousand words;
-only commentaries, catenae and scholia run higher. It is the work that defends the council's non-scriptural words, "of the
+2.7, or higher, while Athanasius's sense terms run at a tenth of Origen's.[^9] Among Greek works of
+5,000 words or more that are not exegesis, the peak is the short treatise *On the Decrees of
+Nicaea*, at 5.75 reading verbs per thousand words; only commentaries, catenae and scholia run
+higher. It is the work that defends the council's non-scriptural words, "of the
 same substance" and "from the substance of the Father", by arguing over what the scriptural words
 for the Son's origin mean.[^10] Its rate of sense terms is zero.
 
@@ -193,10 +204,11 @@ The Latin record repeats the pattern, and here the same-author comparison can be
 Hilary, who knew the Greek controversy at first hand from his exile in Asia Minor, wrote the sharpest
 case in Latin. His *On the Trinity* names a sense of Scripture twice in every
 hundred thousand words, and talks about what words mean more than his own commentaries do. Among
-Latin works of more than a hundred thousand words, only three name the senses less, and two of them
-are controversy too: Augustine's *Unfinished Work against Julian* and the dossier on the Eutychian
-heresy gathered under Pope Leo's name. (The third is Boethius on Aristotle, which is not about
-Scripture.) Augustine's *On the Trinity* likewise has more reading verbs than his
+Latin treatises, commentaries, sermons and polemical works of more than a hundred thousand words,
+only three name the senses less, and two of them are controversy too: Augustine's *Unfinished Work
+against Julian* and the dossier on the Eutychian heresy gathered under Pope Leo's name. (The third
+is Boethius on Aristotle, which is not about Scripture. Letter collections and chronicles, which
+seldom discuss Scripture at length, run lower still.) Augustine's *On the Trinity* likewise has more reading verbs than his
 *Expositions of the Psalms*, though Augustine names the senses rarely everywhere. The argument over the Trinity is an argument about what the words of Scripture
 signify: whether "begotten" can mean "made", what "image" implies, how "the Father is greater than
 I" is to be taken. It is fought with a lexicon, not with a theory of senses.
@@ -207,7 +219,8 @@ terms remain a fifth of Origen's rate. He reads the Psalms as he reads the texts
 their words say, and turns to a named higher sense rarely.
 
 Syriac gives the same figure in a third language. Aphrahat, Athanasius's contemporary, cites
-Scripture more densely than any other writer in the Syriac corpus (9.95 times per thousand words),
+Scripture more densely than any other Syriac writer with more than 10,000 words in the corpus (9.95
+times per thousand words),
 introduces half his citations as authority (51%), and almost never names a sense (0.10).[^12] Two
 writers of the fourth century, in two languages and two churches that hardly touched, argue from
 Scripture in the same way.
@@ -225,15 +238,19 @@ particular authors and the schools they came from.
 
 **In Greek, it is an Alexandrian habit.** Origen names the senses about once in every thousand words
 in his commentaries (0.75 to 1.20), and just as often in *Against Celsus* (0.90), a polemic against
-a pagan philosopher. Clement of Alexandria runs at 0.9 to 1.1, Eusebius, Origen's heir at Caesarea,
-at 0.5 to 0.8. Against them stands Justin's *Dialogue with Trypho*, which cites Scripture as densely
-as any commentary (17.4 times per thousand words) and names a sense 0.17 times. Justin argues over
+a pagan philosopher. Clement of Alexandria's *Stromata* run at 1.07 (his *Protrepticus*, an appeal to pagans
+that hardly reads Scripture closely, at 0.21). Eusebius, Origen's heir at Caesarea, runs at 0.45 to
+0.78 in his apologetic, theological and historical prose and at 1.09 in his *Prophetic Extracts*;
+only his speeches and life of Constantine, which are hardly about Scripture, fall to 0.1–0.3. Against them stands Justin's *Dialogue
+with Trypho*, which cites Scripture as densely as many commentaries (17.4 times per thousand words) and names a sense 0.17 times. Justin argues over
 the Old Testament at great length without a theory of its senses.[^13]
 
 **The opposite pole is Pseudo-Dionysius.** The *Celestial Hierarchy* names the senses four times in
-every thousand words, more than any other Greek work measured, and the *Ecclesiastical Hierarchy*
-three and a half times. Both barely cite Scripture (1.2 to 2.8 times per thousand). The commentaries
-written on Dionysius (Maximus's scholia, Pachymeres's paraphrases) come next. Here the talk is of
+every thousand words, more than any other Greek work of 5,000 words or more, and the *Ecclesiastical
+Hierarchy* three and a half times. Both barely cite Scripture (1.2 to 2.8 times per thousand). The
+commentaries written on Dionysius run at the same level: Pachymeres's paraphrase of the
+*Ecclesiastical Hierarchy* and the scholia on it printed under Maximus's name (largely the work of
+John of Scythopolis) both reach 3.75, a little above the work they explain. Here the talk is of
 symbols, veils and ascent, the language of reading, carried on almost apart from the text being
 read.[^14] Athanasius and Dionysius mark the two ends of the map: Scripture argued from with no talk
 of how to read it, and talk of how to read with little Scripture.
@@ -261,16 +278,18 @@ Latin.[^16]
 Syriac and Coptic both borrowed Greek words freely, so if those words travelled east with the rest,
 they should be easy to find. They are not there.
 
-- **Syriac and Coptic took two words only**: *typos*, the type, and *theōria*, contemplation. Neither
-  corpus has *allēgoria*, *tropologia*, *anagōgē* or *historia*, under any spelling. In both,
+- **Syriac took two of the words**: *typos*, the type, and *theōria*, contemplation. **Coptic took
+  those two and the adjective *pneumatikos*, "spiritual"**, and, almost all in one Gnostic book, the
+  *Pistis Sophia*, *symbolon* and *ainigma*. Neither corpus has *allēgoria*, *tropologia*, *anagōgē*
+  or *historia*, under any spelling. In both,
   *theōria* is a monastic and hagiographic word, not an exegetical one: Isaac of Nineveh uses it
   often, the Syriac commentators hardly at all.
 - **Syriac names the higher reading in its own words**: *rāzā*, mystery or symbol (71 times per
   hundred thousand words), "mystically", "spiritually". The letter is *pagrānāʾit*, "bodily". Like
   Origen's own Greek, it sets the letter against a single higher reading. There is no tropology or
   anagogy to count.
-- **The rabbis named the activity, not the level.** Rabbinic Hebrew before 600 has a word for the
-  plain sense, *peshuto*, and uses it rarely: 31 times in four million words. It has no word for a
+- **The rabbis named the activity, not the level.** Rabbinic Hebrew, in a corpus composed mostly before
+  600, has a word for the plain sense, *peshuto*, and uses it rarely: 31 times in four million words. It has no word for a
   higher sense at all. What it names is the activity of reading: the *derash* family (to search out,
   to expound) appears 1,411 times, more than twice as often as every sense term together. The later
   fourfold scheme of *peshat*, *remez*, *derash* and *sod* (PaRDeS) is a thirteenth-century
@@ -333,7 +352,7 @@ counted as they arrive. Two tests matter most:
   have resisted allegory, name the senses as little as Athanasius does, or argue *about* allegory
   as Eustathius did against Origen;
 - whether the authority share separates commentary from polemic in the Byzantine centuries as it
-  does in every Latin century.
+  does in the Latin centuries with enough text to compare.
 
 The larger point can be stated now. When the Fathers argued, they argued from Scripture's words,
 introduced as authority, and fought over what those words meant. When they commented, they took the
@@ -370,15 +389,19 @@ Bible.
     text is reproduced). The "Greek, clean" count is of authors the census classes as Christian.
     Works under 1,000 words are left out everywhere.
 
-[^5]: `STUDY.md` section 2, cells of genre by century with more than 0.2 million words. Latin
-    pooled over all centuries: commentary 20%, polemic and dogmatic 29%, with treatises (28%) and
+[^5]: `census/usus-latin-century.tsv`. Polemic and dogmatic words by century: 4th 0.45M, 5th
+    1.85M, 6th 0.15M, 7th 0.08M, 8th 0.001M, 9th 0.45M, 10th 0.03M, 11th 0.34M, 12th 1.37M, 13th
+    0.11M. Where the polemic is thin, its share swings widely (38–40% in the 6th, 7th and 13th
+    centuries). Latin pooled over all centuries: commentary 20%, polemic and dogmatic 29%, with treatises (28%) and
     homilies (27%) close to polemic.
 
-[^6]: Machine-read Migne: Athanasius in PG 26 (*Orationes*, *Contra Apollinarium*) and PG 27
-    (*Expositiones in Psalmos*, *Epistula ad Marcellinum*); Basil in PG 29 (*Adversus Eunomium*,
+[^6]: Machine-read Migne: Athanasius in PG 26 (*Orationes*) and PG 27 (*Expositiones in Psalmos*,
+    *Epistula ad Marcellinum*); the two books *Contra Apollinarium* in PG 26 (authority share 39%)
+    are left out of the table because they are usually judged not to be Athanasius's; Basil in PG 29 (*Adversus Eunomium*,
     *Homiliae in Psalmos*) and PG 30 (more Psalm homilies). The *Expositiones* are printed as
-    Athanasius's and have come down largely through the catenae, so their text is less secure than
-    that of the *Orationes*. The authority share is the share of citations introduced by an
+    Athanasius's and have come down largely through the catenae; their authenticity is less secure
+    than that of the *Orationes*, and the comparison stands or falls with it. The *Letter to
+    Marcellinus* is not in doubt and gives the same figure (12%). The authority share is the share of citations introduced by an
     authority formula or a named witness.
 
 [^7]: Eunomius, *Liber apologeticus*, printed in PG 30, 5,400 words, 17 citations; with so few
@@ -391,13 +414,14 @@ Bible.
     section 1.
 
 [^10]: *De decretis Nicaenae synodi*, PG 25, machine-read: 12,400 words, 5.9 citations per 1,000
-    words. Only exegetical works run higher in reading verbs: Maximus's scholia on Pseudo-Dionysius
-    (9.5–11.2), the New Testament catenae (up to 8.0), and the work on the Psalm titles printed in
+    words. Among works of 5,000 words or more, only exegetical works run higher in reading verbs: the
+    scholia on Pseudo-Dionysius printed under Maximus's name (9.5–11.2), the New Testament catenae (up to 8.0), and the work on the Psalm titles printed in
     PG 27 (7.3).
 
 [^11]: `STUDY.md` section 2, "The same author in two genres".
 
-[^12]: `STUDY.md` section 4. The *Demonstrations* are filed as polemic by the title rule. Syriac
+[^12]: `STUDY.md` section 4. The *Demonstrations* are filed as polemic by the title rule. Barlaha cites more densely (16.4),
+    on 9,500 words; single Demonstrations reach 32. Syriac
     rates are floors and are compared within Syriac only.
 
 [^13]: Justin from Perseus; the machine-read PG 6 text gives 14.7 citations and 0.19 sense terms
@@ -405,7 +429,8 @@ Bible.
 
 [^14]: PG 3 and 4, machine-read. *De coelesti hierarchia*: 11,000 words, 3.99 sense terms and 2.8
     citations per 1,000; *De ecclesiastica hierarchia*: 3.45 and 1.2. *De divinis nominibus*, a book
-    about names rather than symbols, is lower (0.66).
+    about names rather than symbols, is lower (0.66). Among shorter pieces, a 2,000-word fragment on
+    Proverbs in PG 17 runs higher (5.1).
 
 [^15]: Gregory: *Homiliae in Ezechielem* 0.90, *Moralia in Iob* 0.39–0.56, *Dialogi* 0.02, *Regula
     pastoralis* 0.14. The *Dialogues* are among the title rule's misfilings (as polemic), which does
