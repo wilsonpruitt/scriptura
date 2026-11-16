@@ -169,7 +169,9 @@ def greek_bible(tf=None):
             continue
         toks, vs = [], []
         for ref, t in CC.segments(open(f, encoding='utf-8', errors='replace').read()):
-            p = ref.rsplit(':', 1)[-1].split('.')[-2:]
+            parts = ref.rsplit(':', 1)[-1].split('.')       # ...1st1K-grc1.13.5[.578]: chapter, verse, then milestones
+            e = next((i for i, x in enumerate(parts) if 'grc' in x), None)
+            p = parts[e + 1:e + 3] if e is not None else []
             if len(p) < 2 or not all(x.isdigit() for x in p):
                 continue
             c, v = int(p[0]), int(p[1])
