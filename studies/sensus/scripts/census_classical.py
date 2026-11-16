@@ -39,7 +39,7 @@ CHRISTIAN_RX = re.compile(r'Saint|Acta |Martyr|Catenae|Epiphanius|Socrates Schol
     r'Polycrates|Chronicon Paschale|Hippolytus|Clement|Clemens|Origen|Eusebius of Caesarea|Justin|Irenaeus|Tatian|Athenagoras|'
     r'Theophilus|Ignatius|Barnabas|Hermas|Athanasius|Basil|Gregory of|Didymus Caecus|Apollinaris|John Chrysostom|Joannes Chrysostomus|Martyrium|'
     r'Hermias|Diognetum|Papias|Aristides of Athens|Aristides Apologeta|Quadratus|Melito|Dionysius Alexandrinus|Gregorius Thaumaturgus|Peter of Alexandria|'
-    r'Alexander of Alexandria|Arius|Novum Testamentum|New Testament|Septuaginta|Septuagint')
+    r'Alexander of Alexandria|Arius(?! Didymus)|Novum Testamentum|New Testament|Septuaginta|Septuagint')
 JEWISH_RX = re.compile(r'Philo Judaeus|Josephus|Testamentum Abrahae|Liber Enoch|Aristobulus|Oracula Sibyllina|Vitae Prophetarum|'
     r'Ezechiel|Demetrius Chronographus|Artapanus|Eupolemus|Joseph and Aseneth|Testamenta XII')
 BYZ_RX = re.compile(r'^Scholia|Suda|Etymologicum|Anna Comnena|Zonaras|Syntipas|Theophylactus|Sophonias|Eustratius|'

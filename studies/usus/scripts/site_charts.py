@@ -189,13 +189,12 @@ MAP_LABELS = {  # (source, match) -> label, anchor
     ('pg', 'eccles hierarch'): ('Ecclesiastical Hierarchy', 'right'),
     ('pg', 'decretis nicaenje synodi'): ('Athanasius, De decretis', 'above'),
 }
-NOT_CHRISTIAN = ('Arius Didymus',)   # a Stoic doxographer the author classifier files as Christian (flagged, not fixed here)
 
 
 def greekmap():
     pts = []
     for r in tsv(os.path.join(U, 'usus-works.tsv')):
-        if int(r['words']) >= 5000 and r['author'] not in NOT_CHRISTIAN:
+        if int(r['words']) >= 5000:
             pts.append(('clean', r['author'] + ', ' + r['work'], r['work'], r['genre'], float(r['cites_per_1k']), float(r['C1_per_1k']), int(r['words'])))
     for r in tsv(os.path.join(U, 'usus-pg-works.tsv')):
         if r['work'] in ('coelesti hierarchia', 'eccles hierarch', 'divinis nominibus', 'decretis nicaenje synodi'):

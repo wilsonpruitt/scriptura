@@ -829,7 +829,9 @@ cloned to `~/patrologia/raw/greek-classical/`.
   the Suda, lexica).
 - Greek words by class: pagan 20.2M, Christian 7.5M, Jewish 0.95M, Byzantine 3.0M. (Corrected
   2026-11-15: the first run counted Aelius Aristides and Dio Chrysostom as Christian. The fix moved
-  about 0.5M words and left every finding standing.)
+  about 0.5M words and left every finding standing. Corrected again 2026-11-16: `Arius` in the
+  Christian pattern also caught the Stoic doxographer Arius Didymus, 21K words; he is now pagan. No
+  rate in the table below moves at the precision shown.)
 
 **Method.** `scripts/census_classical.py` uses the frozen lexicon and formula rule of `census_gr.py`,
 without the OCR filter. It writes `census/classical-authors.tsv`, `classical-formulas.tsv` and

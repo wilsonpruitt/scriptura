@@ -7,13 +7,14 @@ Plan and frozen lists: `PLAN.md`. Script: `scripts/usus.py`. Tables: `census/usu
 **Corpus.** The Christian works of Perseus and First1KGreek, with author classes from
 `sensus/scripts/census_classical.py`.
 - Works under 1,000 words are dropped.
-- 166 works, 6.76M words, 47,662 citations.
+- 165 works, 6.74M words, 47,662 citations.
 - Bible: the LXX (56 books, First1KGreek) and the NT (27 books, Perseus), 773K words and 660K
   distinct 5-grams. A 5-gram counts only if at least 2 of its words are outside a function-word list.
 
 **Changes made during the pilot**, all before any result was interpreted:
 - **Author classes:** the sensus classifier had counted Aelius Aristides and Dio Chrysostom as
-  Christian. Fixed, and sensus section 14 corrected.
+  Christian. Fixed, and sensus section 14 corrected. On 2026-11-16 a third: the Stoic Arius Didymus (21K words, no
+  citations, genre "other") was also filed as Christian. Fixed; only the "other" genre moves.
 - **Genre rule v2:** after the unplaced-title list, three additions:
   - class `history-hagiography`;
   - class `treatise` (titles beginning "De ");
