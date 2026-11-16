@@ -183,7 +183,7 @@ in*). Rates are close to, and slightly above, true quotation.
 - **The title rule misfiles some works** (Rupert above; Gregory's *Dialogi* as "dialog" → polemic).
   The full title → genre list is in `usus-latin-works.tsv` for checking.
 
-## 3. Greek PG volumes read by Kraken: PG 1–30 (2026-11-15, PG 26–30 added 2026-11-16, no tokens)
+## 3. Greek PG volumes read by Kraken: PG 1–31 (2026-11-15, PG 26–31 added 2026-11-16, no tokens)
 
 **Method.** `scripts/usus_pg.py`.
 - **Works are found mechanically from the running heads.** On each page, the less frequent of the two
@@ -192,7 +192,7 @@ in*). Rates are close to, and slightly above, true quotation.
   run.
 - **Text:** Kraken, through the census_gr lexicon filter.
 - **Measures and lists:** as section 1.
-- **Size:** PG 1–25: 296 work segments, 4.08M Greek words, 38,291 citations. PG 1–30, repeated scan pages dropped: 385, 5.05M, 51,198.
+- **Size:** PG 1–25: 296 work segments, 4.08M Greek words, 38,291 citations. PG 1–30, repeated scan pages dropped: 385, 5.05M, 51,198. PG 1–31: 431, 5.31M, 54,966.
 - **Tables:** `census/usus-pg-{works,genre}.tsv`.
 
 **Validation: Kraken OCR of Migne against clean critical text.** Where a work is in both, the
@@ -297,6 +297,29 @@ commentary in PG 30 is printed as Basil's and disputed.
   and *De decretis* goes to other.
 - **Front matter, indices and appendices form their own segments** (the "index graecitatis").
 - **Genre pooling in the PG run** (`usus-pg-genre.tsv`) mixes these in. Read the works table first.
+
+### PG 31 added (2026-11-16, no tokens)
+
+Basil's homilies and ascetic works. Rerun over everything read: **431 work segments, 5.31M Greek
+words, 54,966 citations.** Pooled authority share is unchanged (commentary 15%, polemic-dogmatic 22%);
+no formula window was added (still 9).
+
+- **The *Moralia* is made of Scripture.** 80 rules, each followed by the New Testament texts that
+  ground it: 54% of its 28.9K words are matched Scripture, 48 citations per 1,000 words. That is the
+  highest share of any work over 10,000 words in PG 1–31 that is not itself a biblical text (the
+  Theodotion Daniel in PG 16-3 is 76%). Yet its authority share is ordinary (16%), its reading verbs
+  near zero (0.17/1k) and its sense terms zero. Scripture here is the text of the rule,
+  set down, not introduced, argued over or interpreted.
+- **The homilies** (segments over 3,000 words) run at authority 0–25% and sense terms 0–0.57;
+  the anti-heretical *Homily against the Sabellians, Arius and the Anomoeans* sits at 22%, the
+  polemic level, inside the homily genre.
+- **The monastic rules** run higher: *Regulae brevius tractatae* 25%, the *Constitutiones
+  monasticae* 38% (doubtful; the highest sense-term rate of the volume among segments over 3,000 words, 0.67).
+- **The address to young men on Greek literature** (*De legendis libris gentilium*) has no citation
+  of Scripture at all in 4.5K words.
+- **Sense terms (census_gr):** no τροπολογ- and no ἀλληγορ- in PG 31's 260K words; θεωρία 24 and
+  πνευματικός 105 (broad terms, not read here for sense). Basil's eight τροπολογ- (PG 29–30) are the
+  whole of it.
 
 ## 4. Syriac: the Digital Syriac Corpus (2026-11-15, no tokens)
 
