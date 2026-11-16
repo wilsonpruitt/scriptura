@@ -1,0 +1,114 @@
+type	century	items	items_using_scripture	share
+Christian literature	all	58.0	3.0	0.0517
+Christian literature	-4	1.0	0.0	0.0000
+Christian literature	-3	1.0	0.0	0.0000
+Christian literature	-1	2.0	0.0	0.0000
+Christian literature	1	16.0	0.0	0.0000
+Christian literature	2	18.0	0.0	0.0000
+Christian literature	3	6.7	0.3	0.0500
+Christian literature	4	2.5	0.7	0.2667
+Christian literature	5	5.0	0.7	0.1333
+Christian literature	6	3.8	0.8	0.2174
+Christian literature	7	2.0	0.5	0.2500
+amulet/prayer	all	253.0	34.0	0.1344
+amulet/prayer	-4	4.0	0.0	0.0000
+amulet/prayer	-3	12.0	0.0	0.0000
+amulet/prayer	-2	1.5	0.0	0.0000
+amulet/prayer	-1	4.2	0.0	0.0000
+amulet/prayer	1	11.0	0.3	0.0303
+amulet/prayer	2	22.0	0.8	0.0379
+amulet/prayer	3	46.1	2.6	0.0560
+amulet/prayer	4	32.3	4.5	0.1392
+amulet/prayer	5	42.0	11.4	0.2719
+amulet/prayer	6	43.1	7.9	0.1835
+amulet/prayer	7	24.4	4.2	0.1708
+amulet/prayer	8	8.3	2.2	0.2716
+amulet/prayer	9	1.0	0.0	0.0000
+legal/administrative	all	24785.0	93.0	0.0038
+legal/administrative	-4	9.7	0.0	0.0000
+legal/administrative	-3	1171.0	4.0	0.0034
+legal/administrative	-2	1858.0	4.0	0.0022
+legal/administrative	-1	854.5	2.0	0.0023
+legal/administrative	1	3033.0	13.0	0.0043
+legal/administrative	2	7763.7	20.0	0.0026
+legal/administrative	3	2888.7	6.0	0.0021
+legal/administrative	4	1758.2	11.8	0.0067
+legal/administrative	5	758.0	5.2	0.0069
+legal/administrative	6	1997.2	4.2	0.0021
+legal/administrative	7	2190.3	7.8	0.0035
+legal/administrative	8	480.7	14.5	0.0302
+legal/administrative	9	5.0	0.5	0.1000
+legal/administrative	10	1.0	0.0	0.0000
+letter	all	7957.0	52.0	0.0065
+letter	-4	2.5	0.0	0.0000
+letter	-3	1668.0	4.5	0.0027
+letter	-2	364.8	2.5	0.0069
+letter	-1	196.7	1.0	0.0051
+letter	1	648.1	6.5	0.0100
+letter	2	1639.6	4.5	0.0027
+letter	3	1199.7	4.0	0.0033
+letter	4	787.2	16.5	0.0210
+letter	5	235.9	5.0	0.0212
+letter	6	521.4	4.0	0.0077
+letter	7	517.1	2.5	0.0048
+letter	8	169.0	1.0	0.0059
+letter	9	0.3	0.0	0.0000
+letter	10	0.8	0.0	0.0000
+letter	11	0.8	0.0	0.0000
+list/account	all	7534.0	2.0	0.0003
+list/account	-4	7.0	0.0	0.0000
+list/account	-3	701.0	1.0	0.0014
+list/account	-2	460.5	0.0	0.0000
+list/account	-1	176.0	0.0	0.0000
+list/account	1	442.7	0.0	0.0000
+list/account	2	1990.2	0.0	0.0000
+list/account	3	1111.2	0.0	0.0000
+list/account	4	956.5	0.0	0.0000
+list/account	5	336.9	0.0	0.0000
+list/account	6	494.9	0.0	0.0000
+list/account	7	512.4	0.5	0.0010
+list/account	8	333.6	0.5	0.0015
+list/account	9	5.0	0.0	0.0000
+list/account	10	0.3	0.0	0.0000
+list/account	11	0.3	0.0	0.0000
+list/account	12	0.3	0.0	0.0000
+liturgy/hymn	all	470.0	4.0	0.0085
+liturgy/hymn	-3	16.0	0.0	0.0000
+liturgy/hymn	-2	5.5	0.0	0.0000
+liturgy/hymn	-1	5.5	0.0	0.0000
+liturgy/hymn	1	12.3	0.0	0.0000
+liturgy/hymn	2	122.3	0.0	0.0000
+liturgy/hymn	3	135.8	0.0	0.0000
+liturgy/hymn	4	105.5	0.0	0.0000
+liturgy/hymn	5	18.0	0.0	0.0000
+liturgy/hymn	6	15.2	1.7	0.1099
+liturgy/hymn	7	21.2	1.7	0.0787
+liturgy/hymn	8	10.7	0.7	0.0625
+liturgy/hymn	10	1.0	0.0	0.0000
+other	all	12335.0	19.0	0.0015
+other	-4	4.3	0.0	0.0000
+other	-3	649.4	2.0	0.0031
+other	-2	580.8	3.0	0.0052
+other	-1	366.8	1.0	0.0027
+other	1	885.6	0.0	0.0000
+other	2	2684.0	1.0	0.0004
+other	3	2605.8	2.0	0.0008
+other	4	1528.2	1.0	0.0007
+other	5	617.4	0.0	0.0000
+other	6	728.7	0.5	0.0007
+other	7	668.0	3.0	0.0045
+other	8	582.0	5.5	0.0095
+other	9	4.5	0.0	0.0000
+other	10	0.5	0.0	0.0000
+school	all	645.0	3.0	0.0047
+school	-3	26.5	0.0	0.0000
+school	-2	23.0	0.0	0.0000
+school	-1	11.0	0.0	0.0000
+school	1	33.8	0.0	0.0000
+school	2	85.2	0.0	0.0000
+school	3	59.6	1.0	0.0168
+school	4	45.4	0.0	0.0000
+school	5	52.6	0.0	0.0000
+school	6	123.5	0.5	0.0040
+school	7	132.5	0.5	0.0038
+school	8	51.8	1.0	0.0193
