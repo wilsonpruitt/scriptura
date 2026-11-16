@@ -175,7 +175,7 @@ four hundred; one contract in eight hundred.
 ## 3. Three catalogue faults fixed, and the New Testament codices filled (2026-11-16)
 
 Found while filling the major codices (PLAN, "Layer A fill"). All three are faults in reading the
-LDAB overview. **They change Layer A; the B-match conclusions of section 2 stand.** Every table was
+LDAB overview. **They change Layer A; the B-match conclusions of section 2 stand,** with small changes from the epistle copies leaving the uses: v3 now finds **180 spans in 96 items** (was 186 in 97); letters 19 of 7,955 (was 20); amulet and prayer 29 of 253 and legal 30 of 24,785 unchanged. Every table was
 rerun; the figures in section 1 marked *superseded* are replaced by those below.
 
 **Faults (post hoc: found after section 1 was read; logged here, fixed in `papyri.py`):**
