@@ -178,9 +178,216 @@ def loans():
     return '\n'.join(o + tab)
 
 
+# ---------------------------------------------------------------- Greek works: quoting against naming the senses
+MAP_LABELS = {  # (source, match) -> label, anchor
+    ('clean', 'Oratio II contra Arianos'): ('Athanasius, Orations against the Arians', 'below'),
+    ('clean', 'Commentarii In Evangelium Joannis'): ('Origen, on John', 'above'),
+    ('clean', 'Contra Celsum'): ('Origen, Against Celsus', 'right'),
+    ('clean', 'Dialogus cum Tryphone'): ('Justin, Dialogue with Trypho', 'below'),
+    ('clean', 'Stromata'): ('Clement, Stromata', 'right'),
+    ('pg', 'coelesti hierarchia'): ('Ps.-Dionysius, Celestial Hierarchy', 'right'),
+    ('pg', 'eccles hierarch'): ('Ecclesiastical Hierarchy', 'right'),
+    ('pg', 'decretis nicaenje synodi'): ('Athanasius, De decretis', 'above'),
+}
+NOT_CHRISTIAN = ('Arius Didymus',)   # a Stoic doxographer the author classifier files as Christian (flagged, not fixed here)
+
+
+def greekmap():
+    pts = []
+    for r in tsv(os.path.join(U, 'usus-works.tsv')):
+        if int(r['words']) >= 5000 and r['author'] not in NOT_CHRISTIAN:
+            pts.append(('clean', r['author'] + ', ' + r['work'], r['work'], r['genre'], float(r['cites_per_1k']), float(r['C1_per_1k']), int(r['words'])))
+    for r in tsv(os.path.join(U, 'usus-pg-works.tsv')):
+        if r['work'] in ('coelesti hierarchia', 'eccles hierarch', 'divinis nominibus', 'decretis nicaenje synodi'):
+            pts.append(('pg', f'PG {int(r["vol"])}, {r["work"]} (Kraken)', r['work'], r['genre'], float(r['cites_per_1k']), float(r['C1_per_1k']), int(r['words'])))
+    W, L, R, T, B = 760, 52, 740, 40, 384
+    XM, YM = 25, 4.2
+    x = lambda v: L + min(v, XM) / XM * (R - L)
+    y = lambda v: B - min(v, YM) / YM * (B - T)
+    H = B + 44
+    o = [f'<svg viewBox="0 0 {W} {H}" width="100%" role="img" aria-labelledby="ch-map-t" {FONT}>',
+         '<title id="ch-map-t">Greek Christian works: citations of Scripture per 1,000 words against sense terms per 1,000 words</title>']
+    for t in range(0, 26, 5):
+        o.append(f'<line x1="{x(t):.1f}" x2="{x(t):.1f}" y1="{T}" y2="{B}" stroke="{GRID}" stroke-width="1"/>')
+        o.append(f'<text x="{x(t):.1f}" y="{B + 17}" font-size="12" fill="{MUTED}" text-anchor="middle">{t}</text>')
+    for t in range(0, 5):
+        o.append(f'<line x1="{L}" x2="{R}" y1="{y(t):.1f}" y2="{y(t):.1f}" stroke="{GRID}" stroke-width="1"/>')
+        o.append(f'<text x="{L - 8}" y="{y(t) + 4:.1f}" font-size="12" fill="{MUTED}" text-anchor="end">{t}</text>')
+    o.append(f'<text x="{(L + R) / 2}" y="{B + 38}" font-size="12.5" fill="{MUTED}" text-anchor="middle">Quotations of Scripture per 1,000 words</text>')
+    o.append(f'<text x="14" y="{(T + B) / 2}" font-size="12.5" fill="{MUTED}" text-anchor="middle" transform="rotate(-90 14 {(T + B) / 2})">Sense terms per 1,000 words</text>')
+    o.append(f'<text x="{x(12):.1f}" y="{y(3.3):.1f}" font-size="12.5" font-style="italic" fill="{MUTED}">Up and left: talks about how to read, barely quotes</text>')
+    o.append(f'<text x="{x(12):.1f}" y="{y(3.3) + 17:.1f}" font-size="12.5" font-style="italic" fill="{MUTED}">Down and right: argues from Scripture, names no sense</text>')
+    col = {'commentary': BLUE, 'polemic-dogmatic': OCHRE}
+    for src, name, wk, g, cx, cy, n in sorted(pts, key=lambda p: p[3] in col):
+        c = col.get(g, '#A39D90')
+        tip = f'{name}: {cx:.1f} quotations, {cy:.2f} sense terms per 1,000 words ({n:,} words; genre {g})'
+        mark = (f'<circle cx="{x(cx):.1f}" cy="{y(cy):.1f}" r="4.5" fill="{SURF}" stroke="{c}" stroke-width="2"/>' if src == 'pg' else
+                f'<circle cx="{x(cx):.1f}" cy="{y(cy):.1f}" r="4.5" fill="{c}" stroke="{SURF}" stroke-width="1.5"/>')
+        o.append(f'<g><title>{esc(tip)}</title><circle cx="{x(cx):.1f}" cy="{y(cy):.1f}" r="9" fill="transparent"/>{mark}</g>')
+    for (src, m), (lab, pos) in MAP_LABELS.items():
+        p = next((p for p in pts if p[0] == src and p[2] == m), None)
+        if not p:
+            continue
+        px, py = x(p[4]), y(p[5])
+        dx, dy, anc = {'right': (9, 4, 'start'), 'above': (0, -10, 'middle'), 'below': (0, 18, 'middle')}[pos]
+        o.append(f'<text x="{px + dx:.1f}" y="{py + dy:.1f}" font-size="12" fill="{INK}" text-anchor="{anc}">{esc(lab)}</text>')
+    # legend
+    lx = L + 8
+    for i, (lab, c, hollow) in enumerate((('Commentary', BLUE, 0), ('Polemic and dogmatic', OCHRE, 0), ('Other genres', '#A39D90', 0),
+                                          ('Read from Migne by Kraken', MUTED, 1))):
+        xx = lx + [0, 110, 270, 380][i]
+        o.append(f'<circle cx="{xx}" cy="10" r="4.5" fill="{SURF if hollow else c}" stroke="{c if hollow else SURF}" stroke-width="{2 if hollow else 1.5}"/>'
+                 f'<text x="{xx + 10}" y="14" font-size="12" fill="{INK}">{lab}</text>')
+    o.append('</svg>')
+    tab = ['<details class="tv"><summary>Table</summary><table><thead><tr><th>Work</th><th>Genre</th><th class="r">Words</th>'
+           '<th class="r">Quotations /1k</th><th class="r">Sense terms /1k</th></tr></thead><tbody>']
+    tab += [f'<tr><td>{esc(name)}</td><td>{g}</td><td class="r">{n:,}</td><td class="r">{cx:.1f}</td><td class="r">{cy:.2f}</td></tr>'
+            for src, name, wk, g, cx, cy, n in sorted(pts, key=lambda p: -p[5])]
+    tab.append('</tbody></table></details>')
+    return '\n'.join(o + tab)
+
+
+# ---------------------------------------------------------------- Latin: the senses named, century by century
+FAMS = [('L', 'Letter', 'historialiter, ad litteram, litteralis'), ('A', 'Allegory', 'allegoria, mystice, typice, figuraliter'),
+        ('T', 'Tropology', 'tropologia, moraliter'), ('N', 'Anagogy', 'anagoge, anagogice'),
+        ('S', 'Spiritual', 'spiritualiter, spiritualis intelligentia')]
+
+
+def centuries():
+    W_, F = {}, {}
+    for r in tsv(os.path.join(S, 'terms-by-century.tsv')):
+        if r['grade'] != 'core' or not r['century'].isdigit():
+            continue
+        c = int(r['century'])
+        if 3 <= c <= 13:
+            W_[c] = int(r['words']); F.setdefault(c, {}); F[c][r['family']] = F[c].get(r['family'], 0) + int(r['n'])
+    cs = sorted(W_)
+    rate = {f: [F[c].get(f, 0) / W_[c] * 1e6 for c in cs] for f, _, _ in FAMS}
+    mx = 400
+    W, L, R, rh, gap = 760, 250, 740, 62, 14
+    H = len(FAMS) * (rh + gap) + 30
+    x = lambda i: L + i / (len(cs) - 1) * (R - L)
+    o = [f'<svg viewBox="0 0 {W} {H}" width="100%" role="img" aria-labelledby="ch-cent-t" {FONT}>',
+         '<title id="ch-cent-t">The senses of Scripture named in the Patrologia Latina, per million words, by century, 3rd to 13th</title>']
+    for k, (f, name, ex) in enumerate(FAMS):
+        top = k * (rh + gap) + 4
+        base = top + rh
+        yv = lambda v: base - v / mx * rh
+        o.append(f'<text x="0" y="{top + 26}" font-size="14" font-weight="600" fill="{INK}">{name}</text>')
+        o.append(f'<text x="0" y="{top + 42}" font-size="11" fill="{MUTED}">{esc(ex)}</text>')
+        o.append(f'<line x1="{L}" x2="{R}" y1="{base}" y2="{base}" stroke="#D6D0C2" stroke-width="1"/>')
+        o.append(f'<line x1="{L}" x2="{R}" y1="{yv(200):.1f}" y2="{yv(200):.1f}" stroke="{GRID}" stroke-width="1"/>')
+        if k == 0:
+            o.append(f'<text x="{R + 4}" y="{yv(200) + 4:.1f}" font-size="10.5" fill="{MUTED}">200</text>')
+        pts = ' '.join(f'{x(i):.1f},{yv(v):.1f}' for i, v in enumerate(rate[f]))
+        o.append(f'<polygon points="{L},{base} {pts} {R},{base}" fill="{BLUE}" fill-opacity="0.10"/>')
+        o.append(f'<polyline points="{pts}" fill="none" stroke="{BLUE}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>')
+        pk = max(range(len(cs)), key=lambda i: rate[f][i])
+        for i, v in enumerate(rate[f]):
+            o.append(f'<g><title>{name}, {cs[i]}{'rd' if cs[i] == 3 else 'th'} century: {v:.0f} per million words ({W_[cs[i]] / 1e6:.1f}M words)</title>'
+                     f'<rect x="{x(i) - 14:.1f}" y="{top}" width="28" height="{rh}" fill="transparent"/></g>')
+        o.append(f'<circle cx="{x(pk):.1f}" cy="{yv(rate[f][pk]):.1f}" r="4" fill="{BLUE}" stroke="{SURF}" stroke-width="2"/>')
+        o.append(f'<text x="{x(pk) + 8:.1f}" y="{yv(rate[f][pk]) + 4:.1f}" font-size="12" fill="{INK}">{rate[f][pk]:.0f}</text>')
+    yb = len(FAMS) * (rh + gap) + 14
+    for i, c in enumerate(cs):
+        o.append(f'<text x="{x(i):.1f}" y="{yb}" font-size="12" fill="{MUTED}" text-anchor="middle">{c}{"rd" if c == 3 else "th"}</text>')
+    o.append('</svg>')
+    tab = ['<details class="tv"><summary>Table</summary><table><thead><tr><th>Century</th><th class="r">Words</th>'
+           + ''.join(f'<th class="r">{n}</th>' for _, n, _ in FAMS) + '</tr></thead><tbody>']
+    tab += [f'<tr><td>{c}{"rd" if c == 3 else "th"}</td><td class="r">{W_[c] / 1e6:.1f}M</td>' + ''.join(f'<td class="r">{rate[f][i]:.0f}</td>' for f, _, _ in FAMS) + '</tr>'
+            for i, c in enumerate(cs)]
+    tab.append('</tbody></table><p class="note">Core terms per million words of works dated to each century.</p></details>')
+    return '\n'.join(o + tab)
+
+
+# ---------------------------------------------------------------- the most-quoted verses, five languages
+GLOSS = {
+    'Matt 28:19': 'baptizing them in the name of the Father…',
+    'John 1:1': 'In the beginning was the Word', 'John 1:3': 'All things were made through him',
+    'John 1:14': 'The Word became flesh', 'Phil 2:6': 'who, being in the form of God',
+    '1Cor 2:9': 'Eye has not seen, nor ear heard', 'Gen 49:10': 'The sceptre shall not depart from Judah',
+    'Matt 5:45': 'his sun rises on the evil and the good', '1Cor 9:27': 'I discipline my body',
+    'Eph 3:18': 'the breadth and length and height and depth', 'Matt 10:42': 'a cup of cold water',
+    'Heb 10:31': 'a fearful thing, the hands of the living God',
+    'Eph 6:24': '…all who love our Lord Jesus Christ (formula)',
+    '2Thess 2:16': 'our Lord Jesus Christ himself (formula)',
+    'Ps 51:13': 'Take not thy holy spirit from me (Eng. 51:11)',
+    'Deut 13:18': 'Let nothing banned cling to your hand (Eng. 13:17)',
+    'Exod 20:13': 'You shall not murder… (four commandments)',
+    'Gen 9:6': 'Whoever sheds the blood of man', 'Exod 20:3': 'You shall have no other gods',
+    'Exod 23:19': 'Do not boil a kid in its mother’s milk', 'Deut 19:19': 'Do to him as he meant to do to his brother',
+    'Lev 16:30': 'On this day atonement shall be made for you', 'Prov 3:18': 'She is a tree of life to those who hold her',
+}
+NT = {'Matt', 'Mark', 'Luke', 'John', 'Acts', 'Rom', '1Cor', '2Cor', 'Gal', 'Eph', 'Phil', 'Col', '1Thess', '2Thess', '1Tim', '2Tim',
+      'Titus', 'Phlm', 'Heb', 'Jas', '1Pet', '2Pet', '1John', '2John', '3John', 'Jude', 'Rev'}
+
+
+def verses():
+    LANGS = ['Greek', 'Latin', 'Syriac', 'Coptic', 'Hebrew']
+    SUB = {'Greek': 'Perseus, First1K', 'Latin': 'PL, to 600', 'Syriac': 'DSC', 'Coptic': 'open texts', 'Hebrew': 'rabbinic'}
+    d, nw = {l: {} for l in LANGS}, {}
+    for r in tsv(os.path.join(U, 'verses-xlang.tsv')):
+        d[r['language']][r['verse']] = int(r['works_citing']); nw[r['language']] = int(r['works_in_corpus'])
+    pick, heb = [], []
+    for l in LANGS:
+        top = [v for v, n in sorted(d[l].items(), key=lambda x: -x[1]) if l != 'Coptic' or n >= 3][:6]
+        for v in top:
+            if l == 'Hebrew' and v not in pick: heb.append(v)
+            elif v not in pick: pick.append(v)
+    share = lambda l, v: d[l].get(v, 0) / nw[l]
+    reach = lambda v: sum(share(l, v) >= 0.01 for l in LANGS[:4])
+    pick.sort(key=lambda v: (-reach(v), -(share('Greek', v) + share('Latin', v))))
+    heb = [v for v in heb if v not in pick]
+    rows = [('h', 'Quoted in three or more Christian languages')] + [('v', v) for v in pick if reach(v) >= 3] + \
+           [('h', 'Quoted mainly in one or two')] + [('v', v) for v in pick if reach(v) < 3] + \
+           [('h', 'The rabbis’ most-quoted verses')] + [('v', v) for v in heb]
+    mx = max(share(l, v) for l in LANGS for _, v in rows if _ == 'v')
+    W, L, cw, step, hstep = 760, 320, 88, 34, 34
+    cx = lambda j: L + cw * j + cw / 2 - 10
+    H = 48 + sum(hstep if t == 'h' else step for t, _ in rows) + 6
+    o = [f'<svg viewBox="0 0 {W} {H}" width="100%" role="img" aria-labelledby="ch-vs-t" {FONT}>',
+         '<title id="ch-vs-t">The most-quoted verses in five languages: share of each corpus’s works that quote the verse</title>']
+    for j, l in enumerate(LANGS):
+        o.append(f'<text x="{cx(j):.1f}" y="15" font-size="14" font-weight="600" fill="{INK}" text-anchor="middle">{l}</text>')
+        o.append(f'<text x="{cx(j):.1f}" y="31" font-size="11" fill="{MUTED}" text-anchor="middle">{nw[l]:,} works</text>')
+    y = 48
+    for t, v in rows:
+        if t == 'h':
+            o.append(f'<text x="0" y="{y + 22}" font-size="11.5" letter-spacing="1" fill="{MUTED}">{esc(v.upper())}</text>')
+            o.append(f'<line x1="0" x2="{W}" y1="{y + 29}" y2="{y + 29}" stroke="#D6D0C2" stroke-width="1"/>')
+            y += hstep; continue
+        yy = y + step / 2 + 2
+        ref = v.replace('1Cor', '1 Cor').replace('2Thess', '2 Thess')
+        o.append(f'<text x="0" y="{yy - 3}" font-size="13.5" font-weight="600" fill="{INK}">{esc(ref)}</text>')
+        o.append(f'<text x="0" y="{yy + 11}" font-size="11" fill="{MUTED}">{esc(GLOSS.get(v, ""))}</text>')
+        b = v.split()[0]
+        for j, l in enumerate(LANGS):
+            n, sh = d[l].get(v, 0), share(l, v)
+            if l == 'Hebrew' and b in NT:
+                o.append(f'<text x="{cx(j):.1f}" y="{yy + 4}" font-size="12" fill="#B9B2A3" text-anchor="middle">–</text>'); continue
+            tip = f'{ref} in {l}: {n} of {nw[l]:,} works ({sh:.1%})'
+            if n == 0:
+                o.append(f'<g><title>{esc(tip)}</title><circle cx="{cx(j):.1f}" cy="{yy}" r="2.5" fill="#CFC8B9"/></g>'); continue
+            r = max(2.5, 13 * (sh / mx) ** 0.5)
+            o.append(f'<g><title>{esc(tip)}</title><circle cx="{cx(j):.1f}" cy="{yy}" r="13" fill="transparent"/>'
+                     f'<circle cx="{cx(j):.1f}" cy="{yy}" r="{r:.1f}" fill="{BLUE}" stroke="{SURF}" stroke-width="1.5"/></g>')
+            if sh >= 0.01:
+                o.append(f'<text x="{cx(j) + 17:.1f}" y="{yy + 4}" font-size="11.5" fill="{INK}">{sh * 100:.0f}%</text>')
+        o.append(f'<line x1="0" x2="{W}" y1="{y + step}" y2="{y + step}" stroke="{GRID}" stroke-width="1"/>')
+        y += step
+    o.append('</svg>')
+    tab = ['<details class="tv"><summary>Table</summary><table><thead><tr><th>Verse</th>'
+           + ''.join(f'<th class="r">{l}</th>' for l in LANGS) + '</tr></thead><tbody>']
+    for t, v in rows:
+        if t == 'v':
+            tab.append(f'<tr><td>{esc(v)}</td>' + ''.join(f'<td class="r">{d[l].get(v, 0)} <span class="note">({share(l, v):.1%})</span></td>' for l in LANGS) + '</tr>')
+    tab.append('</tbody></table><p class="note">Works quoting the verse (share of the corpus’s works of 1,000+ words).</p></details>')
+    return '\n'.join(o + tab)
+
+
 def main():
     page = open(SITE, encoding='utf-8').read()
-    for name, fn in (('authority', authority), ('rabbinic', rabbinic), ('loans', loans)):
+    for name, fn in (('authority', authority), ('rabbinic', rabbinic), ('loans', loans), ('greekmap', greekmap), ('centuries', centuries), ('verses', verses)):
         rx = re.compile(rf'(<!-- chart:{name} -->).*?(<!-- /chart:{name} -->)', re.S)
         if not rx.search(page):
             raise SystemExit(f'marker chart:{name} missing from {SITE}')
