@@ -62,6 +62,10 @@ a:hover{text-decoration-color:var(--reed)}
 .stats>div{border-top:2px solid var(--fen);padding-top:12px;font-size:14px;color:var(--s600);line-height:1.4}
 .stats>div:first-child{border-top-color:var(--reed)}
 .stats .big{display:block;margin-bottom:8px}
+.chart{margin:24px 0 8px}
+.chart svg{display:block;overflow:visible}
+details.tv{margin:6px 0 0;font-size:14px}
+details.tv summary{cursor:pointer;color:var(--fen-mist);font-size:13px}
 footer{border-top:1px solid var(--s100);padding:32px 0 64px;font-size:13px;color:var(--s600)}
 @media (max-width:760px){.ages,.stats{grid-template-columns:1fr}h1{font-size:40px}.hero{padding:56px 0 32px}}
 </style>
@@ -73,7 +77,7 @@ footer{border-top:1px solid var(--s100);padding:32px 0 64px;font-size:13px;color
 <div class="hero">
   <p class="eyebrow">Scriptura</p>
   <h1>What the Latin Fathers quoted</h1>
-  <p class="sub">A first count of the Bible in Migne’s <span style="font-style:normal">Patrologia Latina</span>, from Tertullian to Innocent III.</p>
+  <p class="sub">A first count of the Bible in Migne’s <span style="font-style:normal">Patrologia Latina</span>, from Tertullian to Innocent III, and beside it the Greek, Syriac, Coptic and rabbinic texts of the first six centuries.</p>
   <div class="stats">
     <div><span class="big">399,679</span>scripture citations printed in the text by Migne’s editors, parsed and keyed to the verse</div>
     <div><span class="big">3.8%</span>of Vulgate verses never quoted anywhere in the 221 volumes, as far as the count can see</div>
@@ -126,7 +130,7 @@ footer{border-top:1px solid var(--s100);padding:32px 0 64px;font-size:13px;color
   <p><strong>To 600</strong>, the list is Christology and the Trinity: the prologue of John, “I and the Father are one,” the self-emptying of Philippians 2, the one mediator. The controversies of the fourth and fifth centuries are visible in the arithmetic.</p>
   <p><strong>601–1000</strong> turns to judgment and the Christian life: the sheep and the goats of Matthew 25, “learn of me, for I am meek,” love of enemies.</p>
   <p><strong>1001–1216</strong> reads like a rule of life: “one heart and one soul” (Acts 4:32, the opening of the Rule of Augustine that the canons regular lived by), “our citizenship is in heaven,” “I desire to be dissolved,” “God forbid that I should glory, save in the cross,” “blessed are the poor in spirit.”</p>
-  <div class="card note">Counts are distinct works, not occurrences, so one long commentary does not swamp the list. Migne’s volumes reprint older editions whose editors cited differently; only the volumes that cite to the verse contribute here. Matching the text against the Vulgate as well (below) finds every verse but 1,356 of 35,811 quoted somewhere. The unquoted cluster in Baruch, 1–2 Maccabees and Ezra–Nehemiah.</div>
+  <div class="card note">Counts are distinct works, not occurrences, so one long commentary does not swamp the list. Migne’s volumes reprint older editions whose editors cited differently; only the volumes that cite to the verse contribute here. Matching the text against the Vulgate as well (below) finds every verse but 1,356 of 35,811 quoted somewhere. The unquoted cluster in Baruch, 1–2 Maccabees and Ezra–Nehemiah. <a href="/race">Watch the most-quoted verses change, year by year, from 200 to 1225.</a></div>
 </section>
 
 <section>
@@ -192,20 +196,240 @@ footer{border-top:1px solid var(--s100);padding:32px 0 64px;font-size:13px;color
   </table>
   <p>The ancient translator never writes <em>tropologia</em>. Where Origen has it, he writes <em>moraliter</em>, “morally”: on 14 of the 18 pages that carry the Greek word. The early-modern editors keep <em>tropologia</em> (17 times of 21) and never write <em>moraliter</em>. Only <em>allegoria</em> passes into the ancient Latin as itself. The medieval equation of tropology with the moral sense has a visible step here, in a translator’s choice of word.</p>
   <p>And Origen’s own Greek does not use the four-sense scheme. Across 373,000 words of it, he names three senses together twice, and both times allegory and anagogy are one reading named twice (“the allegories, by way of anagogy, of the histories recorded”). His habit is a pair: the letter set against one higher reading, which he calls allegory, anagogy or tropology as the passage suits. The fourfold grid looks like a Latin construction, built in part by translators.</p>
-  <div class="card note">Counts are per page, not word-for-word alignments. The Greek was read by a handwriting-recognition model tested against checked text (it reproduces 97.7–99.8% of words, and 262 of 269 sense words); the Latin by ordinary OCR. The date of the ancient Latin version is disputed (5th–6th century). Only Origen is read so far; the rest of the <span style="font-style:normal">Patrologia Graeca</span> is being read volume by volume.</div>
+  <div class="card note">Counts are per page, not word-for-word alignments. The Greek was read by a handwriting-recognition model tested against checked text (it reproduces 97.7–99.8% of words, and 262 of 269 sense words); the Latin by ordinary OCR. The date of the ancient Latin version is disputed (5th–6th century). Volumes 1–27 of the <span style="font-style:normal">Patrologia Graeca</span> have been read so far; the rest are being read volume by volume.</div>
+</section>
+
+<section>
+  <p class="eyebrow">6 · How Scripture is used</p>
+  <h2>Commentary quotes Scripture; polemic invokes it</h2>
+  <p class="lead">For every quotation the matcher finds, the dozen words before it are checked for a formula that introduces it as authority: “it is written,” “the Scripture says,” “as the Apostle says,” “David cries.” The same rule, with word lists for each language, runs over five traditions.</p>
+  <div class="chart">
+<!-- chart:authority -->
+<svg viewBox="0 0 760 284" width="100%" role="img" aria-labelledby="ch-auth-t" font-family="Inter, system-ui, sans-serif">
+<title id="ch-auth-t">Share of citations introduced as authority: commentary against polemic, in four corpora</title>
+<circle cx="206" cy="14" r="6" fill="#2A6CA3"/><text x="218" y="18" font-size="13" fill="#1A2128">Commentary</text>
+<circle cx="326" cy="14" r="6" fill="#B5792A"/><text x="338" y="18" font-size="13" fill="#1A2128">Polemic and dogmatic</text>
+<line x1="200.0" x2="200.0" y1="42" y2="262" stroke="#E7E2D7" stroke-width="1"/>
+<text x="200.0" y="280" font-size="12" fill="#54595E" text-anchor="middle">0%</text>
+<line x1="288.3" x2="288.3" y1="42" y2="262" stroke="#E7E2D7" stroke-width="1"/>
+<text x="288.3" y="280" font-size="12" fill="#54595E" text-anchor="middle">10%</text>
+<line x1="376.7" x2="376.7" y1="42" y2="262" stroke="#E7E2D7" stroke-width="1"/>
+<text x="376.7" y="280" font-size="12" fill="#54595E" text-anchor="middle">20%</text>
+<line x1="465.0" x2="465.0" y1="42" y2="262" stroke="#E7E2D7" stroke-width="1"/>
+<text x="465.0" y="280" font-size="12" fill="#54595E" text-anchor="middle">30%</text>
+<line x1="553.3" x2="553.3" y1="42" y2="262" stroke="#E7E2D7" stroke-width="1"/>
+<text x="553.3" y="280" font-size="12" fill="#54595E" text-anchor="middle">40%</text>
+<line x1="641.7" x2="641.7" y1="42" y2="262" stroke="#E7E2D7" stroke-width="1"/>
+<text x="641.7" y="280" font-size="12" fill="#54595E" text-anchor="middle">50%</text>
+<line x1="730.0" x2="730.0" y1="42" y2="262" stroke="#E7E2D7" stroke-width="1"/>
+<text x="730.0" y="280" font-size="12" fill="#54595E" text-anchor="middle">60%</text>
+<text x="0" y="62" font-size="15" font-weight="600" fill="#1A2128">Greek</text>
+<text x="0" y="79" font-size="12" fill="#54595E">Perseus, First1KGreek</text>
+<line x1="336.9" x2="382.0" y1="64" y2="64" stroke="#D6D0C2" stroke-width="2" stroke-linecap="round"/>
+<g><title>Greek, commentary: 16% of citations introduced as authority</title><circle cx="336.9" cy="64" r="12" fill="transparent"/><circle cx="336.9" cy="64" r="6" fill="#2A6CA3" stroke="#F7F3EC" stroke-width="2"/></g>
+<text x="324.9" y="68" font-size="13" fill="#1A2128" text-anchor="end">16%</text>
+<g><title>Greek, polemic and dogmatic: 21% of citations introduced as authority</title><circle cx="382.0" cy="64" r="12" fill="transparent"/><circle cx="382.0" cy="64" r="6" fill="#B5792A" stroke="#F7F3EC" stroke-width="2"/></g>
+<text x="394.0" y="68" font-size="13" fill="#1A2128" text-anchor="start">21%</text>
+<text x="0" y="114" font-size="15" font-weight="600" fill="#1A2128">Greek, Migne</text>
+<text x="0" y="131" font-size="12" fill="#54595E">PG 1–25, read by Kraken</text>
+<line x1="342.2" x2="361.6" y1="116" y2="116" stroke="#D6D0C2" stroke-width="2" stroke-linecap="round"/>
+<g><title>Greek, Migne, commentary: 16% of citations introduced as authority</title><circle cx="342.2" cy="116" r="12" fill="transparent"/><circle cx="342.2" cy="116" r="6" fill="#2A6CA3" stroke="#F7F3EC" stroke-width="2"/></g>
+<text x="330.2" y="120" font-size="13" fill="#1A2128" text-anchor="end">16%</text>
+<g><title>Greek, Migne, polemic and dogmatic: 18% of citations introduced as authority</title><circle cx="361.6" cy="116" r="12" fill="transparent"/><circle cx="361.6" cy="116" r="6" fill="#B5792A" stroke="#F7F3EC" stroke-width="2"/></g>
+<text x="373.6" y="120" font-size="13" fill="#1A2128" text-anchor="start">18%</text>
+<text x="0" y="166" font-size="15" font-weight="600" fill="#1A2128">Latin</text>
+<text x="0" y="183" font-size="12" fill="#54595E">Patrologia Latina</text>
+<line x1="374.0" x2="452.6" y1="168" y2="168" stroke="#D6D0C2" stroke-width="2" stroke-linecap="round"/>
+<g><title>Latin, commentary: 20% of citations introduced as authority</title><circle cx="374.0" cy="168" r="12" fill="transparent"/><circle cx="374.0" cy="168" r="6" fill="#2A6CA3" stroke="#F7F3EC" stroke-width="2"/></g>
+<text x="362.0" y="172" font-size="13" fill="#1A2128" text-anchor="end">20%</text>
+<g><title>Latin, polemic and dogmatic: 29% of citations introduced as authority</title><circle cx="452.6" cy="168" r="12" fill="transparent"/><circle cx="452.6" cy="168" r="6" fill="#B5792A" stroke="#F7F3EC" stroke-width="2"/></g>
+<text x="464.6" y="172" font-size="13" fill="#1A2128" text-anchor="start">29%</text>
+<text x="0" y="218" font-size="15" font-weight="600" fill="#1A2128">Syriac</text>
+<text x="0" y="235" font-size="12" fill="#54595E">Digital Syriac Corpus</text>
+<line x1="339.6" x2="645.2" y1="220" y2="220" stroke="#D6D0C2" stroke-width="2" stroke-linecap="round"/>
+<g><title>Syriac, commentary: 16% of citations introduced as authority</title><circle cx="339.6" cy="220" r="12" fill="transparent"/><circle cx="339.6" cy="220" r="6" fill="#2A6CA3" stroke="#F7F3EC" stroke-width="2"/></g>
+<text x="327.6" y="224" font-size="13" fill="#1A2128" text-anchor="end">16%</text>
+<g><title>Syriac, polemic and dogmatic: 50% of citations introduced as authority</title><circle cx="645.2" cy="220" r="12" fill="transparent"/><circle cx="645.2" cy="220" r="6" fill="#B5792A" stroke="#F7F3EC" stroke-width="2"/></g>
+<text x="657.2" y="224" font-size="13" fill="#1A2128" text-anchor="start">50%</text>
+</svg>
+<details class="tv"><summary>Table</summary><table><thead><tr><th>Corpus</th><th class="r">Commentary</th><th class="r">Polemic and dogmatic</th></tr></thead><tbody>
+<tr><td>Greek (Perseus, First1KGreek)</td><td class="r">16%</td><td class="r">21%</td></tr>
+<tr><td>Greek, Migne (PG 1–25, read by Kraken)</td><td class="r">16%</td><td class="r">18%</td></tr>
+<tr><td>Latin (Patrologia Latina)</td><td class="r">20%</td><td class="r">29%</td></tr>
+<tr><td>Syriac (Digital Syriac Corpus)</td><td class="r">16%</td><td class="r">50%</td></tr>
+</tbody></table></details>
+<!-- /chart:authority -->
+  </div>
+  <p>In every corpus, commentary introduces Scripture as authority least, and polemic and dogmatic work most. In Latin the order holds in every century from the fourth to the thirteenth, the most stable result of the study. A commentator does not need to authorize the text he is commenting on. A controversialist does. Syriac shows it most sharply: Aphrahat’s <em>Demonstrations</em> have the highest citation rate in the corpus, and half of their quotations come with a formula.</p>
+  <h3>The rabbis sort by argument, not by form</h3>
+  <p>Rabbinic texts have no commentary-and-polemic split, but the same measure gives a clean order. It runs from legal argument to preaching:</p>
+  <div class="chart">
+<!-- chart:rabbinic -->
+<svg viewBox="0 0 760 230" width="100%" role="img" aria-labelledby="ch-rab-t" font-family="Inter, system-ui, sans-serif">
+<title id="ch-rab-t">Share of citations introduced as authority across the rabbinic genres</title>
+<line x1="200.0" x2="200.0" y1="8" y2="208" stroke="#E7E2D7" stroke-width="1"/>
+<text x="200.0" y="226" font-size="12" fill="#54595E" text-anchor="middle">0%</text>
+<line x1="288.3" x2="288.3" y1="8" y2="208" stroke="#E7E2D7" stroke-width="1"/>
+<text x="288.3" y="226" font-size="12" fill="#54595E" text-anchor="middle">10%</text>
+<line x1="376.7" x2="376.7" y1="8" y2="208" stroke="#E7E2D7" stroke-width="1"/>
+<text x="376.7" y="226" font-size="12" fill="#54595E" text-anchor="middle">20%</text>
+<line x1="465.0" x2="465.0" y1="8" y2="208" stroke="#E7E2D7" stroke-width="1"/>
+<text x="465.0" y="226" font-size="12" fill="#54595E" text-anchor="middle">30%</text>
+<line x1="553.3" x2="553.3" y1="8" y2="208" stroke="#E7E2D7" stroke-width="1"/>
+<text x="553.3" y="226" font-size="12" fill="#54595E" text-anchor="middle">40%</text>
+<line x1="641.7" x2="641.7" y1="8" y2="208" stroke="#E7E2D7" stroke-width="1"/>
+<text x="641.7" y="226" font-size="12" fill="#54595E" text-anchor="middle">50%</text>
+<line x1="730.0" x2="730.0" y1="8" y2="208" stroke="#E7E2D7" stroke-width="1"/>
+<text x="730.0" y="226" font-size="12" fill="#54595E" text-anchor="middle">60%</text>
+<text x="0" y="17" font-size="14" font-weight="600" fill="#1A2128">Talmud</text>
+<text x="0" y="32" font-size="11.5" fill="#54595E">Bavli, Yerushalmi</text>
+<g><title>Talmud: 56% of 2,620,038 words’ citations introduced as authority</title><path d="M200,12 h490.7 a4,4 0 0 1 4,4 v12 a4,4 0 0 1 -4,4 h-490.7 z" fill="#2C3E4A"/></g>
+<text x="702.7" y="27" font-size="13" fill="#1A2128">56%</text>
+<text x="0" y="57" font-size="14" font-weight="600" fill="#1A2128">Halakhic midrash</text>
+<text x="0" y="72" font-size="11.5" fill="#54595E">Mekhilta, Sifra, Sifre</text>
+<g><title>Halakhic midrash: 46% of 480,336 words’ citations introduced as authority</title><path d="M200,52 h403.2 a4,4 0 0 1 4,4 v12 a4,4 0 0 1 -4,4 h-403.2 z" fill="#2C3E4A"/></g>
+<text x="615.2" y="67" font-size="13" fill="#1A2128">46%</text>
+<text x="0" y="97" font-size="14" font-weight="600" fill="#1A2128">Law codes</text>
+<text x="0" y="112" font-size="11.5" fill="#54595E">Mishnah, Tosefta</text>
+<g><title>Law codes: 43% of 487,305 words’ citations introduced as authority</title><path d="M200,92 h373.2 a4,4 0 0 1 4,4 v12 a4,4 0 0 1 -4,4 h-373.2 z" fill="#2C3E4A"/></g>
+<text x="585.2" y="107" font-size="13" fill="#1A2128">43%</text>
+<text x="0" y="137" font-size="14" font-weight="600" fill="#1A2128">Exegetical midrash</text>
+<text x="0" y="152" font-size="11.5" fill="#54595E">Bereshit Rabbah and others</text>
+<g><title>Exegetical midrash: 40% of 272,361 words’ citations introduced as authority</title><path d="M200,132 h348.5 a4,4 0 0 1 4,4 v12 a4,4 0 0 1 -4,4 h-348.5 z" fill="#2C3E4A"/></g>
+<text x="560.5" y="147" font-size="13" fill="#1A2128">40%</text>
+<text x="0" y="177" font-size="14" font-weight="600" fill="#1A2128">Homiletic midrash</text>
+<text x="0" y="192" font-size="11.5" fill="#54595E">Vayikra Rabbah, Pesikta</text>
+<g><title>Homiletic midrash: 30% of 133,516 words’ citations introduced as authority</title><path d="M200,172 h264.5 a4,4 0 0 1 4,4 v12 a4,4 0 0 1 -4,4 h-264.5 z" fill="#2C3E4A"/></g>
+<text x="476.5" y="187" font-size="13" fill="#1A2128">30%</text>
+</svg>
+<details class="tv"><summary>Table</summary><table><thead><tr><th>Genre</th><th class="r">Words</th><th class="r">Citations per 1,000 words</th><th class="r">Introduced as authority</th><th class="r">No formula</th></tr></thead><tbody>
+<tr><td>Talmud</td><td class="r">2,620,038</td><td class="r">3.2</td><td class="r">56%</td><td class="r">28%</td></tr>
+<tr><td>Halakhic midrash</td><td class="r">480,336</td><td class="r">10.7</td><td class="r">46%</td><td class="r">38%</td></tr>
+<tr><td>Law codes</td><td class="r">487,305</td><td class="r">1.8</td><td class="r">43%</td><td class="r">47%</td></tr>
+<tr><td>Exegetical midrash</td><td class="r">272,361</td><td class="r">12.8</td><td class="r">40%</td><td class="r">42%</td></tr>
+<tr><td>Homiletic midrash</td><td class="r">133,516</td><td class="r">12.8</td><td class="r">30%</td><td class="r">61%</td></tr>
+</tbody></table></details>
+<!-- /chart:rabbinic -->
+  </div>
+  <p>The halakhic midrashim go through the Torah verse by verse, as a commentary does, yet they sit with the Talmud, because their purpose is legal argument. The homiletic midrashim weave 61% of their verses in with no formula at all. The halakhic midrashim also talk most about <em>how</em> to read: “this teaches,” “I would have understood,” “from here,” the rules of inference, about ten times per 1,000 words: three times the Talmud’s rate, and six times the law codes’.</p>
+  <h3>Arguing from Scripture, and talking about how to read it</h3>
+  <p>These are two different things, and the count separates them. In the <em>Orations against the Arians</em>, Athanasius cites Scripture 8 to 11 times per 1,000 words but names a sense of Scripture (letter, allegory, anagogy, <em>theōria</em>) only 0.04 to 0.10 times: a tenth of Origen’s rate, in Origen’s commentaries and in his polemic alike. Yet Athanasius talks about what words <em>mean</em> more than Origen does (“signifies,” “shows,” “that is”), and most of all in <em>De decretis</em>, the defence of the words of the Nicene creed. The dogmatic use of Scripture is an argument about meaning, not about levels.</p>
+  <p>The opposite pole is Pseudo-Dionysius. The <em>Celestial</em> and <em>Ecclesiastical Hierarchy</em> name the senses 3.5 to 4 times per 1,000 words, the highest of any Greek work, and barely cite at all. Talk about symbolic reading can live almost apart from quotation.</p>
+  <div class="card note">Quotations are found by matching five-word sequences against the Bible in each language: the Septuagint and Greek New Testament, the Clementine Vulgate, the Peshitta, the Hebrew Bible, and the Sahidic and Bohairic Coptic. Allusion escapes this, and verse homilies and the rabbinic habit of quoting three words and writing “etc.” defeat it, so the Syriac, Hebrew and Coptic rates are floors. Compare shares within a language more than across. The Coptic corpus has no commentary or polemic, so it is not in the chart.</div>
+</section>
+
+<section>
+  <p class="eyebrow">7 · Beyond Greek and Latin</p>
+  <h2>The Greek names of the senses did not travel east</h2>
+  <p class="lead">Latin took over Origen’s words for the senses. Did the other languages of the early Church? Syriac and Coptic both borrowed Greek words freely, so a loan should be easy to find if it was there.</p>
+  <div class="chart">
+<!-- chart:loans -->
+<svg viewBox="0 0 760 356" width="100%" role="img" aria-labelledby="ch-loan-t" font-family="Inter, system-ui, sans-serif">
+<title id="ch-loan-t">The Greek names of the senses, per 100,000 words, in Greek, Latin, Syriac and Coptic</title>
+<text x="240.0" y="16" font-size="14" font-weight="600" fill="#1A2128" text-anchor="middle">Greek</text>
+<text x="240.0" y="32" font-size="11.5" fill="#54595E" text-anchor="middle">PG 1–25</text>
+<text x="380.0" y="16" font-size="14" font-weight="600" fill="#1A2128" text-anchor="middle">Latin</text>
+<text x="380.0" y="32" font-size="11.5" fill="#54595E" text-anchor="middle">works to 600</text>
+<text x="520.0" y="16" font-size="14" font-weight="600" fill="#1A2128" text-anchor="middle">Syriac</text>
+<text x="520.0" y="32" font-size="11.5" fill="#54595E" text-anchor="middle">to the 13th c.</text>
+<text x="660.0" y="16" font-size="14" font-weight="600" fill="#1A2128" text-anchor="middle">Coptic</text>
+<text x="660.0" y="32" font-size="11.5" fill="#54595E" text-anchor="middle">Sahidic, open texts</text>
+<line x1="0" x2="760" y1="93" y2="93" stroke="#E7E2D7" stroke-width="1"/>
+<text x="0" y="67" font-size="16" font-style="italic" fill="#1A2128" font-family="EB Garamond, Georgia, serif">allēgoria</text>
+<text x="0" y="83" font-size="11.5" fill="#54595E">allegory</text>
+<g><title>allēgoria in Greek: 299 hits, 7.2 per 100,000 words</title><circle cx="218.0" cy="68" r="12.0" fill="transparent"/><circle cx="218.0" cy="68" r="8.3" fill="#2A6CA3" stroke="#F7F3EC" stroke-width="2"/></g>
+<text x="242.0" y="72" font-size="13" fill="#1A2128">7.2</text>
+<g><title>allēgoria in Latin: 462 hits, 2.4 per 100,000 words</title><circle cx="358.0" cy="68" r="12.0" fill="transparent"/><circle cx="358.0" cy="68" r="4.8" fill="#2A6CA3" stroke="#F7F3EC" stroke-width="2"/></g>
+<text x="382.0" y="72" font-size="13" fill="#1A2128">2.4</text>
+<g><title>allēgoria in Syriac: 0 hits, 0.0 per 100,000 words</title><circle cx="498.0" cy="68" r="5" fill="none" stroke="#B9B2A3" stroke-width="1.5"/></g>
+<text x="510.0" y="72" font-size="13" fill="#54595E">none</text>
+<g><title>allēgoria in Coptic: 0 hits, 0.0 per 100,000 words</title><circle cx="638.0" cy="68" r="5" fill="none" stroke="#B9B2A3" stroke-width="1.5"/></g>
+<text x="650.0" y="72" font-size="13" fill="#54595E">none</text>
+<line x1="0" x2="760" y1="143" y2="143" stroke="#E7E2D7" stroke-width="1"/>
+<text x="0" y="117" font-size="16" font-style="italic" fill="#1A2128" font-family="EB Garamond, Georgia, serif">tropologia</text>
+<text x="0" y="133" font-size="11.5" fill="#54595E">tropology</text>
+<g><title>tropologia in Greek: 99 hits, 2.4 per 100,000 words</title><circle cx="218.0" cy="118" r="12.0" fill="transparent"/><circle cx="218.0" cy="118" r="4.8" fill="#2A6CA3" stroke="#F7F3EC" stroke-width="2"/></g>
+<text x="242.0" y="122" font-size="13" fill="#1A2128">2.4</text>
+<g><title>tropologia in Latin: 219 hits, 1.1 per 100,000 words</title><circle cx="358.0" cy="118" r="12.0" fill="transparent"/><circle cx="358.0" cy="118" r="3.5" fill="#2A6CA3" stroke="#F7F3EC" stroke-width="2"/></g>
+<text x="382.0" y="122" font-size="13" fill="#1A2128">1.1</text>
+<g><title>tropologia in Syriac: 0 hits, 0.0 per 100,000 words</title><circle cx="498.0" cy="118" r="5" fill="none" stroke="#B9B2A3" stroke-width="1.5"/></g>
+<text x="510.0" y="122" font-size="13" fill="#54595E">none</text>
+<g><title>tropologia in Coptic: 0 hits, 0.0 per 100,000 words</title><circle cx="638.0" cy="118" r="5" fill="none" stroke="#B9B2A3" stroke-width="1.5"/></g>
+<text x="650.0" y="122" font-size="13" fill="#54595E">none</text>
+<line x1="0" x2="760" y1="193" y2="193" stroke="#E7E2D7" stroke-width="1"/>
+<text x="0" y="167" font-size="16" font-style="italic" fill="#1A2128" font-family="EB Garamond, Georgia, serif">anagōgē</text>
+<text x="0" y="183" font-size="11.5" fill="#54595E">anagogy</text>
+<g><title>anagōgē in Greek: 220 hits, 5.3 per 100,000 words</title><circle cx="218.0" cy="168" r="12.0" fill="transparent"/><circle cx="218.0" cy="168" r="7.1" fill="#2A6CA3" stroke="#F7F3EC" stroke-width="2"/></g>
+<text x="242.0" y="172" font-size="13" fill="#1A2128">5.3</text>
+<g><title>anagōgē in Latin: 94 hits, 0.5 per 100,000 words</title><circle cx="358.0" cy="168" r="12.0" fill="transparent"/><circle cx="358.0" cy="168" r="3.5" fill="#2A6CA3" stroke="#F7F3EC" stroke-width="2"/></g>
+<text x="382.0" y="172" font-size="13" fill="#1A2128">0.5</text>
+<g><title>anagōgē in Syriac: 0 hits, 0.0 per 100,000 words</title><circle cx="498.0" cy="168" r="5" fill="none" stroke="#B9B2A3" stroke-width="1.5"/></g>
+<text x="510.0" y="172" font-size="13" fill="#54595E">none</text>
+<g><title>anagōgē in Coptic: 0 hits, 0.0 per 100,000 words</title><circle cx="638.0" cy="168" r="5" fill="none" stroke="#B9B2A3" stroke-width="1.5"/></g>
+<text x="650.0" y="172" font-size="13" fill="#54595E">none</text>
+<line x1="0" x2="760" y1="243" y2="243" stroke="#E7E2D7" stroke-width="1"/>
+<text x="0" y="217" font-size="16" font-style="italic" fill="#1A2128" font-family="EB Garamond, Georgia, serif">historia</text>
+<text x="0" y="233" font-size="11.5" fill="#54595E">history</text>
+<g><title>historia in Greek: 916 hits, 22.2 per 100,000 words</title><circle cx="218.0" cy="218" r="14.5" fill="transparent"/><circle cx="218.0" cy="218" r="14.5" fill="#2A6CA3" stroke="#F7F3EC" stroke-width="2"/></g>
+<text x="242.0" y="222" font-size="13" fill="#1A2128">22.2</text>
+<g><title>historia in Latin: 1,939 hits, 10.1 per 100,000 words</title><circle cx="358.0" cy="218" r="12.0" fill="transparent"/><circle cx="358.0" cy="218" r="9.8" fill="#2A6CA3" stroke="#F7F3EC" stroke-width="2"/></g>
+<text x="382.0" y="222" font-size="13" fill="#1A2128">10.1</text>
+<g><title>historia in Syriac: 0 hits, 0.0 per 100,000 words</title><circle cx="498.0" cy="218" r="5" fill="none" stroke="#B9B2A3" stroke-width="1.5"/></g>
+<text x="510.0" y="222" font-size="13" fill="#54595E">none</text>
+<g><title>historia in Coptic: 0 hits, 0.0 per 100,000 words</title><circle cx="638.0" cy="218" r="5" fill="none" stroke="#B9B2A3" stroke-width="1.5"/></g>
+<text x="650.0" y="222" font-size="13" fill="#54595E">none</text>
+<line x1="0" x2="760" y1="293" y2="293" stroke="#E7E2D7" stroke-width="1"/>
+<text x="0" y="267" font-size="16" font-style="italic" fill="#1A2128" font-family="EB Garamond, Georgia, serif">theōria</text>
+<text x="0" y="283" font-size="11.5" fill="#54595E">contemplation</text>
+<g><title>theōria in Greek: 656 hits, 15.9 per 100,000 words</title><circle cx="218.0" cy="268" r="12.3" fill="transparent"/><circle cx="218.0" cy="268" r="12.3" fill="#2A6CA3" stroke="#F7F3EC" stroke-width="2"/></g>
+<text x="242.0" y="272" font-size="13" fill="#1A2128">15.9</text>
+<g><title>theōria in Latin: 30 hits, 0.2 per 100,000 words</title><circle cx="358.0" cy="268" r="12.0" fill="transparent"/><circle cx="358.0" cy="268" r="3.5" fill="#2A6CA3" stroke="#F7F3EC" stroke-width="2"/></g>
+<text x="382.0" y="272" font-size="13" fill="#1A2128">0.2</text>
+<g><title>theōria in Syriac: 222 hits, 10.8 per 100,000 words</title><circle cx="498.0" cy="268" r="12.0" fill="transparent"/><circle cx="498.0" cy="268" r="10.1" fill="#2A6CA3" stroke="#F7F3EC" stroke-width="2"/></g>
+<text x="522.0" y="272" font-size="13" fill="#1A2128">10.8</text>
+<g><title>theōria in Coptic: 50 hits, 17.7 per 100,000 words</title><circle cx="638.0" cy="268" r="13.0" fill="transparent"/><circle cx="638.0" cy="268" r="13.0" fill="#2A6CA3" stroke="#F7F3EC" stroke-width="2"/></g>
+<text x="662.0" y="272" font-size="13" fill="#1A2128">17.7</text>
+<line x1="0" x2="760" y1="343" y2="343" stroke="#E7E2D7" stroke-width="1"/>
+<text x="0" y="317" font-size="16" font-style="italic" fill="#1A2128" font-family="EB Garamond, Georgia, serif">typos</text>
+<text x="0" y="333" font-size="11.5" fill="#54595E">type</text>
+<g><title>typos in Greek: 609 hits, 14.7 per 100,000 words</title><circle cx="218.0" cy="318" r="12.0" fill="transparent"/><circle cx="218.0" cy="318" r="11.8" fill="#2A6CA3" stroke="#F7F3EC" stroke-width="2"/></g>
+<text x="242.0" y="322" font-size="13" fill="#1A2128">14.7</text>
+<g><title>typos in Latin: 795 hits, 4.2 per 100,000 words</title><circle cx="358.0" cy="318" r="12.0" fill="transparent"/><circle cx="358.0" cy="318" r="6.3" fill="#2A6CA3" stroke="#F7F3EC" stroke-width="2"/></g>
+<text x="382.0" y="322" font-size="13" fill="#1A2128">4.2</text>
+<g><title>typos in Syriac: 350 hits, 17.0 per 100,000 words</title><circle cx="498.0" cy="318" r="12.7" fill="transparent"/><circle cx="498.0" cy="318" r="12.7" fill="#2A6CA3" stroke="#F7F3EC" stroke-width="2"/></g>
+<text x="522.0" y="322" font-size="13" fill="#1A2128">17.0</text>
+<g><title>typos in Coptic: 96 hits, 34.0 per 100,000 words</title><circle cx="638.0" cy="318" r="18.0" fill="transparent"/><circle cx="638.0" cy="318" r="18.0" fill="#2A6CA3" stroke="#F7F3EC" stroke-width="2"/></g>
+<text x="662.0" y="322" font-size="13" fill="#1A2128">34.0</text>
+</svg>
+<details class="tv"><summary>Table</summary><table><thead><tr><th>Word</th><th class="r">Greek</th><th class="r">Latin</th><th class="r">Syriac</th><th class="r">Coptic</th></tr></thead><tbody>
+<tr><td><em>allēgoria</em> (allegory)</td><td class="r">7.2 <span class="note">(299)</span></td><td class="r">2.4 <span class="note">(462)</span></td><td class="r">0.0 <span class="note">(0)</span></td><td class="r">0.0 <span class="note">(0)</span></td></tr>
+<tr><td><em>tropologia</em> (tropology)</td><td class="r">2.4 <span class="note">(99)</span></td><td class="r">1.1 <span class="note">(219)</span></td><td class="r">0.0 <span class="note">(0)</span></td><td class="r">0.0 <span class="note">(0)</span></td></tr>
+<tr><td><em>anagōgē</em> (anagogy)</td><td class="r">5.3 <span class="note">(220)</span></td><td class="r">0.5 <span class="note">(94)</span></td><td class="r">0.0 <span class="note">(0)</span></td><td class="r">0.0 <span class="note">(0)</span></td></tr>
+<tr><td><em>historia</em> (history)</td><td class="r">22.2 <span class="note">(916)</span></td><td class="r">10.1 <span class="note">(1,939)</span></td><td class="r">0.0 <span class="note">(0)</span></td><td class="r">0.0 <span class="note">(0)</span></td></tr>
+<tr><td><em>theōria</em> (contemplation)</td><td class="r">15.9 <span class="note">(656)</span></td><td class="r">0.2 <span class="note">(30)</span></td><td class="r">10.8 <span class="note">(222)</span></td><td class="r">17.7 <span class="note">(50)</span></td></tr>
+<tr><td><em>typos</em> (type)</td><td class="r">14.7 <span class="note">(609)</span></td><td class="r">4.2 <span class="note">(795)</span></td><td class="r">17.0 <span class="note">(350)</span></td><td class="r">34.0 <span class="note">(96)</span></td></tr>
+</tbody></table><p class="note">Hits per 100,000 words (raw count in brackets). Words: Greek 4,134,450; Latin 19,145,319; Syriac 2,061,084; Coptic 282,311.</p></details>
+<!-- /chart:loans -->
+  </div>
+  <p>Syriac and Coptic took two words: <em>typos</em>, the type, and <em>theōria</em>, contemplation. They took none of <em>allēgoria</em>, <em>tropologia</em>, <em>anagōgē</em> or <em>historia</em>, not once in either corpus, though every spelling was searched. In both, <em>theōria</em> is a monastic and hagiographic word, not an exegetical one: Isaac of Nineveh uses it often, the Syriac commentators hardly at all.</p>
+  <p>Syriac names the higher reading in its own words: <em>rāzā</em>, mystery or symbol (71 times per 100,000 words), “mystically,” “spiritually.” The letter is <em>pagrānāʾit</em>, “bodily.” Like Origen’s Greek, it sets the letter against a single higher reading, and no tropology or anagogy exists to count. (Coptic’s types are mostly one book: <em>Pistis Sophia</em> has 66 of its 96, and as far as a count can show they belong to its picture of the heavens, not to a way of reading.)</p>
+  <h3>The rabbis named the activity, not the level</h3>
+  <p>Rabbinic Hebrew before 600 has a word for the plain sense, <em>peshuto</em>, and uses it rarely: 31 times in four million words. It has no word for a higher sense at all. What it names is the activity: the <em>derash</em> family (to search out, to expound) appears 1,411 times, over twice as often as every sense term together. Figure lives in the parable (“a parable: to what is the matter like?”), which clusters in the midrashim. The later fourfold PaRDeS (<em>peshat</em>, <em>remez</em>, <em>derash</em>, <em>sod</em>) is thirteenth-century. Here it is the control, and it is absent.</p>
+  <p>Outside Latin, then, every corpus measured sets a letter against one higher reading, or against an activity of reading. The fourfold grid looks Latin.</p>
+  <div class="card note">The word lists for Syriac, Hebrew and Aramaic, and Coptic were fixed after a single frequency count, before any result was read, and are provisional until readers of each language review them. Greek is the Kraken reading of <span style="font-style:normal">Patrologia Graeca</span> 1–25; Latin is the works of the <span style="font-style:normal">Patrologia Latina</span> dated to 600 or before; Syriac and Coptic include some later works. <em>Historia</em> also means simply “history” or “story,” so its Greek and Latin figures are upper bounds.</div>
 </section>
 
 <section>
   <p class="eyebrow">Method</p>
   <h2>How this was made</h2>
-  <p>Everything above was computed, not read by a language model: the Corpus Corporum transcription of the PL (5,276 works), the Clementine Vulgate, and a citation spine with three streams. The streams are Migne’s parenthetical citations, rare five-word sequences shared with the Vulgate, and ordered word pairs for looser wording. De Lubac’s footnotes were transcribed into a ledger. Only aggregate counts are published here. The Greek is Migne’s <span style="font-style:normal">Patrologia Graeca</span>, read from public-domain scans by a handwriting-recognition model (Kraken) running locally.</p>
+  <p>Everything above was computed, not read by a language model: the Corpus Corporum transcription of the PL (5,276 works), the Clementine Vulgate, and a citation spine with three streams. The streams are Migne’s parenthetical citations, rare five-word sequences shared with the Vulgate, and ordered word pairs for looser wording. De Lubac’s footnotes were transcribed into a ledger. Only aggregate counts are published here. The Greek is Migne’s <span style="font-style:normal">Patrologia Graeca</span>, read from public-domain scans by a handwriting-recognition model (Kraken) running locally, with the clean Greek of Perseus and First1KGreek as a check. The Syriac, rabbinic and Coptic texts are openly licensed digital editions, listed below. For every language the word lists were frozen before the first result was read and are not tuned after.</p>
   <p>Liturgical and formulaic uses of Scripture (“in the name of the Father, and of the Son…”, the doxologies, the versicles of the office) are counted, not excluded. Scripture was prayed before it was studied, and the line between the two is a modern one. Each such use is tagged, so a reader can set it aside, or study it.</p>
-  <p class="note">These are preliminary findings. The Greek Fathers are read only for Origen so far, and the 11 uncited passages await a reader. Numbers will move.</p>
+  <p class="note">These are preliminary findings. The Greek Fathers are read through volume 27 so far, the 11 uncited passages await a reader, and the Syriac, Hebrew and Coptic word lists await review. Numbers will move.</p>
 </section>
 </main>
 
 <footer><div class="wrap">
-  Scriptura is a Wroot Press research project. Findings and annotations © Wroot Press, <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>. Old Latin manuscripts of John: <a href="https://itseeweb.cal.bham.ac.uk/iohannes/">Vetus Latina Iohannes</a>, IGNTP, CC BY 4.0. Sabatier (1743–49) and the Clementine Vulgate are in the public domain. Patrologia Latina text: <a href="https://mlat.uzh.ch">Corpus Corporum</a>, Universität Zürich. Patrologia Graeca: public-domain scans at the Internet Archive.
+  Scriptura is a Wroot Press research project. Findings and annotations © Wroot Press, <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>. Old Latin manuscripts of John: <a href="https://itseeweb.cal.bham.ac.uk/iohannes/">Vetus Latina Iohannes</a>, IGNTP, CC BY 4.0. Sabatier (1743–49) and the Clementine Vulgate are in the public domain. Patrologia Latina text: <a href="https://mlat.uzh.ch">Corpus Corporum</a>, Universität Zürich. Patrologia Graeca: public-domain scans at the Internet Archive. Greek: <a href="https://www.perseus.tufts.edu">Perseus</a> and <a href="https://opengreekandlatin.github.io/First1KGreek/">First1KGreek</a>, CC BY-SA. Syriac: <a href="https://syriaccorpus.org">Digital Syriac Corpus</a>, CC BY 4.0; Peshitta Old Testament, ETCBC, MIT licence. Rabbinic texts: <a href="https://www.sefaria.org">Sefaria</a>, openly licensed editions only, and <a href="https://he.wikisource.org">Hebrew Wikisource</a>, CC BY-SA. Coptic: <a href="https://copticscriptorium.org">Coptic Scriptorium</a>, CC BY and CC BY-SA. The Sahidic New Testament used for matching is <em>Sahidica</em>, © 2000–2006 J Warren Wells; it served only as a matching index and none of its text is published here.
 </div></footer>
 </body>
 </html>
