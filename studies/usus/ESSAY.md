@@ -114,8 +114,8 @@ authority more often than commentators do.
 | Syriac | 16% | 50% |
 
 In every corpus, commentary is below polemic. It is the lowest of all the genres in Latin and in
-Syriac, tied for lowest in the clean Greek texts, and second-lowest in Migne's Greek, where the
-histories and lives of saints cite as authority still less (13%). The gap is modest in Greek and
+Syriac, tied for lowest in the clean Greek texts, and, of the genres with more than one work, second-lowest in Migne's
+Greek, where the histories and lives of saints cite as authority still less (13%). The gap is modest in Greek and
 wide in Latin and Syriac.
 
 In Latin there is enough text to divide by century. In the five centuries where both genres have
@@ -241,7 +241,8 @@ in his commentaries (0.75 to 1.20), and just as often in *Against Celsus* (0.90)
 a pagan philosopher. Clement of Alexandria's *Stromata* run at 1.07 (his *Protrepticus*, an appeal to pagans
 that hardly reads Scripture closely, at 0.21). Eusebius, Origen's heir at Caesarea, runs at 0.45 to
 0.78 in his apologetic, theological and historical prose and at 1.09 in his *Prophetic Extracts*;
-only his speeches and life of Constantine, which are hardly about Scripture, fall to 0.1–0.3. Against them stands Justin's *Dialogue
+his commentary on the Psalms runs at 0.42, and his speeches and life of Constantine, his
+*Theophany* and his *Martyrs of Palestine* fall to 0.1–0.3. Against them stands Justin's *Dialogue
 with Trypho*, which cites Scripture as densely as many commentaries (17.4 times per thousand words) and names a sense 0.17 times. Justin argues over
 the Old Testament at great length without a theory of its senses.[^13]
 
@@ -279,8 +280,8 @@ Syriac and Coptic both borrowed Greek words freely, so if those words travelled 
 they should be easy to find. They are not there.
 
 - **Syriac took two of the words**: *typos*, the type, and *theōria*, contemplation. **Coptic took
-  those two and the adjective *pneumatikos*, "spiritual"**, and, almost all in one Gnostic book, the
-  *Pistis Sophia*, *symbolon* and *ainigma*. Neither corpus has *allēgoria*, *tropologia*, *anagōgē*
+  those two and the adjective *pneumatikos*, "spiritual"**, with a handful of *ainigma*, riddle, and six of
+  *symbolon*, all six in one Gnostic book, the *Pistis Sophia*. Neither corpus has *allēgoria*, *tropologia*, *anagōgē*
   or *historia*, under any spelling. In both,
   *theōria* is a monastic and hagiographic word, not an exegetical one: Isaac of Nineveh uses it
   often, the Syriac commentators hardly at all.
