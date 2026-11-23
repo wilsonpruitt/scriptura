@@ -183,7 +183,7 @@ in*). Rates are close to, and slightly above, true quotation.
 - **The title rule misfiles some works** (Rupert above; Gregory's *Dialogi* as "dialog" → polemic).
   The full title → genre list is in `usus-latin-works.tsv` for checking.
 
-## 3. Greek PG volumes read by Kraken: PG 1–31 (2026-11-15, PG 26–31 added 2026-11-16, no tokens)
+## 3. Greek PG volumes read by Kraken: PG 1–82 (2026-11-15, PG 26–31 added 2026-11-16, PG 32–82 added 2026-11-23, no tokens)
 
 **Method.** `scripts/usus_pg.py`.
 - **Works are found mechanically from the running heads.** On each page, the less frequent of the two
@@ -192,7 +192,7 @@ in*). Rates are close to, and slightly above, true quotation.
   run.
 - **Text:** Kraken, through the census_gr lexicon filter.
 - **Measures and lists:** as section 1.
-- **Size:** PG 1–25: 296 work segments, 4.08M Greek words, 38,291 citations. PG 1–30, repeated scan pages dropped: 385, 5.05M, 51,198. PG 1–31: 431, 5.31M, 54,966.
+- **Size:** PG 1–25: 296 work segments, 4.08M Greek words, 38,291 citations. PG 1–30, repeated scan pages dropped: 385, 5.05M, 51,198. PG 1–31: 431, 5.31M, 54,966. PG 1–82 (eleven tomes not on archive.org, so not read: 67–69, 71–76, 78–79): 1,065, 13.95M, 128,181.
 - **Tables:** `census/usus-pg-{works,genre}.tsv`.
 
 **Validation: Kraken OCR of Migne against clean critical text.** Where a work is in both, the
@@ -320,6 +320,65 @@ no formula window was added (still 9).
 - **Sense terms (census_gr):** no τροπολογ- and no ἀλληγορ- in PG 31's 260K words; θεωρία 24 and
   πνευματικός 105 (broad terms, not read here for sense). Basil's eight τροπολογ- (PG 29–30) are the
   whole of it.
+
+### PG 32–82 added (2026-11-23, no tokens)
+
+Rerun of `usus_pg.py` and `census_gr.py` over everything Kraken has read: **1,065 work segments,
+13.95M Greek words, 128,181 citations**, so the Greek run is now 2.6 times its PG 1–31 size. The new
+volumes run from Basil's letters (PG 32), Cyril of Jerusalem (33), Macarius and Palladius (34),
+Gregory of Nazianzus (35–38), Didymus (39), Asterius, Nemesius and others (40), Epiphanius (41–43),
+Gregory of Nyssa (44–46) and Chrysostom (47–64), through the mixed fifth-century volumes (65–66,
+with Theodore of Mopsuestia in 66), to Cyril of Alexandria (70, 77) and Theodoret (80–82). Contents
+are as the running heads show them.
+
+**The gap in the run.** Eleven tomes have no archive.org scan, so Kraken skipped them: PG 67–69,
+71–76 and 78–79. They hold most of Cyril of Alexandria and the church historians, so Cyril is
+counted only from PG 70 (Isaiah) and PG 77 (letters, Paschal homilies and the *Collectanea*).
+
+**Pooled authority share (`usus-pg-genre.tsv`):** commentary 14%, polemic-dogmatic 21% (15% and 22%
+over PG 1–31). The genre gap holds. Homily is now the second-largest genre (181 segments, 2.83M
+words, against 60 before), carried by Chrysostom; its authority share is 13%, the commentary level.
+
+**Sense terms (census_gr, `sensus/census/gr-terms.tsv`).**
+- **τροπολογ- is almost gone after Origen and Basil:** 9 in the 8.69M new words (0.1 per 100K).
+  Gregory of Nyssa has 2 (PG 44); none of the other new volumes has more than one.
+- **Theodoret prefers τροπικῶς:** 104 in PG 81 (the prophets and the Song), more than half of the
+  190 in PG 32–82.
+- **ἀλληγορ-** runs at 1.4 per 100K in the new volumes. Didymus (PG 39, 18) and the Chrysostom
+  volume PG 56 (15) have the most.
+- **ἀναγωγ-:** 126, with 33 in PG 55 (Chrysostom on the Psalms).
+
+**Three new formula windows (12 in all; 9 through PG 31).** All three are in `gr-formulas.tsv`.
+- **Gregory of Nyssa, *De vita Moysis* (PG 44 p. 191, col. ≈331):** ἱστορία, ἀναγωγή and τυπικῶς
+  together. The history of the law of the sinning soul is read "προς την αναγωγην του νοηματος".
+- **Gregory of Nyssa, *In Canticum* (PG 44 p. 488, col. ≈757):** the classic statement of names not
+  mattering. Whether one calls the reading of the Song "ἀναγωγή, τροπολογία, ἀλληγορία or anything
+  else", the name makes no difference so long as the sense profits. This is the one window in the
+  run that sets all three names side by side and declares them interchangeable.
+- **PG 61 p. 688 (col. ≈753), printed under Chrysostom (*Contra Iudaeos, in serpentem aeneum*):**
+  a warning, "φευγε τας βεβιασμενας αλληγοριας". Sometimes Scripture itself gives the eyes for
+  θεωρία, sometimes it teaches τροπολογεῖν, but where the history is laid bare one should not force
+  it. Attribution not checked; the head places it in the Chrysostom volumes, and PG 61 holds spuria.
+
+**Works worth reading next (segments over 10,000 words; not yet checked against the page):**
+- **Gregory of Nyssa, *De vita Moysis* (PG 44):** sense terms 1.66 per 1,000 but only 1.7
+  citations per 1,000 and authority 40%. A work about reading that seldom quotes. The
+  Ps.-Dionysius pattern, in a work the title rule misfiles as history-hagiography.
+- **The PG 77 *Collectanea* (pp. 584–643):** sense terms 4.76 per 1,000, the highest rate of any
+  segment over 10,000 words in the whole run, above Ps.-Dionysius (3.5–4.0). Not yet read. It could
+  be real or a segmentation artefact, and should be looked at before it is cited.
+- **Theodoret on the prophets and Paul (PG 81–82):** the densest citation in the new volumes, 20–23
+  per 1,000 and 19–25% matched Scripture. Most of them are filed as "other" by the title rule
+  (see Limits).
+- **Didymus, *De Trinitate* I–II (PG 39):** authority 29% and 41%, at 18–19 citations per 1,000.
+  This is the polemic-dogmatic pattern at commentary density.
+
+**Limits, sharpened by this run.**
+- **"other" is now 624 of 1,065 segments (6.5M words).** The title rule catches "homil", "comment"
+  and "epist", and misses most of the OCR-garbled heads ("isale", "zacharle", "quaest ingenes").
+  Read the works table, not the pooled genres, until the rule is extended.
+- **Some heads are scanner noise ("google", empty heads).** These form their own segments, as
+  before.
 
 ## 4. Syriac: the Digital Syriac Corpus (2026-11-15, no tokens)
 
