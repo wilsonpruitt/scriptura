@@ -321,6 +321,18 @@ no formula window was added (still 9).
   πνευματικός 105 (broad terms, not read here for sense). Basil's eight τροπολογ- (PG 29–30) are the
   whole of it.
 
+### Second repeated-page test (2026-12-08, no tokens)
+
+`census_gr.repeats()` now also drops a page whose word types overlap a kept page within 60 pages at Jaccard >= 0.6
+(both >= 25 types). A re-shot page is often blurred, so it agrees with its first copy at the word level but not at
+the 60% 5-gram level. The Textus PG column work found 393 such pages that the 5-gram test missed, 137,324 words
+(0.44% of the Greek text), mostly PG 39 (68 pages), PG 26 (27) and PG 160 (23); ten were checked against the plates
+(gaps 2 and 10) and every one was the same printed page twice. **Like for like on the 73 volumes of the 2026-11-23
+run:** 13,948,084 -> 13,897,650 words (-0.36%), 128,181 -> 127,597 citations (-0.46%). The census tables in this
+repo were NOT regenerated with it: a full rerun now also reads 68 volumes Kraken has added since (1,997 works,
+28.7M words, 205,816 citations through PG 161), and those have not been reviewed. Regenerate the tables, and
+update the figures above, together with the next review of the new volumes.
+
 ### PG 32–82 added (2026-11-23, no tokens)
 
 Rerun of `usus_pg.py` and `census_gr.py` over everything Kraken has read: **1,065 work segments,

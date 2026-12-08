@@ -141,13 +141,23 @@ def repeats(work):
     occur on ONE earlier kept page; pages with < 50 grams are never called repeats. Returns basenames ('p-0421')."""
     if work not in _REP:
         idx, rep = collections.defaultdict(set), set()
+        kept = []                                  # (page number, word types) of kept pages, for the second test
         for p in sorted(glob.glob(os.path.join(K, work, 'text', 'p-*.txt'))):
             w = norm(open(p, encoding='utf-8', errors='replace').read()).split()
             g = {tuple(w[j:j + 5]) for j in range(len(w) - 4)}
+            n = int(os.path.basename(p)[2:-4])
+            ty = {x for x in w if len(x) >= 3}
             if len(g) >= 50:
                 c = collections.Counter(k for x in g for k in idx[x])
                 if c and c.most_common(1)[0][1] / len(g) >= 0.6:
                     rep.add(os.path.basename(p)[:-4]); continue
+            # Second test (2026-12-08, Textus PG-FIX): a re-shot page is often blurred or skewed, so its OCR agrees
+            # with the first copy at the word-type level (Jaccard >= 0.6 against a kept page within 60 pages,
+            # both >= 25 types) but not at the 5-gram level. Plate-checked on 10 pairs (gaps 2 and 10), all
+            # the same printed page. Adds 393 pages / 137K words (0.44%) over PG 1-166.
+            if len(ty) >= 25 and any(n - m <= 60 and len(ty & t2) / len(ty | t2) >= 0.6 for m, t2 in kept if len(t2) >= 25):
+                rep.add(os.path.basename(p)[:-4]); continue
+            kept.append((n, ty))
             for x in g: idx[x].add(p)
         _REP[work] = rep
     return _REP[work]
