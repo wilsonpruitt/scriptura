@@ -183,7 +183,7 @@ in*). Rates are close to, and slightly above, true quotation.
 - **The title rule misfiles some works** (Rupert above; Gregory's *Dialogi* as "dialog" → polemic).
   The full title → genre list is in `usus-latin-works.tsv` for checking.
 
-## 3. Greek PG volumes read by Kraken: PG 1–82 (2026-11-15, PG 26–31 added 2026-11-16, PG 32–82 added 2026-11-23, no tokens)
+## 3. Greek PG volumes read by Kraken: PG 1–161 (2026-11-15, PG 26–31 added 2026-11-16, PG 32–82 added 2026-11-23, PG 83–161 added 2026-12-12, no tokens)
 
 **Method.** `scripts/usus_pg.py`.
 - **Works are found mechanically from the running heads.** On each page, the less frequent of the two
@@ -391,6 +391,30 @@ words, against 60 before), carried by Chrysostom; its authority share is 13%, th
   Read the works table, not the pooled genres, until the rule is extended.
 - **Some heads are scanner noise ("google", empty heads).** These form their own segments, as
   before.
+
+### PG 83–161 and the eleven gap tomes added (2026-12-12, no tokens)
+
+Kraken finished every PG tome it has a source for on 2026-12-12, and `usus_pg.py`, `census_gr.py`, `verses_xlang.py`
+and `site_charts.py` were rerun with both repeated-page tests. **2,241 work segments, 33.74M Greek words, 242,158
+citations** (was 1,065 / 13.95M / 128,181 for PG 1–82). PG 67–69, 71–76 and 78–79, the gap recorded below, are now
+counted. `census_gr.py` counts 34.69M words over 194 volume units and translation files, a different denominator.
+The new volumes have been read only as tables, not against the pages.
+
+**Pooled authority share (B1+B2; `usus-pg-genre.tsv`):** commentary 14% (131 segments, 3.78M words), polemic-dogmatic
+22% (117 segments, 2.43M). Through PG 82 it was 14% and 21%: the genre gap holds on more than twice the words.
+Homily is 14% (230 segments, 3.40M), still the commentary level.
+
+**Formula windows: 15** (`sensus/census/gr-formulas.tsv`), two new since the last table:
+- **PG 128 p. 40 (col. ≈71), Euthymius Zigabenus, preface to the Psalter commentary:** not every saying is to be
+  examined in one way, whether by history, prophecy, allegory or moral teaching. A real statement of method, twelfth
+  century. Read from Kraken text only.
+- **PG 143 p. 574 (col. ≈1089): do not cite as a Greek author's formula.** The running head is *Possini
+  Observationum*, a seventeenth-century editor's notes. Needs reading before it is counted.
+
+**Limits.** **"other" is now 1,403 of 2,241 segments and 18.9M of the words**, more than half. The title rule was
+already failing through PG 82 and fails worse on the Byzantine volumes, which also hold modern editorial matter
+in Greek. The pooled commentary and polemic figures rest on the minority of segments the rule can name. Extend the
+title rule before drawing anything further from the genre table.
 
 ## 4. Syriac: the Digital Syriac Corpus (2026-11-15, no tokens)
 
