@@ -117,9 +117,10 @@ def rabbinic():
 
 # ---------------------------------------------------------------- which Greek names crossed over
 def loans():
-    # Greek: the PG volumes as read by Kraken (gr-terms.tsv, pg-* and origen-* columns)
+    # Greek: PG 1-86 as read by Kraken (gr-terms.tsv, pg-* and origen-* columns). Migne runs roughly by date and PG 86
+    # ends near 600, the cut used for the Latin; later volumes reach the fifteenth century.
     gr = list(csv.reader(open(os.path.join(S, 'gr-terms.tsv'), encoding='utf-8'), delimiter='\t'))
-    cols = [i for i, c in enumerate(gr[0]) if c.startswith(('pg-', 'origen-'))]
+    cols = [i for i, c in enumerate(gr[0]) if c.startswith('origen-') or (c.startswith('pg-') and int(c[3:6]) <= 86)]
     gw = sum(int(gr[1][i]) for i in cols)
     gn = {r[0]: sum(int(r[i] or 0) for i in cols) for r in gr[2:]}
     # Latin: works dated to the 6th century or before (terms-by-century.tsv)
@@ -149,7 +150,7 @@ def loans():
         ('typos', 'type', gn['τυποσ'] + gn['τυπικωσ/τυπικοσ'], sum(ln.get(t, 0) for t in ('typus', 'typice', 'typicus')),
          sy('ܛܘܦܣܐ type (loan) [A core]'), co('ⲧⲩⲡⲟⲥ type [A core]')),
     ]
-    langs = [('Greek', PG, gw), ('Latin', 'works to 600', lw), ('Syriac', 'to the 13th c.', syw), ('Coptic', 'Sahidic, open texts', cow)]
+    langs = [('Greek', 'PG 1–86', gw), ('Latin', 'works to 600', lw), ('Syriac', 'to the 13th c.', syw), ('Coptic', 'Sahidic, open texts', cow)]
     cells = [[(g, gw), (l, lw), s, c] for _, _, g, l, s, c in terms]
     rate = lambda n, w: n / w * 1e5
     mx = max(rate(*c) for row in cells for c in row)

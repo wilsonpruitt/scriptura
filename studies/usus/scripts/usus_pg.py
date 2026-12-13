@@ -7,7 +7,7 @@ Work segmentation (mechanical): each page has two facing heads (~/patrologia/dat
 name repeats across a whole volume, the work title less; so per page the LESS frequent of the two heads (after
 OCR variants are merged at difflib ratio >= 0.8) names the work. Runs shorter than 3 pages are absorbed by the
 preceding run. Greek text: Kraken, through census_gr.norm (lexicon line filter, accents off). Measures and frozen
-lists: usus.py. Genre: usus.genre() on the work head.
+lists: usus.py. Genre: pg_genre() on the work head.
 
 Writes studies/usus/census/usus-pg-{works,genre}.tsv
 """
@@ -27,6 +27,23 @@ def key(h):
     t = re.sub(r'[^a-z ]', ' ', h.lower())
     ws = [w for w in t.split() if len(w) >= 3 and not ROMAN.match(w) and w not in ('lib', 'lid', 'cap', 'tom', 'opp', 'pars')]
     return ' '.join(ws[:6])
+
+
+# PG running heads are Latin, often OCR-garbled, and the shared title rule (usus.GENRE) misses many. These
+# patterns apply only to PG segments the shared rule leaves "other" (added 2026-12-13, chosen from the headings
+# alone). An author's name by itself stays "other".
+PG_GENRE = [(g, re.compile(rx)) for g, rx in (
+    ('commentary', r'enarratio|[ek]vangeli|\bpsal|psalm|\bisa(i|l)|isaia|ezechiel|daniel|ecclesiasten|beatum job|glaphyr|jeremia'),
+    ('polemic-dogmatic', r'antirrhetic|processione|trinitate liber|fide orthodoxa|principiis fidei'),
+    ('history-hagiography', r'annal|chronograph|alexiad|sozomen|\bsocratis|apophthegmata|miracula|callisti|rebus turcicis'),
+)]
+
+
+def pg_genre(title):
+    g = U.genre(title)
+    if g != 'other':
+        return g
+    return next((g for g, rx in PG_GENRE if rx.search(title.lower())), 'other')
 
 
 def segments(vol, work):
@@ -84,7 +101,7 @@ def main():
             if len(w) < 1000:
                 continue
             m, cls = U.measure(w, grams)
-            g = U.genre(lab)
+            g = pg_genre(lab)
             rows.append({'vol': vol, 'work': lab, 'pages': f'{ps[0]}-{ps[-1]}', 'n_pages': len(ps), 'genre': g, **m, **U.rates(m)})
         print(f'{work}: done', flush=True)
     os.makedirs(OUT, exist_ok=True)

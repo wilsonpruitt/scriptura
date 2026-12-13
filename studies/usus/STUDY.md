@@ -400,9 +400,13 @@ citations** (was 1,065 / 13.95M / 128,181 for PG 1–82). PG 67–69, 71–76 an
 counted. `census_gr.py` counts 34.69M words over 194 volume units and translation files, a different denominator.
 The new volumes have been read only as tables, not against the pages.
 
-**Pooled authority share (B1+B2; `usus-pg-genre.tsv`):** commentary 14% (131 segments, 3.78M words), polemic-dogmatic
-22% (117 segments, 2.43M). Through PG 82 it was 14% and 21%: the genre gap holds on more than twice the words.
-Homily is 14% (230 segments, 3.40M), still the commentary level.
+**Pooled authority share (B1+B2; `usus-pg-genre.tsv`), with the PG title extension below:** commentary 15% (203
+segments, 6.13M words), polemic-dogmatic 23% (128 segments, 2.83M). Before the extension: 14% and 22% (131 and 117
+segments); through PG 82: 14% and 21%. Homily is 14% (230 segments, 3.40M), the commentary level.
+
+**Title extension (2026-12-13).** `usus_pg.pg_genre()` adds Latin and OCR-variant heads (enarratio, evangelium,
+isaiam, antirrheticus, annalium and kin) for PG segments the shared rule leaves "other". The patterns were chosen
+from the headings, but after the first pooled figures had been seen; both sets of figures are given above.
 
 **Formula windows: 15** (`sensus/census/gr-formulas.tsv`), two new since the last table:
 - **PG 128 p. 40 (col. ≈71), Euthymius Zigabenus, preface to the Psalter commentary:** not every saying is to be
@@ -411,10 +415,8 @@ Homily is 14% (230 segments, 3.40M), still the commentary level.
 - **PG 143 p. 574 (col. ≈1089): do not cite as a Greek author's formula.** The running head is *Possini
   Observationum*, a seventeenth-century editor's notes. Needs reading before it is counted.
 
-**Limits.** **"other" is now 1,403 of 2,241 segments and 18.9M of the words**, more than half. The title rule was
-already failing through PG 82 and fails worse on the Byzantine volumes, which also hold modern editorial matter
-in Greek. The pooled commentary and polemic figures rest on the minority of segments the rule can name. Extend the
-title rule before drawing anything further from the genre table.
+**Limits.** **"other" is still 1,289 of 2,241 segments and 14.8M of the words:** many heads name only an author.
+The site's loan-word chart takes Greek from PG 1–86 only, to match the Latin cut at 600.
 
 ## 4. Syriac: the Digital Syriac Corpus (2026-11-15, no tokens)
 
