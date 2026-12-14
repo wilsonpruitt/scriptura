@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scriptura — what the Greek Fathers quoted</title>
+<meta name="description" content="The Bible in Migne’s Patrologia Graeca: which verses each age quoted most, how rarely Greek writers set the senses of Scripture side by side, and how de Lubac’s Greek citations hold up.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Scriptura — what the Greek Fathers quoted">
+<meta property="og:description" content="The Bible in Migne’s Patrologia Graeca: which verses each age quoted most, how rarely Greek writers set the senses of Scripture side by side, and how de Lubac’s Greek citations hold up.">
+<meta property="og:url" content="https://scriptura.wrootpress.com/greek">
+<meta property="og:image" content="https://scriptura.wrootpress.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Scriptura, Wroot Press: what the Latin Fathers quoted. 399,679 scripture citations in Migne's Latin Fathers, counted.">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+@font-face{font-family:"EB Garamond";src:url("/fonts/EBGaramond-VF.ttf") format("truetype");font-weight:400 800;font-style:normal;font-display:swap}
+@font-face{font-family:"EB Garamond";src:url("/fonts/EBGaramond-Italic-VF.ttf") format("truetype");font-weight:400 800;font-style:italic;font-display:swap}
+@font-face{font-family:"Inter";src:url("/fonts/Inter-VF.ttf") format("truetype");font-weight:100 900;font-display:swap}
+:root{--fen:#2C3E4A;--fen-mist:#5B6B76;--ink:#1A2128;--reed:#C9A86A;--parchment:#F7F3EC;--ivory:#FBF8F1;--s100:#E7E2D7;--s200:#D6D0C2;--s600:#54595E}
+*{box-sizing:border-box}
+html{background:var(--parchment)}
+body{margin:0;overflow-wrap:break-word;color:var(--ink);font:400 17px/1.65 "Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:860px;margin:0 auto;padding:0 24px}
+header.top{border-bottom:1px solid var(--s100)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+header.top img{height:34px;width:auto;display:block}
+header.top span{font-size:12px;letter-spacing:1.2px;text-transform:uppercase;color:var(--fen-mist)}
+.eyebrow{font-size:12px;letter-spacing:1.2px;text-transform:uppercase;color:var(--fen-mist);font-weight:500;margin:0}
+h1,h2,h3{font-family:"EB Garamond",Garamond,Georgia,serif;font-weight:500;color:var(--fen);line-height:1.15}
+h1{font-size:52px;margin:12px 0 0;letter-spacing:-.01em}
+.sub{font-family:"EB Garamond",Garamond,Georgia,serif;font-style:italic;font-size:23px;color:var(--fen-mist);margin:14px 0 0;line-height:1.4}
+.hero{padding:96px 0 48px}
+section{padding:48px 0;border-top:1px solid var(--s100)}
+h2{font-size:34px;margin:6px 0 16px}
+h3{font-size:22px;margin:28px 0 8px}
+p{margin:0 0 14px}
+.lead{font-size:18px}
+.note{font-size:14px;color:var(--s600)}
+.card{background:var(--ivory);border:1px solid var(--s100);border-radius:6px;padding:20px 22px;margin:20px 0}
+.ages{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:24px 0}
+.age{background:var(--ivory);border:1px solid var(--s100);border-radius:6px;padding:16px 18px}
+.age h3{margin:0 0 2px;font-size:21px}
+.age .n{font-size:13px;color:var(--s600);margin-bottom:10px}
+.age ol{margin:0;padding:0;list-style:none}
+.age li{padding:7px 0;border-top:1px solid var(--s100);font-size:14px;line-height:1.4}
+.age li:first-child{border-top:0}
+.age .ref{font-weight:600;color:var(--fen)}
+.age .ct{float:right;color:var(--s600);font-variant-numeric:tabular-nums}
+.age .la{display:block;font-family:"EB Garamond",Garamond,Georgia,serif;font-style:italic;font-size:16px;color:var(--ink)}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:12px 0 8px;font-variant-numeric:tabular-nums}
+th{text-align:left;font-weight:600;color:var(--fen-mist);font-size:13px;border-bottom:1px solid var(--s200);padding:8px 10px}
+td{border-bottom:1px solid var(--s100);padding:8px 10px;vertical-align:top}
+td.r,th.r{text-align:right}
+blockquote{margin:16px 0;padding:0 0 0 18px;border-left:2px solid var(--s200);font-family:"EB Garamond",Garamond,Georgia,serif;font-size:20px;color:var(--fen)}
+a{color:var(--fen);text-decoration:underline;text-decoration-color:var(--s200);text-underline-offset:3px}
+a:hover{text-decoration-color:var(--reed)}
+.big{font-family:"EB Garamond",Garamond,Georgia,serif;font-size:44px;color:var(--fen);line-height:1;font-weight:500}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:28px 0 0}
+.stats>div{border-top:2px solid var(--fen);padding-top:12px;font-size:14px;color:var(--s600);line-height:1.4}
+.stats>div:first-child{border-top-color:var(--reed)}
+.stats .big{display:block;margin-bottom:8px}
+.chart{margin:24px 0 8px}
+.chart svg{display:block;overflow:visible}
+details.tv{margin:6px 0 0;font-size:14px}
+details.tv summary{cursor:pointer;color:var(--fen-mist);font-size:13px}
+footer{border-top:1px solid var(--s100);padding:32px 0 64px;font-size:13px;color:var(--s600)}
+@media (max-width:760px){.ages,.stats{grid-template-columns:1fr}h1{font-size:40px}.hero{padding:56px 0 32px}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><a href="https://wrootpress.com"><img src="/wordmark.svg" alt="Wroot Press" width="136" height="34"></a><span>Preliminary findings</span></div></header>
+<main class="wrap">
+
+<div class="hero">
+  <p class="eyebrow">Scriptura · <a href="/">The Latin Fathers</a> · The Greek Fathers</p>
+  <h1>What the Greek Fathers quoted</h1>
+  <p class="sub">The same questions put to Migne’s <span style="font-style:normal">Patrologia Graeca</span>, 160 volumes and 33.7 million words of Greek read from page scans by machine.</p>
+  <div class="stats">
+    <div><span class="big">18,196</span>of 35,728 verses of the Greek Bible quoted word for word outside their own commentaries</div>
+    <div><span class="big">15</span>places where a writer names three or more senses of Scripture within a few lines; the Latin has 269</div>
+    <div><span class="big">43</span>of de Lubac’s Greek references that could be tested and hold on the Greek, out of 57</div>
+  </div>
+</div>
+
+<section>
+  <p class="eyebrow">1 · The working canon</p>
+  <h2>Each age leaned on different verses</h2>
+  <p class="lead">Count the distinct works that quote each verse of the Greek Bible, word for word, six words or more.</p>
+  <div class="ages">
+    <div class="age"><h3>To about 600</h3><div class="n">655 works · PG 1–86</div><ol>
+      <li><span class="ct">120</span><span class="ref">Matthew 28:19</span><span class="la" lang="grc">πορευθέντες οὖν μαθητεύσατε πάντα τὰ ἔθνη,</span></li>
+      <li><span class="ct">92</span><span class="ref">John 1:1</span><span class="la" lang="grc">Ἐν ἀρχῇ ἦν ὁ λόγος, καὶ</span></li>
+      <li><span class="ct">79</span><span class="ref">Matthew 25:34</span><span class="la" lang="grc">τότε ἐρεῖ ὁ βασιλεὺς τοῖς ἐκ</span></li>
+      <li><span class="ct">74</span><span class="ref">Philippians 2:6</span><span class="la" lang="grc">ὃς ἐν μορφῇ θεοῦ ὑπάρχων οὐχ</span></li>
+      <li><span class="ct">72</span><span class="ref">1 Corinthians 2:9</span><span class="la" lang="grc">ἀλλὰ καθὼς γέγραπται· Ἃ ὀφθαλμὸς οὐκ</span></li>
+      <li><span class="ct">70</span><span class="ref">John 1:29</span><span class="la" lang="grc">Τῇ ἐπαύριον βλέπει τὸν Ἰησοῦν ἐρχόμενον</span></li>
+      <li><span class="ct">66</span><span class="ref">John 10:30</span><span class="la" lang="grc">ἐγὼ καὶ ὁ πατὴρ ἕν ἐσμεν.</span></li>
+      <li><span class="ct">65</span><span class="ref">John 1:3</span><span class="la" lang="grc">πάντα διʼ αὐτοῦ ἐγένετο, καὶ χωρὶς</span></li>
+      <li><span class="ct">65</span><span class="ref">Matthew 11:28</span><span class="la" lang="grc">Δεῦτε πρός με πάντες οἱ κοπιῶντες</span></li>
+      <li><span class="ct">64</span><span class="ref">Genesis 1:26</span><span class="la" lang="grc">καὶ εἶπεν ὁ θεός Ποιήσωμεν ἄνθρωπον</span></li>
+    </ol></div>
+    <div class="age"><h3>About 600–1000</h3><div class="n">308 works · PG 87–117</div><ol>
+      <li><span class="ct">59</span><span class="ref">Matthew 28:19</span><span class="la" lang="grc">πορευθέντες οὖν μαθητεύσατε πάντα τὰ ἔθνη,</span></li>
+      <li><span class="ct">41</span><span class="ref">Titus 2:13</span><span class="la" lang="grc">προσδεχόμενοι τὴν μακαρίαν ἐλπίδα καὶ ἐπιφάνειαν</span></li>
+      <li><span class="ct">23</span><span class="ref">John 1:14</span><span class="la" lang="grc">Καὶ ὁ λόγος σὰρξ ἐγένετο καὶ</span></li>
+      <li><span class="ct">21</span><span class="ref">Romans 8:18</span><span class="la" lang="grc">Λογίζομαι γὰρ ὅτι οὐκ ἄξια τὰ</span></li>
+      <li><span class="ct">20</span><span class="ref">Colossians 3:5</span><span class="la" lang="grc">Νεκρώσατε οὖν τὰ μέλη τὰ ἐπὶ</span></li>
+      <li><span class="ct">20</span><span class="ref">Matthew 7:21</span><span class="la" lang="grc">Οὐ πᾶς ὁ λέγων μοι· Κύριε</span></li>
+      <li><span class="ct">20</span><span class="ref">Genesis 3:19</span><span class="la" lang="grc">ἐν ἱδρῶτι τοῦ προσώπου σου φάγῃ</span></li>
+      <li><span class="ct">19</span><span class="ref">Ephesians 6:12</span><span class="la" lang="grc">ὅτι οὐκ ἔστιν ἡμῖν ἡ πάλη</span></li>
+      <li><span class="ct">19</span><span class="ref">Genesis 1:26</span><span class="la" lang="grc">καὶ εἶπεν ὁ θεός Ποιήσωμεν ἄνθρωπον</span></li>
+      <li><span class="ct">18</span><span class="ref">Luke 1:28</span><span class="la" lang="grc">καὶ εἰσελθὼν πρὸς αὐτὴν εἶπεν· Χαῖρε,</span></li>
+    </ol></div>
+    <div class="age"><h3>About 1000–1450</h3><div class="n">408 works · PG 118–161</div><ol>
+      <li><span class="ct">87</span><span class="ref">Matthew 28:19</span><span class="la" lang="grc">πορευθέντες οὖν μαθητεύσατε πάντα τὰ ἔθνη,</span></li>
+      <li><span class="ct">53</span><span class="ref">Titus 2:13</span><span class="la" lang="grc">προσδεχόμενοι τὴν μακαρίαν ἐλπίδα καὶ ἐπιφάνειαν</span></li>
+      <li><span class="ct">31</span><span class="ref">John 15:26</span><span class="la" lang="grc">Ὅταν ἔλθῃ ὁ παράκλητος ὃν ἐγὼ</span></li>
+      <li><span class="ct">27</span><span class="ref">1 Corinthians 2:9</span><span class="la" lang="grc">ἀλλὰ καθὼς γέγραπται· Ἃ ὀφθαλμὸς οὐκ</span></li>
+      <li><span class="ct">25</span><span class="ref">John 10:30</span><span class="la" lang="grc">ἐγὼ καὶ ὁ πατὴρ ἕν ἐσμεν.</span></li>
+      <li><span class="ct">25</span><span class="ref">Matthew 28:20</span><span class="la" lang="grc">διδάσκοντες αὐτοὺς τηρεῖν πάντα ὅσα ἐνετειλάμην</span></li>
+      <li><span class="ct">23</span><span class="ref">Matthew 11:27</span><span class="la" lang="grc">Πάντα μοι παρεδόθη ὑπὸ τοῦ πατρός</span></li>
+      <li><span class="ct">22</span><span class="ref">John 1:29</span><span class="la" lang="grc">Τῇ ἐπαύριον βλέπει τὸν Ἰησοῦν ἐρχόμενον</span></li>
+      <li><span class="ct">22</span><span class="ref">Luke 22:19</span><span class="la" lang="grc">καὶ λαβὼν ἄρτον εὐχαριστήσας ἔκλασεν καὶ</span></li>
+      <li><span class="ct">21</span><span class="ref">John 16:15</span><span class="la" lang="grc">πάντα ὅσα ἔχει ὁ πατὴρ ἐμά</span></li>
+    </ol></div>
+  </div>
+  <p>The baptismal words of Matthew 28:19 lead every age: they were prayed and argued over as much as studied. To 600 the list reads much like the Latin one: the prologue of John, the self-emptying of Philippians 2, “I and the Father are one,” “let us make man.” After 600 Titus 2:13, “our great God and Saviour,” climbs to second place. From 1000 John 15:26, the Spirit “who proceeds from the Father,” enters the list: it is the verse at the centre of the quarrel with the Latins over the <em>filioque</em>.</p>
+  <div class="card note">Migne’s Greek authors carry no dates in our files, so an “age” here is a run of his volumes, which follow the order of time only roughly; spurious and late works sit among early ones. A commentary does not count for the book it comments on. These are quotations found by matching, not citations printed by editors as in the Latin lists, so the two sets of numbers are not comparable. The verses and every place they are quoted can be read in <a href="https://textus.wrootpress.com/greek">the cited Bible in Greek</a>.</div>
+</section>
+
+<section>
+  <p class="eyebrow">2 · The four senses</p>
+  <h2>Greek writers rarely set the senses side by side</h2>
+  <p class="lead">The names of the senses are Greek words. Yet a search of the whole <span style="font-style:normal">Patrologia Graeca</span> for places naming three or more of them together, by the rule used on the Latin, finds 15. The Latin search finds 269, in about two and a half times as much text.</p>
+  <p>All 15 are few enough to read. Thirteen concern the reading of Scripture; the other two concern pagan myth. Nine set out how Scripture is to be read, and two of those lay the senses side by side as a scheme.</p>
+  <table>
+    <thead><tr><th>The nine, in Migne’s order</th><th>PG</th></tr></thead>
+    <tbody>
+      <tr><td>Origen, on Matthew: the history is kept while one rises to the spiritual</td><td>13</td></tr>
+      <tr><td>Origen, on John: Moses saw “the anagogical allegories of the histories”</td><td>14</td></tr>
+      <tr><td>Maximus’ scholia on Dionysius: anagogy and allegory must be applied</td><td>4</td></tr>
+      <tr><td>Origen, <em>Against Celsus</em>: a defence of allegory in Scripture</td><td>11</td></tr>
+      <tr><td>Gregory of Nyssa, <em>Life of Moses</em>: turn to the higher sense where the history offends</td><td>44</td></tr>
+      <tr><td>Gregory of Nyssa, on the Song of Songs: call it anagogy, tropology or allegory, the name does not matter</td><td>44</td></tr>
+      <tr><td>A sermon on the bronze serpent, under Chrysostom’s name: flee forced allegories</td><td>61</td></tr>
+      <tr><td><strong>Andreas of Caesarea</strong>, on the Apocalypse: history, tropology and anagogy, as body, soul and spirit</td><td>106</td></tr>
+      <tr><td><strong>Euthymius Zigabenus</strong>, on the Psalms: history, prophecy, allegory and moral teaching</td><td>128</td></tr>
+    </tbody>
+  </table>
+  <h3>The words themselves, age by age</h3>
+  <table>
+    <thead><tr><th>per million words</th><th class="r">To about 600</th><th class="r">About 600–1000</th><th class="r">About 1000–1450</th></tr></thead>
+    <tbody>
+      <tr><td>allegory (<i lang="grc">ἀλληγορία</i>)</td><td class="r">26</td><td class="r">14</td><td class="r">6</td></tr>
+      <tr><td>tropology (<i lang="grc">τροπολογία</i>)</td><td class="r">7</td><td class="r">4</td><td class="r">1</td></tr>
+      <tr><td>anagogy (<i lang="grc">ἀναγωγή</i>)</td><td class="r">23</td><td class="r">20</td><td class="r">23</td></tr>
+      <tr><td>contemplation (<i lang="grc">θεωρία</i>)</td><td class="r">137</td><td class="r">218</td><td class="r">110</td></tr>
+      <tr><td>the letter or history (<i lang="grc">ἱστορία</i>)</td><td class="r">157</td><td class="r">124</td><td class="r">109</td></tr>
+      <tr><td class="note">words of Greek</td><td class="r">16.8M</td><td class="r">7.0M</td><td class="r">9.8M</td></tr>
+    </tbody>
+  </table>
+  <p>Allegory fades: it is about a quarter as frequent after 1000 as before 600, and tropology all but goes. Anagogy holds steady and after 600 is commoner than allegory, where in Latin it is barely named at all. <em>Theōria</em> and history are far the commonest of these words, but both often mean something else: contemplation in general, or simply a story.</p>
+  <div class="card note">The counts are of word stems in machine-read Greek, not of readings. The list mirrors the frozen Latin list. A passage that teaches several senses through a figure, or in other words, is not found: Origen’s body, soul and spirit of Scripture is one.</div>
+</section>
+
+<section>
+  <p class="eyebrow">3 · Machine and reader</p>
+  <h2>Testing de Lubac’s Greek references</h2>
+  <p class="lead">De Lubac cites the <span style="font-style:normal">Patrologia Graeca</span> 322 times. Where his reference falls on a page that prints Greek beside the Latin, was the point he drew there in the Greek, or only in Migne’s translation?</p>
+  <table>
+    <thead><tr><th>De Lubac’s point, for references that could be tested</th><th class="r">references</th></tr></thead>
+    <tbody>
+      <tr><td>holds on the Greek</td><td class="r">43</td></tr>
+      <tr><td>holds partly</td><td class="r">7</td></tr>
+      <tr><td>holds only on Migne’s Latin</td><td class="r">2</td></tr>
+      <tr><td>not found at the column cited (a garbled or slipped reference)</td><td class="r">5</td></tr>
+    </tbody>
+  </table>
+  <p>He is mostly right. The two that stand only on the Latin are the kind of thing a count cannot find: a reader has to hold both columns at once.</p>
+  <div class="card note">Read by a language model from machine-read pages in November 2026, when only part of the Greek had been read; not yet checked by a person. Eleven further references had no point that could be tested.</div>
+</section>
+
+<section>
+  <p class="eyebrow">More on the Greek</p>
+  <p>The Latin page sets the Greek beside the Latin, Syriac, Coptic and rabbinic texts on three more questions: <a href="/#origen">what Origen’s translators did with his words</a>, <a href="/#use">whether commentary or polemic quotes Scripture as authority</a>, and <a href="/#loans">whether the Greek names of the senses travelled east</a>.</p>
+  <p class="note">These are preliminary findings. The Greek is machine-read and not checked against the page. Numbers will move.</p>
+</section>
+</main>
+
+<footer><div class="wrap">
+  Scriptura is a Wroot Press research project. Findings and annotations © Wroot Press, <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>. Old Latin manuscripts of John: <a href="https://itseeweb.cal.bham.ac.uk/iohannes/">Vetus Latina Iohannes</a>, IGNTP, CC BY 4.0. Sabatier (1743–49) and the Clementine Vulgate are in the public domain. Patrologia Latina text: <a href="https://mlat.uzh.ch">Corpus Corporum</a>, Universität Zürich. Patrologia Graeca: public-domain scans at the Internet Archive. Greek: <a href="https://www.perseus.tufts.edu">Perseus</a> and <a href="https://opengreekandlatin.github.io/First1KGreek/">First1KGreek</a>, CC BY-SA. Syriac: <a href="https://syriaccorpus.org">Digital Syriac Corpus</a>, CC BY 4.0; Peshitta Old Testament, ETCBC, MIT licence. Rabbinic texts: <a href="https://www.sefaria.org">Sefaria</a>, openly licensed editions only, and <a href="https://he.wikisource.org">Hebrew Wikisource</a>, CC BY-SA. Coptic: <a href="https://copticscriptorium.org">Coptic Scriptorium</a>, CC BY and CC BY-SA. The Sahidic New Testament used for matching is <em>Sahidica</em>, © 2000–2006 J Warren Wells; it served only as a matching index and none of its text is published here.
+ Greek verse openings: Swete’s Septuagint as transcribed by the Open Greek and Latin Project, with Wroot Press corrections (CC BY-SA 4.0), and the SBL Greek New Testament, © 2010 Society of Biblical Literature and Logos Bible Software (CC BY 4.0).</div></footer>
+</body>
+</html>
