@@ -418,6 +418,14 @@ from the headings, but after the first pooled figures had been seen; both sets o
 **Limits.** **"other" is still 1,289 of 2,241 segments and 14.8M of the words:** many heads name only an author.
 The site's loan-word chart takes Greek from PG 1–86 only, to match the Latin cut at 600.
 
+### The five-language verse chart takes its Greek from Migne (2026-12-14, no tokens)
+
+`verses_xlang.greek()` had read only the 165 Perseus and First1KGreek Christian works; the 2026-12-12 note above that it
+was rerun with the PG did not change its source. It now reads PG 1–86 (the Latin cut at 600), split into works by
+`usus_pg.segments`, 1,147 works of 1,000+ words, without PG 15–16 (the Hexapla is Bible text). Same Bible, same
+5-gram rule; the other four columns are byte-identical. Matt 28:19 is now first in Greek (154 works; was third);
+"one commandment in a fifteenth of Greek works" (Exod 20:3) is now one in forty; verses in all five: 21 (was 18).
+
 ## 4. Syriac: the Digital Syriac Corpus (2026-11-15, no tokens)
 
 **Corpus and method.** `scripts/usus_syriac.py`.

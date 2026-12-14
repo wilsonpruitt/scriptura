@@ -186,19 +186,24 @@ def greek_bible(tf=None):
 
 
 def greek():
-    import census_classical as CC, usus as UG
+    """Migne's Greek to about 600 (PG 1-86, the same cut as the Latin), works found from the running heads as in
+    usus_pg.py. PG 15-16 (Origen's Hexapla) are Bible text themselves and are left out."""
+    import census_gr as C, usus as UG, usus_pg as UP
     seqs = greek_bible()
     g2v = index(seqs, UG.STOP)
     works = []
-    for (a, wk), (corpus, f) in sorted(CC.editions().items()):
-        if a in ('tlg0527', 'tlg0031'):
+    for work in sorted(os.listdir(UP.K)):
+        m = re.search(r'pg-?(\d{3}(?:-\d)?)$', work)
+        if not m or not os.path.isdir(os.path.join(UP.K, work, 'text')):
             continue
-        group, title = CC.meta(f)
-        if CC.kind_of(a, group) != 'christian':
+        vol = m.group(1)
+        if int(vol[:3]) > 86 or vol[:3] in ('015', '016') or not os.path.exists(os.path.join(UP.HEADS, vol + '.tsv')):
             continue
-        w = UG.words(f)
-        if len(w) >= 1000:
-            works.append(w)
+        for _, pages in UP.segments(vol, work).items():
+            w = ' '.join(C.norm(open(os.path.join(UP.K, work, 'text', f'p-{p:04d}.txt'), encoding='utf-8', errors='replace').read())
+                         for p in pages).split()
+            if len(w) >= 1000:
+                works.append(w)
     return tally(works, g2v, [t for q, _ in seqs for t in q], UG.STOP), len(works)
 
 

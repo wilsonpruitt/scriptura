@@ -319,6 +319,7 @@ GLOSS = {
     'Eph 3:18': 'the breadth and length and height and depth', 'Matt 10:42': 'a cup of cold water',
     'Heb 10:31': 'a fearful thing, the hands of the living God',
     'Eph 6:24': '…all who love our Lord Jesus Christ (formula)',
+    '1Pet 4:11': 'to whom be glory and dominion for ever (doxology)',
     '2Thess 2:16': 'our Lord Jesus Christ himself (formula)',
     'Ps 51:13': 'Take not thy holy spirit from me (Eng. 51:11)',
     'Deut 13:18': 'Let nothing banned cling to your hand (Eng. 13:17)',
@@ -333,7 +334,7 @@ NT = {'Matt', 'Mark', 'Luke', 'John', 'Acts', 'Rom', '1Cor', '2Cor', 'Gal', 'Eph
 
 def verses():
     LANGS = ['Greek', 'Latin', 'Syriac', 'Coptic', 'Hebrew']
-    SUB = {'Greek': 'Perseus, First1K', 'Latin': 'PL, to 600', 'Syriac': 'DSC', 'Coptic': 'open texts', 'Hebrew': 'rabbinic'}
+    SUB = {'Greek': 'PG, to 600', 'Latin': 'PL, to 600', 'Syriac': 'DSC', 'Coptic': 'open texts', 'Hebrew': 'rabbinic'}
     d, nw = {l: {} for l in LANGS}, {}
     for r in tsv(os.path.join(U, 'verses-xlang.tsv')):
         d[r['language']][r['verse']] = int(r['works_citing']); nw[r['language']] = int(r['works_in_corpus'])
@@ -366,7 +367,7 @@ def verses():
             o.append(f'<line x1="0" x2="{W}" y1="{y + 29}" y2="{y + 29}" stroke="#D6D0C2" stroke-width="1"/>')
             y += hstep; continue
         yy = y + step / 2 + 2
-        ref = v.replace('1Cor', '1 Cor').replace('2Thess', '2 Thess')
+        ref = re.sub(r'^([1-3])(?=[A-Z])', r'\1 ', v)
         o.append(f'<text x="0" y="{yy - 3}" font-size="13.5" font-weight="600" fill="{INK}">{esc(ref)}</text>')
         o.append(f'<text x="0" y="{yy + 11}" font-size="11" fill="{MUTED}">{esc(GLOSS.get(v, ""))}</text>')
         b = v.split()[0]
