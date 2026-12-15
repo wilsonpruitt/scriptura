@@ -71,7 +71,7 @@ body = f'''<body>
 {chr(10).join(ages)}
   </div>
   <p>The baptismal words of Matthew 28:19 lead every age: they were prayed and argued over as much as studied. To 600 the list reads much like the Latin one: the prologue of John, the self-emptying of Philippians 2, “I and the Father are one,” “let us make man.” After 600 Titus 2:13, “our great God and Saviour,” climbs to second place. From 1000 John 15:26, the Spirit “who proceeds from the Father,” enters the list: it is the verse at the centre of the quarrel with the Latins over the <em>filioque</em>.</p>
-  <div class="card note">Migne’s Greek authors carry no dates in our files, so an “age” here is a run of his volumes, which follow the order of time only roughly; spurious and late works sit among early ones. A commentary does not count for the book it comments on. These are quotations found by matching, not citations printed by editors as in the Latin lists, so the two sets of numbers are not comparable. The verses and every place they are quoted can be read in <a href="https://textus.wrootpress.com/greek">the cited Bible in Greek</a>.</div>
+  <div class="card note">Migne’s Greek authors carry no dates in our files, so an “age” here is a run of his volumes, which follow the order of time only roughly; spurious and late works sit among early ones. A commentary does not count for the book it comments on. New Testament quotations are matched against the Byzantine text these writers mostly read (Robinson–Pierpont) as well as the modern SBL text. These are quotations found by matching, not citations printed by editors as in the Latin lists, so the two sets of numbers are not comparable. The verses and every place they are quoted can be read in <a href="https://textus.wrootpress.com/greek">the cited Bible in Greek</a>.</div>
 </section>
 
 <section>
@@ -130,6 +130,6 @@ body = f'''<body>
 </main>
 '''
 foot = index[index.index('<footer>'):]
-foot = foot.replace('</div></footer>', ' Greek verse openings: Swete’s Septuagint as transcribed by the Open Greek and Latin Project, with Wroot Press corrections (CC BY-SA 4.0), and the SBL Greek New Testament, © 2010 Society of Biblical Literature and Logos Bible Software (CC BY 4.0).</div></footer>', 1)
+foot = foot.replace('</div></footer>', ' Greek verse openings: Swete’s Septuagint as transcribed by the Open Greek and Latin Project, with Wroot Press corrections (CC BY-SA 4.0), and the SBL Greek New Testament, © 2010 Society of Biblical Literature and Logos Bible Software (CC BY 4.0); quotations also matched against the Robinson–Pierpont Byzantine text (2018, public domain).</div></footer>', 1)
 open(os.path.join(SITE, 'greek.html'), 'w', encoding='utf-8').write(head + body + '\n' + foot)
 print('wrote site/greek.html')
